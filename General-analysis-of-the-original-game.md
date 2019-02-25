@@ -2,7 +2,7 @@ General analysis of the original game
 
 # Description and positioning
 Marketing positioning
-Command and conquer footnote [<sup>1</sup>](#<sup>1</sup>) test.
+Command and conquer footnote [<sup>1</sup>](####<sup>1</sup>) test.
 
 This is normal test.
 
