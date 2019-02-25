@@ -1,5 +1,9 @@
 Welcome to the Tankerfield wiki!
 
+# Description
+
+# Team
+
 # Table of Contents
 * [Home](#home)
 * [General analysis of the original game](#general-analysis-of-the-original-game)
@@ -10,3 +14,5 @@ Welcome to the Tankerfield wiki!
 * [Technical Design Document](#technical-design-document)
 * [QA Plan](#qa-plan)
 * [Production Plan](#production-plan)
+
+# License
