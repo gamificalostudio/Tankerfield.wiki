@@ -14,7 +14,7 @@ This is normal test.
 # Plot and narrative
 
 ## Footnotes
-#### <sup>1</sup>
+# <sup>1</sup>
 [Wikipedia](https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2)
 
 Navigation test
