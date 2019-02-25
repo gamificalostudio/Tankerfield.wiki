@@ -6,6 +6,7 @@ Welcome to the Tankerfield wiki!
 
 # Table of Contents
 * [Home](#home)
+  * [Description](#home#description)
 * [General analysis of the original game](#general-analysis-of-the-original-game)
 * [Game Design Document](#game-design-document)
 * [UI Document](#ui-document)
