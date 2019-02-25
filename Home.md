@@ -3,7 +3,7 @@ Welcome to the Tankerfield wiki!
 # Description
 
 # Team
-I have more [^1] to say up here.
+I have more [link 1][1] to say up here.
 
 # Table of Contents
 * [[Home|home]]
@@ -22,4 +22,4 @@ I have more [^1] to say up here.
 
 # License
 
-[^1]: To say down here.
+[1]: To say down here.
