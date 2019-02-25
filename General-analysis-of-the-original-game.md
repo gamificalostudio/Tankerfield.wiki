@@ -1,0 +1,1 @@
+General analysis of the original game
