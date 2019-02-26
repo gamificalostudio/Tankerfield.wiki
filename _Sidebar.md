@@ -8,3 +8,4 @@
   * [[Technical profile |general-analysis-of-the-original-game#technical-profile]]
   * [[History of the game |general-analysis-of-the-original-game#history-of-the-game]]
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
+* [[Technical Design Document ]]
