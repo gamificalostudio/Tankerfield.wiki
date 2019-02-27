@@ -25,7 +25,6 @@ However, this may evolve during the development process.
 Our main platform will be computers. 
 Our goal is that almost all kind of computers could run our game to reach more potential gamers. 
 But as the game will be presented in UPC CITM Computers, we will give priority to this hardware.
-UPC CITM Computers ditals:
 
 |Parts          |UPC CITM Computers                   |Minimum requirements|
 |---------------|-------------------------------------|--------------------|
