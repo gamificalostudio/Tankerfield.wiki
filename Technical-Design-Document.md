@@ -22,6 +22,18 @@ In this UML you can see the main structure will have the code.
 However, this may evolve during the development process. 
 
 ## Target hardware
+Our main platform will be computers. 
+Our goal is that almost all kind of computers could run our game to reach more potential gamers. 
+But as the game will be presented in UPC CITM Computers, we will give priority to this hardware.
+UPC CITM Computers ditals:
+
+|Parts          |UPC CITM Computers                   |Minimum requirements|
+|---------------|-------------------------------------|--------------------|
+|CPU            |Intel Core i7-27200QM @2.2GHZ (8CPUs)||
+|GPU            |nVidia 4200M                         ||
+|Free RAM       |100MB                                ||
+|Free disk space|200MB                                ||
+|SO             |Windows 10                           ||
 
 ## Performance budget
 
