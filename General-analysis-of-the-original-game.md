@@ -2,7 +2,7 @@ General analysis of the original game
 
 # Description and positioning
 Marketing positioning
-Command and conquer [^1] footnote test.
+Command and conquer [<sup>1</sup>] footnote test.
 
 This is normal test.
 
@@ -13,4 +13,4 @@ This is normal test.
 
 # Plot and narrative
 
-[^1]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
+[<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
