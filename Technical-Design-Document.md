@@ -18,6 +18,8 @@
 ## Code style
 
 ## UML
+In this UML you can see the main structure will have the code. 
+However, this may evolve during the development process. 
 
 ## Target hardware
 
