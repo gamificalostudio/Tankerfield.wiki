@@ -17,6 +17,8 @@
 
 ## Code style
 
+## UML
+
 ## Target hardware
 
 ## Performance budget
