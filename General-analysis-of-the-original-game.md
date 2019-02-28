@@ -4,7 +4,13 @@
 # Introduction:
 In this section, we will analyze Command & Conquer: Red Alert 2 witch one our game was inspired of. 
 
-![Cover of the orifinal game](https://images-na.ssl-images-amazon.com/images/I/51HFBXNS00L._SY445_.jpg)
+<p align="left">
+  <img width="316" height="445" src="https://images-na.ssl-images-amazon.com/images/I/51HFBXNS00L._SY445_.jpg">
+</p>
+<i align="center"> Cover of the original game </i>
+
+
+
 
 # Genre
 # Description and positioning
