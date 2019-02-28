@@ -24,5 +24,5 @@
   * [[Performance budget]]
   * [[Branching policy]]
   * [[Version list]]
-  * [[External libraries]]
+  * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method]]
