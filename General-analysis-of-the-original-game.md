@@ -13,7 +13,9 @@ Red Alert 2 is a real-time strategy game for one or more players. It was release
 _Cover of the original game_
 
 # The RTS genre
-Real-time is a subgenre of strategy games but the difference that the progress does not lean on turns. In an RTS, the participants position and maneuver units and structures under their control to secure areas of the map and/or destroy their opponents' assets. In a typical RTS, it is possible to create additional units and structures during the course of a game.This is generally limited by a requirement to expend accumulated resources. These resources are in turn garnered by controlling special points on the map and/or possessing certain types of units and structures devoted to this purpose. The term "real-time strategy" was coined by Brett Sperry to market Dune II in the early 1990s.
+Real-time is a subgenre of strategy games but the difference that the progress does not lean on turns. Instead of, the time goes through constantly and the game becomes more dynamic and quick because the players have to be constantly responding to the changing game state. 
+Usually, in this kind of games take place in a military ambient; Couse of that more of the actions that participants can do are to position units and structures under their control to secure areas of the map and/or destroy their opponents' assets.
+ In a typical RTS, it is possible to create additional units and structures during the course of a game. This is generally limited by a requirement to expend accumulated resources. These resources are in turn garnered by controlling special points on the map and/or possessing certain types of units and structures devoted to this purpose. The term "real-time strategy" was coined by Brett Sperry to market Dune II in the early 1990s.
 
 
 # Description and positioning
