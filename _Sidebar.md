@@ -9,7 +9,7 @@
   * [[History of the game |general-analysis-of-the-original-game#history-of-the-game]]
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
 * [[Technical Design Document ]]
-  * [[Introduction]]
+  * [[Introduction|Technical-Design-Document#Introduction]]
   * [[Unified Modeling Language|Technical-Design-Document#Unified-Modeling-Language]]
   * [[Code style]]
     * [[1. Introduction]]
