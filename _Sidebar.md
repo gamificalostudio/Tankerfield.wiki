@@ -10,7 +10,7 @@
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
 * [[Technical Design Document ]]
   * [[Introduction]]
-  * [[Unified Modeling Language]]
+  * [[Unified Modeling Language|Technical-Design-Document#Unified-Modeling-Language]]
   * [[Code style]]
     * [[1. Introduction]]
     * [[2. Indentation style]]
