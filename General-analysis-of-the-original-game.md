@@ -1,6 +1,6 @@
 # Index
 * [Introduction](#Introduction)
-* [The RTS genre](#The RTS genre)
+* [The RTS genre](#The-RTS-genre)
 
 # Introduction:
 In this section, we will analyze Command & Conquer: Red Alert 2 witch one our game was inspired of. 
