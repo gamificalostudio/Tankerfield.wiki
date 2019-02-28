@@ -1,4 +1,7 @@
-General analysis of the original game
+# Index
+
+# Introduction:
+In this section, we will analyze the original game.
 
 # Description and positioning
 Marketing positioning
