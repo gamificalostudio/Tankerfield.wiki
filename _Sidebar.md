@@ -21,7 +21,7 @@
     * [[7. Comments]]
     * [[8. Line breaking]]
   * [[Target hardware|Technical-Design-Document#Target-hardware]]
-  * [[Performance budget]]
+  * [[Performance budget|Technical-Design-Document#Performance-budget]]
   * [[Branching policy]]
   * [[Version list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
