@@ -17,14 +17,16 @@ _Cover of the original game_
 The term "real-time strategy" was coined by Brett Sperry to market Dune II in the early 1990s.
 
 Usually, in this kind of games take place in a military ambient; Cause of that most actions and the main mechanics distinguish this gender are:  
-- Be able to position structures and units under player's control to secure areas of the map and/or destroy their opponents' assets. 
+- Be able to position structures and units under the player's control to secure areas of the map and/or destroy their opponents' assets. 
 - To be possible to create units and structures during the course of the game in exchange for materials, money, etc. 
-- And of course, the mechanics to produce resources or/and recollect these. By controlling special points on the mao and/os possessing certain types of units and structures.  
+- And of course, the mechanics to produce resources or/and recollect these. By controlling special points on the mao and/or possessing certain types of units and structures.  
 
 
 
 
-# Description and positioning
+# Market Positioning
+
+
 Marketing positioning
 Command and conquer [<sup>1</sup>] footnote test.
 
