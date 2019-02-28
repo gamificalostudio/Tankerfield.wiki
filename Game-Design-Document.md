@@ -6,7 +6,7 @@
 
 * **Survival**: The atmosphere of the game will be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. (Left to talk what we want to make to feel to the players).
 
-* ** Accessible** Game is easy to learn.
+* **Accessible**: Game is easy to learn.
 
 
 ***
