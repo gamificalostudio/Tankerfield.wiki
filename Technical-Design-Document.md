@@ -12,7 +12,7 @@
 * [Build delivery method](#Build-delivery-method)
 
 ## Introduction
-
+Welcome to the Tech Design Document of Tankerfield. The language we use for this project is C++.
 ## Unified Modeling Language
 
 In this UML you can see the main structure will have the code. 
