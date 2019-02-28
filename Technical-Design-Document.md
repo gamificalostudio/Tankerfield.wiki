@@ -40,6 +40,6 @@ But as the game will be presented in UPC CITM Computers, we will give priority t
 ## Version list
 
 ## External libraries
-We will use the Standard Template Library ([STL](https://es.wikipedia.org/wiki/STL)) and Simple DirectMedia Layer ([SDL](https://www.libsdl.org/)). Also we will use [Brofiler](http://www.brofiler.com/#services)to mesure how much time takes every process.
+We will use the Standard Template Library ([STL](https://es.wikipedia.org/wiki/STL)) and Simple DirectMedia Layer ([SDL](https://www.libsdl.org/)). Also we will use [Brofiler](http://www.brofiler.com/#services) to mesure how much time takes every process.
 ## Build delivery method
 
