@@ -1,7 +1,7 @@
 # Index
 * [Introduction](#Introduction)
 * [The RTS genre](#The-RTS-genre)
-
+* [Similar Games](#Similar-Games)
 # Introduction:
 In this section, we will analyze Command & Conquer: Red Alert 2 witch one our game was inspired of. 
 Red Alert 2 is a real-time strategy game for one or more players. It was released at October 2000 by EA Games.
@@ -36,5 +36,8 @@ This is a normal test.
 # History of the game
 
 # Plot and narrative
+
+# Similar Games
+
 
 [<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
