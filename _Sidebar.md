@@ -20,6 +20,7 @@
     * [[6. Naming]]
     * [[7. Comments]]
     * [[8. Line breaking]]
+    * [[9. Library order]]
   * [[Target hardware|Technical-Design-Document#Target-hardware]]
   * [[Performance budget|Technical-Design-Document#Performance-budget]]
   * [[Branching policy]]
