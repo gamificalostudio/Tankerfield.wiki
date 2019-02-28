@@ -1,13 +1,13 @@
 # Index
 
 # Introduction:
-In this section, we will analyze the original game.
+In this section, we will analyze Command & Conquer: Red Alert 2 witch one our game was inspired of. 
 
 # Description and positioning
 Marketing positioning
 Command and conquer [<sup>1</sup>] footnote test.
 
-This is normal test.
+This is a normal test.
 
 
 # Technical profile
