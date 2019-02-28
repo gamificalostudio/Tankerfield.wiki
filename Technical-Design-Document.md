@@ -35,7 +35,7 @@ But as the game will be presented in UPC CITM Computers, we will give priority t
 |SO             |Windows 10                           ||
 
 ## Performance budget
-
+Our game will run at 60 fps.
 ## Branching policy
 
 ## Version list
