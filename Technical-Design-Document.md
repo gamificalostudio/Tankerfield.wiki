@@ -3,7 +3,7 @@
 * [Introduction](#Introduction)
 * [Unified Modeling Language](#Unified-Modeling-Language)
 * [Code style](#Code-style)
-* [UML](#UML)
+* [UML](#Unified-Modeling-Language)
 * [Target hardware](#Target-hardware)
 * [Performance budget](#Performance-budget)
 * [Branching policy](#Branching-policy)
@@ -13,6 +13,7 @@
 
 ## Introduction
 Welcome to the Tech Design Document of Tankerfield. The language we use for this project is C++.
+
 ## Unified Modeling Language
 
 In this UML you can see the main structure will have the code. 
