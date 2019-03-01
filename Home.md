@@ -1,9 +1,10 @@
 Welcome to the Tankerfield wiki!
 
 # Description
+Tankerfield is a cooperative survival tank game made by 8 students in UPC.
+Each one of you will control a tank and defend against enldess rounds of invaders to try to survive as much as possible.
 
 # Team
-I have more [link 1][1] to say up here.
 
 # Table of Contents
 * [[Home|home]]
@@ -21,5 +22,3 @@ I have more [link 1][1] to say up here.
 * [[Production Plan|production-plan]]
 
 # License
-
-[1]: To say down here.
