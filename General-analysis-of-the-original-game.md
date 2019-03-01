@@ -3,8 +3,8 @@
 * [The RTS genre](#The-RTS-genre)
 * [Similar Games](#Similar-Games)
 # Introduction:
-In this section, we will analyze Command & Conquer: Red Alert 2 witch one our game was inspired of. 
-Red Alert 2 is a real-time strategy game for one or more players. It was released at October 2000 by EA Games.
+In this section, we will analyze Command & Conquer: Red Alert 2, the game we will be taking the sprites and inspiration from. 
+Red Alert 2 is a real-time strategy game developed by Westwood Studios and published by EA on October 2000.
 
 <p align="left">
   <img width="316" height="445" src="https://images-na.ssl-images-amazon.com/images/I/51HFBXNS00L._SY445_.jpg">
