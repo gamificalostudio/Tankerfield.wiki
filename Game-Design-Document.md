@@ -19,9 +19,8 @@ The players will have to make a strategy and cooperate in order to survive every
 # Narrative Structure
 
 # Gameplay
-
 ## Controls
-![](https://i.gyazo.com/d5138361c2811a4aec9721df46968376.png)
+![](https://i.gyazo.com/12cfa1b2a5e80d46ef69874cc7b66c36.png)
 ## Objectives
 
 ## Win/Lose Condition
