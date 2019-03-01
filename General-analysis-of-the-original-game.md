@@ -29,6 +29,7 @@ Usually, in this kind of games take place in a military ambient; because most ac
 
 Marketing positioning
 Command and conquer [<sup>1</sup>] footnote test.
+Red Alert 2 was a commercial success with 334.400 units sold at the end of 2000, meaning a revenue of $13.2 million.
 
 This is a normal test.
 
@@ -36,6 +37,8 @@ This is a normal test.
 # Technical profile
 
 # History of the game
+Developed by Westwood studios.
+Published by EA.
 
 # Plot and narrative
 
@@ -43,3 +46,5 @@ This is a normal test.
 
 
 [<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
+Command and conquer: Red Alert 2 sales
+[<sup>2</sup>]: https://web.archive.org/web/20020203091957/http://gamespot.com:80/gamespot/stories/news/0,10870,2665003,00.html
