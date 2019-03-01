@@ -20,3 +20,4 @@
   * [[Version list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method]]
+* [[QA Plan | qa-plan]]
