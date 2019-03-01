@@ -9,6 +9,7 @@
   * [[History of the game |general-analysis-of-the-original-game#history-of-the-game]]
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
 * [[Game Design Document|Game-Design-Document]]
+* [[UI Document | ui-document]]
 * [[Technical Design Document ]]
   * [[Introduction|Technical-Design-Document#Introduction]]
   * [[Unified Modeling Language|Technical-Design-Document#Unified-Modeling-Language]]
@@ -28,4 +29,3 @@
   * [[Version list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method]]
-* [[UI Document | ui-document]]
