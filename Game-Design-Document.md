@@ -21,7 +21,7 @@ The players will have to make a strategy and cooperate in order to survive every
 # Gameplay
 
 ## Controls
-
+![](https://drive.google.com/file/d/1epIzIrhLJrQEPuoVoXD5gSHTZEWJTq6l/view)
 ## Objectives
 
 ## Win/Lose Condition
