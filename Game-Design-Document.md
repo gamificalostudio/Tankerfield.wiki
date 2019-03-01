@@ -1,10 +1,10 @@
-# Introduction
+## Introduction
 
 Tankerfild is an survival action cooperative tank game where you have to face round of enemies and keep yourself alive all the time possible. The game is inspired in Command and Conquer: Red Alert 2, an RTS released in 2000, and the sprites and art are taken from it.
 
 The players will have to make a strategy and cooperate in order to survive every round and achieve the highest scores.
 
-# Game Pillars 
+## Game Pillars 
 
 * **Cooperative**: The game must be remembered by this aspect of the game. It should be almost the main feature and should give the players the better experiencie with their friends when cooperating.
 
@@ -14,18 +14,18 @@ The players will have to make a strategy and cooperate in order to survive every
 
 * **Accessible**: Game is easy to learn.
 
-# Game Flow
+## Game Flow
 
-# Narrative Structure
+## Narrative Structure
 
-# Gameplay
-## Controls
+## Gameplay
+### Controls
 ![](https://i.gyazo.com/12cfa1b2a5e80d46ef69874cc7b66c36.png)
-## Objectives
+### Objectives
 * **Short Term Objetive**: Survive the actual round.
 * **Mid Term Objective**: Get Habilities and upgrade them and get perks.  
 * **Long Term Objecte**: > (SOMETHING TO TALK IN THE NEXT MEETING): Survive all the rounds posible.
-## Win/Lose Condition
+### Win/Lose Condition
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone.
 * **Lose**: The players lose when they all die.
 ***
