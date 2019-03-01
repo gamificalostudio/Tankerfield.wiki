@@ -14,5 +14,16 @@ The players will have to make a strategy and cooperate in order to survive every
 
 * **Accessible**: Game is easy to learn.
 
+# Game Flow
+
+# Narrative Structure
+
+# Gameplay
+
+## Controls
+
+## Objectives
+
+## Win/Lose Condition
 
 ***
