@@ -22,10 +22,10 @@ The players will have to make a strategy and cooperate in order to survive every
 ## Controls
 ![](https://i.gyazo.com/12cfa1b2a5e80d46ef69874cc7b66c36.png)
 ## Objectives
-* Short Term Objetive: Survive the actual round.
-* Mid Term Objective: Get Habilities and upgrade them and get perks.  
-* Long Term Objecte: > (SOMETHING TO TALK IN THE NEXT MEETING): Survive all the rounds posible.
+* **Short Term Objetive**: Survive the actual round.
+* **Mid Term Objective**: Get Habilities and upgrade them and get perks.  
+* **Long Term Objecte**: > (SOMETHING TO TALK IN THE NEXT MEETING): Survive all the rounds posible.
 ## Win/Lose Condition
-* Win: The player wins when he achieve his goal. The goal is not the same for everyone.
-* Lose: The players lose when they all die.
+* **Win**: The player wins when he achieve his goal. The goal is not the same for everyone.
+* **Lose**: The players lose when they all die.
 ***
