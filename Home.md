@@ -1,14 +1,13 @@
-Welcome to the Tankerfield wiki!
-
 # Description
 Tankerfield is a cooperative survival tank game made by 8 students in UPC.
-Each one of you will control a tank and defend against enldess rounds of invaders to try to survive as much as possible.
+Each one of you will control a tank and defend against enldess rounds of invaders to try to survive as much as you can.
 
 # Team
 
 >  Lead: Jaume Montagut Guix
 
 [Github](https://github.com/JaumeMontagut)
+[<img src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)
 
 >  Management: Jorge Gemas Herencia
 
