@@ -10,6 +10,8 @@
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
 * [[Game Design Document|Game-Design-Document]]
 * [[UI Document | ui-document]]
+* [[Audio Bible | audio-bible]]
+* [[Art Bible | art-bible]]
 * [[Technical Design Document ]]
   * [[Introduction|Technical-Design-Document#Introduction]]
   * [[Unified Modeling Language|Technical-Design-Document#Unified-Modeling-Language]]
@@ -21,3 +23,4 @@
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method]]
 * [[QA Plan | qa-plan]]
+* [[Production plan | production-plan]]
