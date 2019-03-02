@@ -30,7 +30,7 @@ are random, changing since simple ammo for your weapon to new wepons or upgrades
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
-* **Mid Term Objective**: Complete the Reward Zones to get ammo, get new habilities or upgrade t them and get perks.  
+* **Mid Term Objective**: Complete the Reward Zones to get ammo, get new habilities or upgrade them.
 * **Long Term Objecte**: > (SOMETHING TO TALK IN THE NEXT MEETING): Survive all the rounds posible.
 ### Win/Lose Condition
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone.
