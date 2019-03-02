@@ -10,31 +10,31 @@ Each one of you will control a tank and defend against enldess rounds of invader
 
 >  Management: Jorge Gemas Herencia
 
-[Github](https://github.com/jorgegh2)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/jorgegh2)
 
 >  UI: Aurelio Gamarra Niño
 
-[Github](https://github.com/alejandro61299)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/alejandro61299)
 
 >  Design: Victor Segura Blanco
 
-[Github](https://github.com/VictorSegura99)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/VictorSegura99)
 
 >  Code: Gerard Marcos Freixas
 
-[Github](https://github.com/vsRushy)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/vsRushy)
 
 >  Code: Yessica Servin Dominguez
 
-[Github](https://github.com/YessicaSD)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/YessicaSD)
 
 >  Art & Audio: Sergio Gómez Roldán
 
-[Github](https://github.com/Sersius)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/Sersius)
 
 >  QA: Aitor Vélez Tolosa
 
-[Github](https://github.com/AitorVelez)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)(https://github.com/AitorVelez)
 
 # Follow us on:
 
