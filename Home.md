@@ -4,56 +4,56 @@ Each one of you will control a tank and defend against enldess rounds of invader
 
 # Team
 
->  Lead: Jaume Montagut Guix
+>  **Leader:** Jaume Montagut Guix
 
 <img width="160" height="160" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/jaume.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/_wadoren)
 ---
 
->  Management: Jorge Gemas Herencia
+>  **Management:** Jorge Gemas Herencia
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/jorgegh2) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  UI: Aurelio Gamarra Niño
+>  **UI:** Aurelio Gamarra Niño
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/alejandro61299) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  Design: Victor Segura Blanco
+>  **Design:** Victor Segura Blanco
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/VictorSegura99) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  Code: Gerard Marcos Freixas
+>  **Code:** Gerard Marcos Freixas
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/vsRushy) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  Code: Yessica Servin Dominguez
+>  **Code:** Yessica Servin Dominguez
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/YessicaSD) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  Art & Audio: Sergio Gómez Roldán
+>  **Art & Audio:** Sergio Gómez Roldán
 
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/Sersius) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  QA: Aitor Vélez Tolosa
+>  **QA:** Aitor Vélez Tolosa
 
 PHOTO
 
