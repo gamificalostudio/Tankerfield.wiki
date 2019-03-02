@@ -58,13 +58,10 @@ PHOTO
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/AitorVelez) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
----
 
-# Follow us:
+# Follow Gamificalo Studio:
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/gamificalostudio) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/gamificalo) [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/instagram-188-498425.png">](https://www.instagram.com/gamificalo/)
-
-
 
 # Table of Contents
 * [[Home|home]]
