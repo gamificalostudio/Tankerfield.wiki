@@ -24,6 +24,7 @@ The players will have to make a strategy and cooperate in order to survive every
 The secondary shoot is weaker and have infinite ammo. You start with it.
 * **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
+* **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. 
 ### Rewards
 ### Controls
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
