@@ -6,8 +6,7 @@ Each one of you will control a tank and defend against enldess rounds of invader
 
 >  Lead: Jaume Montagut Guix
 
-[Github](https://github.com/JaumeMontagut)
-[<img src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut)
 
 >  Management: Jorge Gemas Herencia
 
