@@ -65,10 +65,6 @@ PHOTO
 
 # Table of Contents
 * [[Home|home]]
-  * [Description](#description)
-  * [Team](#team)
-  * [Table of contents](#table-of-contents)
-  * [License](#license)
 * [[General analysis of the original game|general-analysis-of-the-original-game]]
 * [[Game Design Document|game-design-document]]
 * [[UI Document|ui-document]]
