@@ -19,6 +19,9 @@ The players will have to make a strategy and cooperate in order to survive every
 ## Narrative Structure
 
 ## Gameplay
+### Mechanics 
+* **Tank Shooter**: The most basic mechanic of our game, you control a tank and you have to shoot with it in order to survive. There are two types of shoots, the main one, that is stronger and have a limited quantity of ammunition. You don't start with the main shoot and you must get it in the **Reward Zones**. The recharge is automatic when you have no ammo left on the primary magazine or clicking Y on the controller. Is you click Y, you can't shoot during the same time as the automatic recharge.
+The secondary shoot is weaker and have infinite ammo. You start with it.
 ### Controls
 ![](https://i.gyazo.com/12cfa1b2a5e80d46ef69874cc7b66c36.png)
 ### Objectives
