@@ -10,7 +10,7 @@ Each one of you will control a tank and defend against enldess rounds of invader
 
 >  Management: Jorge Gemas Herencia
 
-[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">] (https://github.com/jorgegh2)
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/jorgegh2)
 
 >  UI: Aurelio Gamarra Niño
 
