@@ -42,6 +42,7 @@ Production Plan
 ## 0.8
 * Add 1 vehicle
 * Add 1 map
+* Initial skippable cinematic
 ## 0.9
 * Add 1 vehicle
 ## 1.0 (Alpha)
