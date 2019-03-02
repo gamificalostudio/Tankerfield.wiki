@@ -26,14 +26,20 @@ The secondary shoot is weaker and have infinite ammo. You start with it.
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. 
 ### Rewards
+* Ammo: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
+* Habilities: One random hability, if you get one that you already have, the hability gets an upgrade.
+          1. 
+          2. 
+          3. 
+
 ### Controls
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
 * **Mid Term Objective**: Complete the Reward Zones to get ammo, get new habilities or upgrade them.
-* **Long Term Objecte**: > (SOMETHING TO TALK IN THE NEXT MEETING): Survive all the rounds posible.
-### Win/Lose Condition
-* **Win**: The player wins when he achieve his goal. The goal is not the same for everyone.
+* **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard.
+### Win/Lose Condition:
+* **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
 * **Lose**: The players lose when they all die.
 
 ### Target
