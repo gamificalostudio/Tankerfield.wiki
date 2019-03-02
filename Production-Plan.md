@@ -44,5 +44,7 @@ Production Plan
 * Add 1 map
 ## 0.9
 * Add 1 vehicle
-## 1.0 (alpha)
+## 1.0 (Alpha)
 * Testing
+## Gold
+* Testing & add details
