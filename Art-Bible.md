@@ -10,4 +10,10 @@ Our players will control a tank, most specifically the Apocalypse tank. We choos
 # Scenario
 Our scenario is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. Because as much as we and Yuri are Russians the scenario will be a post war sovietic base with a ton of whites with some abandoned structures.
 
+# Exporting
+The format we are using for all the images is .png, is the best format and the only one that meets our requirements for future implementation inside our videogame.
 
+# Tools
+For the art we will use:
+Photoshop: This tool is used for things like color scale or filters.
+Aseprite: For making any sprite that we don't own and distribution of all the spritesheets.
