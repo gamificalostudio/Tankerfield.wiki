@@ -24,7 +24,7 @@ The players will have to make a strategy and cooperate in order to survive every
 The secondary shoot is weaker and have infinite ammo. You start with it.
 * **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
-* **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. 
+* **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
 ### Rewards
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
 * **Habilities**: One random hability, if you get one that you already have, the hability gets an upgrade.  
