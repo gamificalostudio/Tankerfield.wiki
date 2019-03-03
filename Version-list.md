@@ -2,18 +2,18 @@
 
 ### 0.0
 * Code base(All modules and systems)
-* Save/Load??
+* Save/Load
 ### 0.1
 * Tank/Unit control (movement & shooting)
 * Static enemies, you can shoot at them and they die
-* Camera??
-* Gamepad controller?? En la version 0.0??
-* Mapa de prueba en isométrico para probar lo anterior?
+* Camera
+* Gamepad controller
+* Isometric testing map
 ### 0.2
 * Enemies moving (pathfinding)
-* Enemy attack??
+* Enemies attack
 * First IA
-* Map (+ music?)
+* Map + audio
 ### 0.3
 * Enemy spawn, waves & rounds
 * 2 enemies (weak and strong)
@@ -21,7 +21,7 @@
 * Splitscreen & cooperative
 ### 0.4
 * 4 Skills
-* 4 Bonus??
+* 4 Bonus
 * Progressive difficulty
 * Main menu
 ### 0.5 (Vertical Slice)
