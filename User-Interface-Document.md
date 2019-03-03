@@ -1,1 +1,4 @@
-dasda
+## Introduction
+This UI Document contains all Tankerfield project user interface. All the information necessary for its creation is written and ordered from the technical, design and artistic point of view. All information will be accompanied by flowcharts and wireframes for better understanding and visualization.. This document  is open to minor modifications during development, these modifications will be filtered by the UI manager who will approve and include them.
+## Introduction
+The previous diagram shows the global flow between all menus, splash screens, etc and how to navigate between them. Scenes like the pause menu are only accessible in-game.
