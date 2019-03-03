@@ -130,3 +130,4 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 # In-Game Performance 
 ## Head Up Display (HUD)
 # Screen Layouts
+# Sprites
