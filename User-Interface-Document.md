@@ -74,3 +74,14 @@ Panel p-4 contains and :
 * **(l-8) Panel Name**
 * **(pt-1) Credits** shows acknowledgments, creators, etc.
 * **(s-1) Text Slider** is connected to the text panel and you can scroll with it
+
+## 2. Pause Menu
+>  **Pause Menu Wireframe**
+![1.4. Window](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/2.jpeg)
+>
+The pause menu consists of a panel **p-4** that emerges from below to the center of the screen with an animation / interpolation when the pause button is pressed. When exiting this menu, it is hidden again with an animation / interpolation downwards.
+
+* **(l-30) Panel Name** 
+* **(b-30) Resume** removes pause mode and return to the game
+* **(b-30) Options**  opens the window 1.3 
+* **(b-30) Back to Menu** finishes the current game, saves it and opens 1.Main Menu.
