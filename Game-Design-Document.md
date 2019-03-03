@@ -20,16 +20,16 @@ The players will have to make a strategy and cooperate in order to survive every
 
 ## Gameplay
 ### Mechanics 
-* **Tank Shooter**: The most basic mechanic of our game, you control a tank and you have to shoot with it in order to survive. There are two types of shoots, the main one, that is stronger and have a limited quantity of ammunition. You don't start with the main shoot and you must get it in the **Reward Zones**. The recharge is automatic when you have no ammo left on the primary magazine or clicking Y on the controller. Is you click Y, you can't shoot during the same time as the automatic recharge.
+* **Tank Shooter**: The most basic mechanic of our game, you control a tank and you have to shoot with it in order to survive. There are two types of shoots, the main one, that is stronger and have a limited quantity of ammunition. You don't start with the main shoot and you must get it in the **Reward Zones**. You can only have one at the same time. The recharge is automatic when you have no ammo left on the primary magazine or clicking Y on the controller. Is you click Y, you can't shoot during the same time as the automatic recharge.
 The secondary shoot is weaker and have infinite ammo. You start with it.
 * **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. 
 ### Rewards
-* Ammo: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
-* Habilities: One random hability, if you get one that you already have, the hability gets an upgrade.
-          1. 
-          2. 
+* **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
+* **Habilities**: One random hability, if you get one that you already have, the hability gets an upgrade.
+          1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.
+          2. Laser Shoot: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
           3. 
 
 ### Controls
