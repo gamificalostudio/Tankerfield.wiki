@@ -15,7 +15,7 @@ The players will have to make a strategy and cooperate in order to survive every
 * **Accessible**: Game is easy to learn.
 
 ## Game Flow
-![](https://i.gyazo.com/20b6b36cd54e60da2dd98ef993f559d1.png)
+![](https://i.gyazo.com/0c2936a6936ffd279ca874146574406b.png)
 ## Narrative Structure
 
 ## Gameplay
