@@ -127,3 +127,6 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 ![Game Over Menu Flow Diagram](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/4c.jpeg)
 >
 
+# In-Game Performance 
+## Head Up Display (HUD)
+# Screen Layouts
