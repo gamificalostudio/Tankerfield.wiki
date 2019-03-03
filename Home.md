@@ -12,7 +12,7 @@ LINKEDIN
 ---
 
 >  **Management:** Jorge Gemas Herencia
-
+<img width="160" height="160" src="https://gyazo.com/0c340d1dfe2ab1a6c9e45e37ceae46da">
 PHOTO
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/jorgegh2) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
