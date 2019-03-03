@@ -9,4 +9,10 @@ All UI elements are identified with a number (id) and a letter (type) in the wir
 * **(s) Slider**,  when you move its thumb change its variable that goes from 0 to 1
 * **(b) Button**, responds to click ups and makes the assigned action
 * **(i) Image**,  is a simple texture render
+* **(l) Label**, is a text render 
+* **(t) Table**, like drive, has columns and rows
+* **(tp) Text Panel**, a panel that contains a text  
+* **(it) Input Text**, the users can write on it
+* **(g) Group**, groups several elements
+
 
