@@ -1,13 +1,13 @@
-## Introduction
+# Introduction
 This UI Document contains all Tankerfield project user interface. All the information necessary for its creation is written and ordered from the technical, design and artistic point of view. All information will be accompanied by flowcharts and wireframes for better understanding and visualization.. This document  is open to minor modifications during development, these modifications will be filtered by the UI manager who will approve and include them.
 
-## General Specifications
+# General Specifications
 >  **General UI Flow**
 ![](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/general.jpeg)
 >
 The previous diagram shows the global flow between all menus, splash screens, etc and how to navigate between them. Scenes like the pause menu are only accessible in-game.
 
-### UI Element Types
+## UI Element Types
 All UI elements are identified with a number (id) and a letter (type) in the wireframes. The types are:
 * **(p) Panel**,  its main function is to contain other UI elements
 * **(s) Slider**,  when you move its thumb change its variable that goes from 0 to 1
@@ -19,9 +19,9 @@ All UI elements are identified with a number (id) and a letter (type) in the wir
 * **(it) Input Text**, the users can write on it
 * **(g) Group**, groups several elements
 
-## Menus Performance
+# Menus Performance
 
-### 1. Main Menu
+## 1. Main Menu
 >  **Main Menu Wireframe**
 ![Main Menu Wireframe](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/1.jpeg)
 >
@@ -38,4 +38,30 @@ Other important elements are:
 * **(i-2) Menu Background** with epic tanks
 * **(i-1) Game Logo** of Tankerfield
 
-#### 1.1. & 1.2. Select game windows
+### 1.1. & 1.2. Select game windows
+>  **1.1. & 1.2. Windows**
+![1.1. & 1.2. Windows](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/1a.jpeg)
+>
+The both windows 1.1 SinglePlayer & 1.2 MultiPlayer are the same except for the l-2 label that changes its text between Single Player and Multiplayer in the corresponding order. Both contain:
+
+* **(g-1) Controls help**
+* **(p-2) Panel** that contains:
+  * **(l-2) Panel Name** 
+  * **(b-6) New Game** creates a new game, deleting the previous one
+  * **(b-7) Continue** resumes the current game
+
+### 1.3. Options Window
+>  **1.3. Window**
+![1.3. Window](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/1b.jpeg)
+>
+All options elements are inside the panel p-3. Here you can configure the game using sliders and check boxes:
+* **(l-3) Panel Name**
+* **(l-4) Volume Section**
+  * **(c-1) Active Volume**, actives or desactives general volume
+  * **(s-1) Music Slider**, regulates music only 
+  * **(s-2) Sfx Slider**, regulates sound effects only 
+* **(l-5) Graphics Section**
+  * **(c-2) Limit FPS**, limitates fps to 60
+  * **(c-3) Fullscreen**, changes between fullscreen or windowed mode
+* **(l-6) Controls Section**
+  * **(b-8) Settings**, opens the window 1.3.1
