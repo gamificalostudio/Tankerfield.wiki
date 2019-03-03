@@ -9,7 +9,7 @@
   * [[History of the game |general-analysis-of-the-original-game#history-of-the-game]]
   * [[Plot and narrative |general-analysis-of-the-original-game#plot-and-narrative]]
 * [[Game Design Document|Game-Design-Document]]
-* [[UI Document | ui-document]]
+* [[User Interface Document | ui-document]]
 * [[Audio Bible | audio-bible]]
 * [[Art Bible | art-bible]]
 * [[Technical Design Document ]]
