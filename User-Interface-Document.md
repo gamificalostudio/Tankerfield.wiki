@@ -65,3 +65,12 @@ All options elements are inside the panel p-3. Here you can configure the game u
   * **(c-3) Fullscreen**, changes between fullscreen or windowed mode
 * **(l-6) Controls Section**
   * **(b-8) Settings**, opens the window 1.3.1
+
+### 1.4. Credits Window
+>  **1.4. Window**
+![1.4. Window](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/ui_document/1c.jpeg)
+>
+Panel p-4 contains and :
+* **(l-8) Panel Name**
+* **(pt-1) Credits** shows acknowledgments, creators, etc.
+* **(s-1) Text Slider** is connected to the text panel and you can scroll with it
