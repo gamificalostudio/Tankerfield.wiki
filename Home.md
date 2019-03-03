@@ -26,10 +26,9 @@ PHOTO
 ---
 
 >  **Design:** Victor Segura Blanco
+<img width="160" height="160" src="https://i.gyazo.com/6b411d15e5a13383cc83b346907e1d93.png">
 
-PHOTO
-
-[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/VictorSegura99) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/VictorSegura99) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/VictorSegura_17)
 ---
 
 >  **Code:** Gerard Marcos Freixas
