@@ -85,3 +85,27 @@ The pause menu consists of a panel **p-4** that emerges from below to the center
 * **(b-30) Resume** removes pause mode and return to the game
 * **(b-30) Options**  opens the window 1.3 
 * **(b-30) Back to Menu** finishes the current game, saves it and opens 1.Main Menu.
+
+## 3. Game Over Menu 
+
+### 3.1 Results
+>  **3.1 Results Wireframe**
+![1.4. Window](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/3a.jpeg)
+>
+The game over menu has 2 part . The first one that corresponds to the previous image (3.1 Results) shows the score of the players and the rounds achieved in the game. They also have the possibility to enter a squad name.
+* **(l-40 , l-41, l-42) Rounds**, l-41 changes depending on the round you arrive at
+* (**t-1) Current Results** shows players kills
+* **(p-6) Panel**
+  * **(l-43) Instruction**
+  * **(it-1) Squad Name** that is entered was used on the leaderboard
+
+### 3.2 Leaderboard 
+>  **3.2 Leaderboard Wireframe**
+![1.4. Window](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/3b.jpeg)
+>
+Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
+* **(l-44) Title**
+* **(t-2) Leaderboard** contains all the information of the games in the top 10
+* **(p-2) Panel**
+  * **(b-40) Try Again** starts a new game
+  * **(b-41) Back to Menu** finishes the current game, saves it and opens 1.Main Menu
