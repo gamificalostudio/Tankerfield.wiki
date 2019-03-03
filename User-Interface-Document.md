@@ -109,3 +109,21 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 * **(p-2) Panel**
   * **(b-40) Try Again** starts a new game
   * **(b-41) Back to Menu** finishes the current game, saves it and opens 1.Main Menu
+
+## 4. Flow Diagrams
+
+### 4.1. Main Menu
+>  **Main Menu Flow Diagram**
+![Main Menu Flow Diagram](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/4a.jpeg)
+>
+
+### 4.2. Pause Menu
+>  **Pause Menu Flow Diagram**
+![Pause Menu Flow Diagram](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/4b.jpeg)
+>
+
+### 4.3. Game Over Menu
+>  **Game Over Menu Flow Diagram**
+![Game Over Menu Flow Diagram](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/4c.jpeg)
+>
+
