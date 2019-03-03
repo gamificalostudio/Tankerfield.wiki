@@ -25,10 +25,12 @@ The secondary shoot is weaker and have infinite ammo. You start with it.
 * **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
-### Rewards 
-If one of the players that complete the Reward Zone don't have an hability, the reward will always be one.
+
+### Game Rewards 
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
-* **Habilities**: One random hability, if you get one that you already have, the hability gets an upgrade.  
+* **Habilities**: One random hability, if you get one that you already have, the hability gets an upgrade. If one of the players that complete the Reward Zone don't have an hability, the reward will always be one.
+* **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it.
+Types of bonus:
 
 ### Habilities
 1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
