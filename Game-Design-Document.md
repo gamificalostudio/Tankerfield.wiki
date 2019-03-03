@@ -28,10 +28,9 @@ are random, changing since simple ammo for your weapon to new wepons or upgrades
 ### Rewards
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
 * **Habilities**: One random hability, if you get one that you already have, the hability gets an upgrade.
-          1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.
-          2. Laser Shoot: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
-          3. 
-
+1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.
+1. Laser Shoot: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
+ 
 ### Controls
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
 ### Objectives
