@@ -20,4 +20,19 @@ All UI elements are identified with a number (id) and a letter (type) in the wir
 * **(g) Group**, groups several elements
 
 ## Menus Performance
+>  **Main Menu Wireframe**
+![Main Menu Wireframe](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/1.jpeg)
+>
 ### 1. Main Menu
+The main menu is a simple panel (p-1) that contains all the following buttons:
+* **(b-1) Single Player** opens the window 1.1 that is used to start a new game or continue the existing one in singleplayer.
+* **(b-2) Multiplayer** opens the window 1.2 that is used to start a new game or continue the existing one in multiplayer.
+* **(b-3) Options** opens the window 1.3 . Here the player can configure the game options such as audio or video.
+* **(b-4) Credits** opens the window 1.4.  The credits and acknowledgments are shown here.
+* **(b-5) Exit** closes the application
+
+Other important elements are:
+
+* **(l-1) Current Version** indicates the current version in which the game is 
+* **(i-2) Menu Background** with epic tanks
+* **(i-1) Game Logo** of Tankerfield
