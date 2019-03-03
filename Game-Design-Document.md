@@ -44,4 +44,5 @@ are random, changing since simple ammo for your weapon to new wepons or upgrades
 * **Lose**: The players lose when they all die.
 
 ### Target
+The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
 ***
