@@ -44,7 +44,7 @@ Command and conquer [<sup>1</sup>] footnote test.
 
 
 # Technical profile
-Command and Conquer: Red Alert 2 uses the same engine as Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
+Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
 
 # History of the game
 Developed by Westwood studios.
