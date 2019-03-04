@@ -217,3 +217,23 @@ The header files also need to follow a specific rule. The words need to define t
 #endif /* __SAMPLEHEADER_H__ */
 ```
 Any file created in the project must be written in PascalCase. Also, if the file created is a module, the word 'Module' needs to be added at the starting place of the file name, e.g. 'ModuleRender.h'.
+
+## 7. Comments
+
+There are many types of comments in C++.
+Firstly, the use of '/* */' will be for commenting the end of a header file (see subsection 6). 
+Secondly, to comment a line of code, the comment needs to be the line before the line of code that is going to be commented. The comment needs to by of the type '//'. Examples:
+```c++
+// This is a comment, referring to the next variable
+int variable = NULL;
+
+// This is another comment, referring to the next function
+void MyFunction();
+```
+Thirdy, it is important also to make use of '/* */' in order to comment a block of lines of code, apart from the header files explained above. The spacing is important. See the example  below:
+```c++
+/* This comment refers to the next block of code */
+int variable = NULL;
+void MyFunction();
+```
+Lastly, note that there is no blank line of code between the comment and the code.
