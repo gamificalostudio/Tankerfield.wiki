@@ -376,12 +376,12 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 * Leaderboard
 #### 0.6
 * Adjust the mechanics with the feedback we’ve received from our first playable demo
-* Add 2 Skills
-* Add 2 enemies
+* Finish all Skills
+* Finish all bonuses
 #### 0.7
 * Add 1 vehicle
 * Add 1 map
-* Add more enemies
+* Finish all enemies
 #### 0.8
 * Add 1 vehicle
 * Add 1 map
