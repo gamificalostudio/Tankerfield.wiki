@@ -19,7 +19,7 @@
   * [[Target hardware|Technical-Design-Document#Target-hardware]]
   * [[Performance budget|Technical-Design-Document#Performance-budget]]
   * [[Branching policy|Technical-Design-Document#Branching-policy]]
-  * [[Version list]]
+  * [[Version list|Technical-Design-Document#Version-list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method]]
 * [[QA Plan | qa-plan]]
