@@ -311,18 +311,20 @@ Note that between any of the previous types there needs to be a blank line. For 
 Our main platform will be computers. 
 Our goal is that almost all kind of computers could run our game to reach more potential gamers. 
 But as the game will be presented in UPC CITM Computers, we will give priority to this hardware.
+Internet conection isn't required, cause the multiplayer mode is local.
 
-|Parts          |UPC CITM Computers                   |Minimum requirements|
-|---------------|-------------------------------------|--------------------|
-|CPU            |Intel Core i7-27200QM @2.2GHZ (8CPUs)|Intel Core Pentium  |
-|GPU            |nVidia 4200M                         |Integrated graphics |
-|Free RAM       |100MB                                |100MB               |
-|Free disk space|200MB                                |200MB               |
-|SO             |Windows 10                           |Windows 10          |
+|Parts          |UPC CITM Computers                   |Minimum requirements                          |
+|---------------|-------------------------------------|----------------------------------------------|
+|CPU            |Intel(R) Core i7-27200QM @3.60GHZ, 3601 Mhz, 4 main processors |Intel Core Pentium  |
+|GPU            |nVidia 4200M                         |Integrated graphics                           |
+|Free RAM       |100MB                                |70 MB                                         |
+|Free disk space|200MB                                |200MB                                         |
+|SO             |Windows 10                           |Windows 7                                     |
 
 ## Performance budget
 
 The video game runs at 60 frames per second. It allows the user to use v-sync and limit the maximum frames per second.
+
 
 ## Branching policy
 
@@ -403,7 +405,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 
 ## Needed assets to develop
 ### Hardware:
- * Headphones Sennheiser HD-201
+* Headphones Sennheiser HD-201
 * Controls
 * PC
 * Keyboard
@@ -415,5 +417,5 @@ The release consists of a .ZIP file with the necessary files to run the program 
 
 * Adobe Illustrator
 * Adobe Photoshop
-* 
+
 
