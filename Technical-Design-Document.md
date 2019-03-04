@@ -403,19 +403,5 @@ The team will upload a release every week on the [GitHub release section](https:
 
 The release consists of a .ZIP file with the necessary files to run the program and an executable .EXE to play the videogame.
 
-## Needed assets to develop
-### Hardware:
-* Headphones Sennheiser HD-201
-* Controls
-* PC
-* Keyboard
-* Mouse
-### Software:
-* Visual Studio
-* Windows 10 Pro 
-* SDL 2.0
-
-* Adobe Illustrator
-* Adobe Photoshop
 
 
