@@ -31,7 +31,7 @@ This are the types of rewards that the player receives by killing enemies and bo
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
 * **Abilities**: One random ability, if you get one that you already have, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
 * **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. Types of bonus:
-* * 20 seconds of infinite ammunition.
+  * 20 seconds of infinite ammunition.
 
 ### Abilities
 1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
