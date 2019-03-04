@@ -59,6 +59,10 @@ Developed by Westwood studios.
 Published by EA.
 Harvard Bonin was its producer[<sup>3</sup>].
 
+### Yuri's Revenge
+Yuri's revenge is an expansion for Command and Conquer: Red Alert 2. It adds new allied and soviet units, single player campaings, multiplayer options, cooperative campaigns, cutscenes and a new faction, Yuri's army [<sup>4</sup>].
+When it was released it was the biggest expansion ever developed by Westwood Studio [<sup>4</sup>].
+
 # Plot and narrative
 story style [<sup>2</sup>]
 
@@ -68,3 +72,4 @@ story style [<sup>2</sup>]
 [<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
 [<sup>2</sup>]: https://www.pcgamer.com/funny-self-aware-and-still-fun-today-command-conquer-red-alert-2-holds-up/
 [<sup>3</sup>]: https://as.com/meristation/2000/04/28/noticias/956901600_039992.html
+[<sup>4</sup>]: https://as.com/meristation/2001/04/16/noticias/987400800_040275.html
