@@ -3,7 +3,6 @@
 * [Introduction](#Introduction)
 * [Unified Modeling Language](#Unified-Modeling-Language)
 * [Code style](#Code-style)
-* [UML](#Unified-Modeling-Language)
 * [Target hardware](#Target-hardware)
 * [Performance budget](#Performance-budget)
 * [Branching policy](#Branching-policy)
