@@ -41,4 +41,37 @@ if(expression == 1
 
 ## 3. Braces
 
-1
+We use braces in separate lines in these cases: 
+
+- Loops: for, while, do while.
+- Classes, enumerations, functions, structs.
+
+In terms of initializing variables, we can put the first brace on the same line where we initialize or declare the variable, with a single space between the variable or operator. If the variable needs more than 4 parameters to be initialized, place every parameter in one line. Otherwise, put the parameters all in the same line of code. Notice the spacing with the braces.
+
+```c++
+void MyFunction()
+{
+
+}
+```
+```c++
+class MyClass
+{
+
+}
+```
+```c++
+Foo var { bar1, bar2 };
+```
+```c++
+Foo var = { bar1, bar2, bar3, bar4 };
+```
+```c++
+Foo var = {
+    bar1,
+    bar2,
+    bar3,
+    bar4,
+    bar5
+};
+```
