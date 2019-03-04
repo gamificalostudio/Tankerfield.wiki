@@ -239,3 +239,48 @@ void MyFunction();
 Lastly, note that there is no blank line of code between the comment and the code.
 
 ## 8. Line breaking
+
+Referring to line breaking, it is totally forbidden to write two statements on the same line of code. In the next example we can see how it should be done (note that it would be wrong the two statements were written on the same line).
+```c++
+int x = NULL;
+int y = NULL;
+```
+The same applies to conditionals, for example:
+```c++
+if (true)
+    return 1;
+```
+In the example above, it would be wrong if the return was written right after the condition on the same line.
+
+In an if-else statement, the 'else' keyword cannot have any braces next to it, both in the left or right. See the next example of how an if-else statement should be written.
+```c++
+if (condition)
+{
+
+}
+else
+{
+
+}
+```
+
+## 9. Libraries hierarchy
+
+It is fundamental to follow a defined hierarchy or order when using libraries or headers in the project files. The order is as follows:
+
+- Internal C++ libraries.
+- External libraries.
+- Pragma comments.
+- Custom headers.
+
+Note that between any of the previous types there needs to be a blank line. For instance:
+```c++
+#include <iostream>
+
+#include "ExternalLibrary.h"
+
+#pragma comment ( lib, "ExternalLibrary")
+
+#include "CustomHeader1.h"
+#include "CustomHeader2.h"
+```
