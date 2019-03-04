@@ -2,7 +2,7 @@
 
 * [Introduction](#Introduction)
 * [Unified Modeling Language](#Unified-Modeling-Language)
-* [Code style](#Code-style)
+* [Code style](#Code-Style)
 * [UML](#Unified-Modeling-Language)
 * [Target hardware](#Target-hardware)
 * [Performance budget](#Performance-budget)
