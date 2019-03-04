@@ -33,12 +33,12 @@ As the project progresses, we will have to complete four fixed deliveries. Each 
 
 The objective of this first milestone is to establish and write all the information required by the following documents plus an analysis of the game from which we started. In addition, there will be a presentation with the publisher in order to attract their attention to our project and make an investment with which to create the best version of the game.
 
-* GDD (Game Design Document)        
-* UI Document        
+* Game Design Document      
+* User Interface Document        
 * Audio Bible        
 * Art Bible        
-* TDD (Tech Design Document)        
-* QA Plan        
+* Technical Design Document     
+* Quality Assurance Plan        
 * Production Plan
 
 ![](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)        
