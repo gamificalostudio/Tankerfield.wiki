@@ -66,7 +66,7 @@ PHOTO
 * [[Audio bible|audio-bible]]
 * [[Art bible|art-bible]]
 * [[Technical Design Document|technical-design-document]]
-* [[QA Plan|qa-plan]]
+* [[Quality Assurance Plan|quality-assurance-plan]]
 * [[Production Plan|production-plan]]
 
 # License
