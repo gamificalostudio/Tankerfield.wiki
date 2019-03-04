@@ -23,7 +23,7 @@ For the whole process to work, it requires a great effort of communication by th
 ![](https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png)
 
 # General Calendar of work:
-To reach our goal of creating the Tankerfield game, we have different milestones in which we have divided and classified the most important parts of our game.
+To reach our goal of creating Tankerfield, we have different milestones in which we have divided and classified the most important parts of our game.
 
 ## Milestones:
 
