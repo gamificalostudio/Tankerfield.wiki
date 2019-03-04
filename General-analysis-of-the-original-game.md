@@ -25,23 +25,23 @@ Usually, in this kind of games take place in a military ambient; because most ac
 
 
 # Market Positioning
+
 Red Alert 2 was a commercial success with 334.400 units sold at the end of 2000, meaning a revenue of $13.2 million. It was the 13th best-selling videogame in the United States during 2000. Received a "Platinum" sales award from the Entertainment and Leisure Software Publishers Association (ELSPA), indicating sales of at least 300,000 copies in the United Kingdom.
 
-Red alert 2 es un juego de la saga Command & Conquer predecesora de Red Alert 1. 
-La saga de Command and Conquer esta caracterizado por ser una continuidad 
-histórica alternativa a nuestra propia realidad.
-Con la aparición de las diferentes entregas las historia se fue bifurcando en 3 ramificaciones:
-- La primera de ellas sigue la historia de la guerras tiberianas. 
-- La segunda, Red Alert, trata sobre la guerra de los aliados contra los soviéticos.
-- Y la tercera Generals, muestra un posible futuro mundial.
+The game received mostly positive reviews, with IGN calling it outstanding and GamePro's Editor's Choice. One reviewer on GamePro noted "It's not the most innovative game, but with its solid gameplay and alternate Cold War storyline, Command & Conquer: Red Alert 2 is the best 2D real-time strategy game since StarCraft".
 
-Red Alert 2 received mostly positive reviews, with IGN calling it outstanding and GamePro's Editor's Choice.[citation needed] One reviewer on GamePro noted "It's not the most innovative game, but with its solid gameplay and alternate Cold War storyline, Command & Conquer: Red Alert 2 is the best 2D real-time strategy game since StarCraft".
+|Pages|Country|Calification|
+|-----|-------|------------|
+|Computer Gaming World|US|4/5|
+|GameSpot             |US|85%|
+|Gen4                 |FR|13/20|
+|Joystick             |FR|85%   |
+|Next Generation|US|4/5|
+|PC Game UK|GB|92 %|
 
-
-
-Marketing positioning
-Command and conquer [<sup>1</sup>] footnote test.
-
+Their great success was due to the fact that they had already launched other command & conquers, with which the saga was built a good reputation. On the other hand the rts were booming and were in high demand, and by then
+they had already learned what worked well and what did not, the rules had been established
+for a rts(controlls, main mecanics), all this coupled with the improvement of graphic quality while maintaining aesthetics and a good narrative that public loved in previous games.
 
 # Technical profile
 Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
