@@ -8,7 +8,7 @@ Each one of you will control a tank and defend against enldess rounds of invader
 <img width="160" height="160" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/jaume.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/_wadoren)
-LINKEDIN
+[<img width="32" height="32" src="https://cdn3.iconfinder.com/data/icons/capsocial-round/500/linkedin-128.png">](https://cdn3.iconfinder.com/data/icons/capsocial-round/500/linkedin-128.png)
 ---
 
 >  **Management:** Jorge Gemas Herencia
