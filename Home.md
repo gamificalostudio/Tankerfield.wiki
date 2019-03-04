@@ -40,7 +40,7 @@ PHOTO
 
 >  **Code:** Yessica Servin Dominguez
 
-PHOTO
+<img width="258" height="344" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG_20190125_173100_496.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/YessicaSD) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
