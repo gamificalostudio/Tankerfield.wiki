@@ -22,5 +22,5 @@
   * [[Version list|Technical-Design-Document#Version-list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method|Technical-Design-Document#Build-delivery-method]]
-* [[QA Plan | qa-plan]]
+* [[QA Plan | quality-assurance-plan]]
 * [[Production plan | production-plan]]
