@@ -15,7 +15,7 @@
 * [[Technical Design Document ]]
   * [[Introduction|Technical-Design-Document#Introduction]]
   * [[Unified Modeling Language|Technical-Design-Document#Unified-Modeling-Language]]
-  * [[Code style]]
+  * [[Code style|Technical-Design-Document#Code-Style]]
   * [[Target hardware|Technical-Design-Document#Target-hardware]]
   * [[Performance budget|Technical-Design-Document#Performance-budget]]
   * [[Branching policy]]
