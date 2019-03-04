@@ -367,20 +367,21 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 * 4 Skills
 * 4 Bonus
 * Progressive difficulty
-* Main menu
+* First Boss
+* All menus
 #### 0.5 (Vertical Slice)
 * All previous requirements
 * Balance and testing
 * Tutorial
+* Leaderboard
 #### 0.6
 * Adjust the mechanics with the feedback we’ve received from our first playable demo
-* Add 2 perks
+* Add 2 Skills
 * Add 2 enemies
 #### 0.7
-* Leaderboard
 * Add 1 vehicle
 * Add 1 map
-* Add 2 enemies
+* Add more enemies
 #### 0.8
 * Add 1 vehicle
 * Add 1 map
