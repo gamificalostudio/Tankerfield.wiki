@@ -27,16 +27,14 @@ are random, changing since simple ammo for your weapon to new wepons or upgrades
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
 
 ### Game Rewards
-This are the types of rewards that the player receives by killing enemies and bosses, completing Reward Zones or finishing rounds(?).
+This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones.
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
-* **Abilities**: One random ability, if you get one that you already have, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
+* **Abilities**: One random ability, if you get one that you already have, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
+  * **Doble Missile shoot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
+  * **Laser Shoot**: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
 * **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. Types of bonus:
   * 20 seconds of infinite ammunition.
 
-### Abilities
-1. Doble Missile shoot: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
-1. Laser Shoot: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
- 
 ### Controls
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
 ### Objectives
