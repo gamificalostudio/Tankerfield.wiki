@@ -47,8 +47,17 @@ Command and conquer [<sup>1</sup>] footnote test.
 Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
 
 # History of the game
+
+## Franchise
+- Command and Conquer
+- Red Alert
+
+## Command and Conquer: Red Alert 2
+- It puts us in the same situation as Red Alert, a war between the Allies and Russia but both sides have better technology[<sup>3</sup>].
+- Team
 Developed by Westwood studios.
 Published by EA.
+Harvard Bonin was its producer[<sup>3</sup>].
 
 # Plot and narrative
 story style [<sup>2</sup>]
