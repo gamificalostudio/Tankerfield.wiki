@@ -16,7 +16,7 @@ During the course of the project, we will use the union of the following two agi
 ## Meetings and Postmortems:
 
 
-For the whole process to work, it requires a great effort of communication by the team. Because of this, we plan to hold a face-to-face meeting on Wednesdays from 12:00 to 15:00 in order to discuss all those questions or issues that have not been resolved, mainly related to the idea of the game. In addition, two Postmortems will be made online, one on Monday and another on Friday in order to see the status of each member's individual tasks in order to react according to how the project progresses.
+For the whole process to work, it requires a great effort of communication by the team. Because of this, we plan to hold a face-to-face meeting every Wednesday from 12:00 to 15:00 in order to discuss all those questions or issues that have not been resolved, mainly related to the idea of the game. In addition, two Postmortems will be made online, one on Monday and another on Friday in order to see the status of each member's individual tasks in order to react according to how the project progresses.
 
 * For the Postmortems and to maintain a good communication between members, we will constantly use the Discord application and to share all the necessary documents we will use Google drive.
 
