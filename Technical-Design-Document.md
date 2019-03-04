@@ -384,10 +384,10 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 * Finish all enemies
 #### 0.8
 * Add 1 vehicle
-* Add 1 map
 * Initial skippable cinematic
 #### 0.9
 * Add 1 vehicle
+* test cooperative with all tanks
 #### 1.0 (Alpha)
 * Testing
 #### Gold
