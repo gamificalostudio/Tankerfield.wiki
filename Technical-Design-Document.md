@@ -314,11 +314,11 @@ But as the game will be presented in UPC CITM Computers, we will give priority t
 
 |Parts          |UPC CITM Computers                   |Minimum requirements|
 |---------------|-------------------------------------|--------------------|
-|CPU            |Intel Core i7-27200QM @2.2GHZ (8CPUs)||
-|GPU            |nVidia 4200M                         ||
-|Free RAM       |100MB                                ||
-|Free disk space|200MB                                ||
-|SO             |Windows 10                           ||
+|CPU            |Intel Core i7-27200QM @2.2GHZ (8CPUs)|Intel Core Pentium  |
+|GPU            |nVidia 4200M                         |Integrated graphics |
+|Free RAM       |100MB                                |100MB               |
+|Free disk space|200MB                                |200MB               |
+|SO             |Windows 10                           |Windows 10          |
 
 ## Performance budget
 
