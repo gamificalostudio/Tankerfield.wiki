@@ -21,6 +21,6 @@
   * [[Branching policy|Technical-Design-Document#Branching-policy]]
   * [[Version list|Technical-Design-Document#Version-list]]
   * [[External libraries|Technical-Design-Document#External-libraries]]
-  * [[Build delivery method]]
+  * [[Build delivery method|Technical-Design-Document#Build-delivery-method]]
 * [[QA Plan | qa-plan]]
 * [[Production plan | production-plan]]
