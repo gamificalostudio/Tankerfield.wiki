@@ -379,14 +379,13 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 * Finish all Skills
 * Finish all bonuses
 #### 0.7
-* Add 1 vehicle
+* Add 2 vehicle
 * Add 1 map
 * Finish all enemies
 #### 0.8
 * Add 1 vehicle
 * Initial skippable cinematic
 #### 0.9
-* Add 1 vehicle
 * test cooperative with all tanks
 #### 1.0 (Alpha)
 * Testing
