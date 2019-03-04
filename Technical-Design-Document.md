@@ -340,6 +340,56 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 
 ## Version list
 
+### Build
+
+#### 0.0
+* Code base(All modules and systems)
+* Save/Load
+#### 0.1
+* Tank/Unit control (movement & shooting)
+* Static enemies, you can shoot at them and they die
+* Camera
+* Gamepad controller
+* Isometric testing map
+#### 0.2
+* Enemies moving (pathfinding)
+* Enemies attack
+* First IA
+* Map + audio
+#### 0.3
+* Enemy spawn, waves & rounds
+* 2 enemies (weak and strong)
+* UI
+* Splitscreen & cooperative
+#### 0.4
+* 4 Skills
+* 4 Bonus
+* Progressive difficulty
+* Main menu
+#### 0.5 (Vertical Slice)
+* All previous requirements
+* Balance and testing
+* Tutorial
+#### 0.6
+* Adjust the mechanics with the feedback we’ve received from our first playable demo
+* Add 2 perks
+* Add 2 enemies
+#### 0.7
+* Leaderboard
+* Add 1 vehicle
+* Add 1 map
+* Add 2 enemies
+#### 0.8
+* Add 1 vehicle
+* Add 1 map
+* Initial skippable cinematic
+#### 0.9
+* Add 1 vehicle
+#### 1.0 (Alpha)
+* Testing
+#### Gold
+* Testing & add details
+
 ## External libraries
 We use as the main external library the Simple DirectMedia Layer ([SDL](https://www.libsdl.org/)). We will also use [Brofiler](http://www.brofiler.com/#services) to measure how much time takes every process. Another external library that will be necessary is Pugixml ([pugixml](https://pugixml.org/)), to read and write .xml files.
 * Pugui
