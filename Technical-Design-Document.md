@@ -355,13 +355,13 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 * Isometric testing map
 #### 0.2
 * Enemies moving (pathfinding)
+* UI in game
+* Map
+* Enemy spawn, waves & rounds
+#### 0.3
 * Enemies attack
 * First IA
-* Map + audio
-#### 0.3
-* Enemy spawn, waves & rounds
 * 2 enemies (weak and strong)
-* UI
 * Splitscreen & cooperative
 #### 0.4
 * 4 Skills
