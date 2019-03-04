@@ -62,7 +62,7 @@ PHOTO
 * [[Home|home]]
 * [[General analysis of the original game|general-analysis-of-the-original-game]]
 * [[Game Design Document|game-design-document]]
-* [[UI Document|ui-document]]
+* [[User Interface Document|user-interface-document]]
 * [[Audio bible|audio-bible]]
 * [[Art bible|art-bible]]
 * [[Technical Design Document|technical-design-document]]
