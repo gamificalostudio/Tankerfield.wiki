@@ -34,6 +34,8 @@ The objective of this first milestone is to establish and write all the informat
 
 The elements of which this milestone consists are based on all those elements necessary to make a playable version of our project to check how good the initial idea is. From there, tests will be carried out to enhance the elements that work and eliminate or change those that do not.
 
+<img width="160" height="160" src="https://i.gyazo.com/2e85924c5895285c6f2a062e7beeea15.png">
+
 ### Alpha:
 
 This milestone aims to develop all the remaining elements of the game and create a very advanced version with everything that will include it, after having made an intense phase of testing.
