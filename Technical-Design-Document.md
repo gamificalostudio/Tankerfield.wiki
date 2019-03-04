@@ -322,7 +322,7 @@ But as the game will be presented in UPC CITM Computers, we will give priority t
 
 ## Performance budget
 
-Our game will run at 60 fps.
+The video game runs at 60 frames per second. It allows the user to use v-sync and limit the maximum frames per second.
 
 ## Branching policy
 
