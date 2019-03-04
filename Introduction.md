@@ -1,1 +1,0 @@
-Welcome to the Tech Design Document of Tankerfield. The language we use for this project is C++.
