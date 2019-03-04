@@ -237,3 +237,5 @@ int variable = NULL;
 void MyFunction();
 ```
 Lastly, note that there is no blank line of code between the comment and the code.
+
+## 8. Line breaking
