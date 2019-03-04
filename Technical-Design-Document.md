@@ -411,7 +411,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 ### Software:
 * Visual Studio
 * Windows 10 Pro 
-* SDL 
+* SDL 2.0
 
 * Illustrator
 * Photoshop
