@@ -78,14 +78,14 @@ Foo var = {
 
 ## 4. Spacing
 
--For unary operators, no space is needed.
+- For unary operators, no space is needed.
 ```c++
 i++;
 ```
 ```c++
 ++i;
 ```
--For binary operators, two spaces are required, one to the left and one to the right of the operator.
+- For binary operators, two spaces are required, one to the left and one to the right of the operator.
 ```c++
 sum = a + b;
 sub = a - b;
@@ -93,11 +93,11 @@ mult = a * b;
 div = a / b;
 mod = a % b;
 ```
--For ternary operators, two spaces are also required, in the same way as binary operators.
+- For ternary operators, two spaces are also required, in the same way as binary operators.
 ```c++
 a > b ? true : false;
 ```
--Spacing in the colon operator, for example, used in classes or range-based loops, works the same way as binary and terniary operators.
+- Spacing in the colon operator, for example, used in classes or range-based loops, works the same way as binary and terniary operators.
 ```c++
 class DerClass : public BaseClass
 {
@@ -108,11 +108,11 @@ for(auto& var : vars)
 
 }
 ```
--Whenever declaring, defining or calling a function, place a space to the right of the coma.
+- Whenever declaring, defining or calling a function, place a space to the right of the coma.
 ```c++
 void MyFunction(int a, int b);
 ```
--In terms of pointers and references, the spacing is also very relevant.
+- In terms of pointers and references, the spacing is also very relevant.
 When declaring or using in general a pointer or a reference, the reprentation icon (* or &) goes just at the right of its type, without a space. Then, add a space between the representation icon and the name of the pointer or reference.
 ```c++
 int* pointer = nullptr;
@@ -120,11 +120,11 @@ int& reference = NULL;
 int MyFunction(int* par1);
 int MyFunction(int& par1);
 ```
-Whenever passing a memory address in a function call, no spacing is needed, like so:
+- Whenever passing a memory address in a function call, no spacing is needed, like so:
 ```c++
 Function(&ref);
 ```
-In the last place, when using pragma comments there needs to be a space after the first parenthesis and another space before the last parenthesis, like so:
+- In the last place, when using pragma comments there needs to be a space after the first parenthesis and another space before the last parenthesis, like so:
 ```c++
 #pragma comment ( lib, "Library" )
 ```
