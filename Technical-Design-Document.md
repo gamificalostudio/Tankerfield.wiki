@@ -413,7 +413,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 * Windows 10 Pro 
 * SDL 2.0
 
-* Illustrator
-* Photoshop
+* Adobe Illustrator
+* Adobe Photoshop
 * 
 
