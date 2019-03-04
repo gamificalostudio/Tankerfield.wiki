@@ -63,7 +63,7 @@ On March 12 of 2012 an editor that let users create their own maps was released[
 
 ### Yuri's Revenge
 Yuri's revenge is an expansion for Command and Conquer: Red Alert 2 released on October 10, 2001 by EA Games.
-It follows the story of Yuri, who has created its own army and is trying to take over the world [<sup>6</sup>][<sup>7</sup>].
+It follows the story of Yuri, who has created its own army and is trying to take over the world [<sup>6</sup>] [<sup>7</sup>].
 It adds new allied and soviet units, single player campaings, multiplayer options, cooperative campaigns, cutscenes and a new faction, Yuri's army [<sup>4</sup>].
 When it was released it was the biggest expansion ever developed by Westwood Studio [<sup>4</sup>].
 
