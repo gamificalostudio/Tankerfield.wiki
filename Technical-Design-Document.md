@@ -394,7 +394,12 @@ It is also important to mention how the pushes, merges and pulls work in this ca
 We use as the main external library the Simple DirectMedia Layer ([SDL](https://www.libsdl.org/)). We will also use [Brofiler](http://www.brofiler.com/#services) to measure how much time takes every process. Another external library that will be necessary is [Pugixml](https://pugixml.org/), to read and write .xml files.
 
 It is important to mention the Standard Template Library ([STL](https://en.wikipedia.org/wiki/Standard_Template_Library)), even though is not an external library.
+
 ## Build delivery method
+
+The team will upload a release every week on the [GitHub release section](https://github.com/gamificalostudio/Tankerfield/releases). 
+
+The release consists of a .ZIP file with the necessary files to run the program and an executable .EXE to play the videogame.
 
 ## Needed assets to develop
 ### Hardware:
