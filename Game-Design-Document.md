@@ -25,6 +25,7 @@ The secondary shoot is weaker and have infinite ammo. You start with it.
 * **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
 are random, changing since simple ammo for your weapon to new wepons or upgrades.
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
+* **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones.
