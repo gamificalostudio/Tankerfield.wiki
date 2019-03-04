@@ -10,11 +10,15 @@ For the whole process to work, it requires a great effort of communication by th
 
 For PostMortems and to maintain a good communication between members, we will constantly use the Discord application and to share all the necessary documents we will use Google drive.
 
-# Milestsones:
+# General Calendar of work:
+
+
+
+## Milestsones:
 
 As the project progresses, we will have to complete four fixed deliveries. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
 
-## Concept Discovery:
+### Concept Discovery:
 
 The objective of this first milestone is to establish and write all the information required by the following documents plus an analysis of the game from which we started. In addition, there will be a presentation with the publisher in order to attract their attention to our project and make an investment with which to create the best version of the game.
 
@@ -26,14 +30,14 @@ The objective of this first milestone is to establish and write all the informat
 * QA Plan        
 * Production Plan        
 
-## Vertical Slice:
+### Vertical Slice:
 
 The elements of which this milestone consists are based on all those elements necessary to make a playable version of our project to check how good the initial idea is. From there, tests will be carried out to enhance the elements that work and eliminate or change those that do not.
 
-## Alpha:
+### Alpha:
 
 This milestone aims to develop all the remaining elements of the game and create a very advanced version with everything that will include it, after having made an intense phase of testing.
 
-## Gold:
+### Gold:
 
 Once the Alpha of the game is done, nothing new will be implemented that could influence the gameplay of the game. It will focus especially for this milestone in correcting those bugs that may arise or that have been dragged. The last phase of testing will also be carried out, from which the final version will be released.
