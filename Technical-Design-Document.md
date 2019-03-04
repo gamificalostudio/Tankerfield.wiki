@@ -17,7 +17,7 @@ Welcome to the Tech Design Document of Tankerfield. The language we use for this
 
 In this UML you can see the main structure will have the code. 
 However, this may evolve during the development process. 
-
+![UML](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/TDD/UML%20TDD.png)
 ## Code style
 
 ### 1. Introduction
