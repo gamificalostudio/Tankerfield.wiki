@@ -15,7 +15,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 * **Accessible**: Game is easy to learn.
 
 ## Game Flow
-![](https://i.gyazo.com/0c2936a6936ffd279ca874146574406b.png)
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow.png?raw=true)
 ## Narrative Structure
 
 ## Gameplay
