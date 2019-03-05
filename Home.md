@@ -10,7 +10,12 @@ Each one of you will control a tank and defend against enldess rounds of invader
 
 **Follow us:**
 
-[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/gamificalostudio) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/gamificalo) [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/instagram-188-498425.png">](https://www.instagram.com/gamificalo/) [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/gmail-25-569503.png">](gamificalostudio@gmail.com)
+[<img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/gamificalostudio)
+[<img width="64" height="64" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/gamificalo)
+[<img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/instagram-188-498425.png">](https://www.instagram.com/gamificalo/)
+[<img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/gmail-25-569503.png">](gamificalostudio@gmail.com)
+[<img width="64" height="64" src="http://icons.iconarchive.com/icons/dakirby309/simply-styled/256/YouTube-icon.png">](https://www.youtube.com/channel/UChu7emIdBLQ5CFS9prOuySg)
+
 
 
 # Memebers
