@@ -84,7 +84,7 @@ The pause menu consists of a panel **p-4** that emerges from below to the center
 * **(l-30) Panel Name** 
 * **(b-30) Resume** removes pause mode and return to the game
 * **(b-30) Options**  opens the window 1.3 
-* **(b-30) Back to Menu** finishes the current game, saves it and opens 1.Main Menu.
+* **(b-30) Main Menu** finishes the current game, saves it and opens 1.Main Menu.
 
 ## 3. Game Over Menu 
 
@@ -108,7 +108,7 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 * **(t-2) Leaderboard** contains all the information of the games in the top 10
 * **(p-2) Panel**
   * **(b-40) Try Again** starts a new game
-  * **(b-41) Back to Menu** finishes the current game, saves it and opens 1.Main Menu
+  * **(b-41) Main Menu** finishes the current game, saves it and opens 1.Main Menu
 
 ## 4. Flow Diagrams
 
