@@ -8,7 +8,8 @@ Each one of you will control a tank and defend against enldess rounds of invader
   <img width="600" height="600" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/GroupPhoto.png">
 </p>
 
-**Follow us:**
+
+<p align="center">**Follow us:**</p>
 
 <p align="center">
   <a href="https://github.com/gamificalostudio"> <img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">
@@ -110,3 +111,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+<p align="right">
+<a href="https://github.com/gamificalostudio/Tankerfield/wiki/General-analysis-of-the-original-game">
+<img border="0" alt="" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
