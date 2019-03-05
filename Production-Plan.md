@@ -47,17 +47,11 @@ To reach our goal of creating _Tankerfield_, we have different milestones in whi
 
 As the project progresses, we will have to complete **four fixed deliveries**. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
 
+The duration of the project consists of 14 weeks, 2 for the Concept discovery, 6 for the Vertical slice, 4 for the Alpha and 2 for the Gold.
+
 ### Concept Discovery (11th March) :
 
 The objective of this first milestone is to establish and write all the information required by the following documents plus an analysis of the game from which we started. In addition, there will be a presentation with the publisher in order to attract their attention to our project and make an investment with which to create the best version of the game.
-
-* Game Design Document      
-* User Interface Document        
-* Audio Bible        
-* Art Bible        
-* Technical Design Document     
-* Quality Assurance Plan        
-* Production Plan
 
 ### Sprint 1: (25/2/2019) 
 **Duration:** 1 week.
