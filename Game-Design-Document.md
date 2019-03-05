@@ -49,10 +49,10 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 |   | Ammo  | Bonus  | Abilities| 
 |---|---|---|---|
-| Basic Enemies  | X (only 1 for 1 player)|  X  |   |
-| Reward Zones  | X ( unit of max ammunition for all the players or 1-3 units of max ammunition for one player)|  X (2-4 bonus) | X |
-| Completing rounds  | | X (1 bonus only)  |   |
-| Bosses |  | X (4 bonus) | X (1 ability) | 
+| Basic Enemies  | X |  X  |   |
+| Reward Zones  | X |  X  | X |
+| Completing rounds  | | X |   |
+| Bosses |  | X | X  | 
 ### Controls
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
