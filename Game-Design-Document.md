@@ -60,3 +60,13 @@ This are the types of rewards that the player receives by killing enemies, bosse
 ### Target
 The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
 ***
+
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/General-analysis-of-the-original-game">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
+
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/User-Interface-Document">
+<img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
