@@ -15,7 +15,7 @@ Each one of you will control a tank and defend against enldess rounds of invader
   <a href="https://twitter.com/gamificalo"> <img width="64" height="64" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">
   <a href="https://www.instagram.com/gamificalo/"> <img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/instagram-188-498425.png">
   <a href="https://www.youtube.com/channel/UChu7emIdBLQ5CFS9prOuySg"> <img width="70" height="70" src="http://icons.iconarchive.com/icons/dakirby309/simply-styled/256/YouTube-icon.png">
-  <a gamificalostudio@gmail.com> <img width="70" height="70" src="https://cdn.iconscout.com/icon/free/png-256/gmail-25-569503.png">
+  <a href="mailto:gamificalostudio@gmail.com"> <img width="70" height="70" src="https://cdn.iconscout.com/icon/free/png-256/gmail-25-569503.png">
 </p>
 
 # Memebers
