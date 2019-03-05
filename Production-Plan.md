@@ -13,6 +13,8 @@ On the other hand, it will allow us to keep a total record of the estimated and 
 
 ![](https://i.gyazo.com/d98a5c06d8018e01e80caa5e4625c56c.png)
 
+Click [here](https://docs.google.com/spreadsheets/d/113tm7NAg_KK83d1rDMhxiy8_wCKlocxPwiix-iR6Y-M/edit#gid=0) to go to excel.
+
 ## Meetings and Postmortems:
 
 
@@ -23,11 +25,11 @@ For the Postmortems and to maintain a good communication between members, we wil
 ![](https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png)
 
 # General Calendar of work:
-To reach our goal of creating Tankerfield, we have different milestones in which we have divided and classified the most important parts of our game.
+To reach our goal of creating _Tankerfield_, we have different milestones in which we have divided and classified the most important parts of our game.
 
 ## Milestones and sprints:
 
-As the project progresses, we will have to complete four fixed deliveries. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
+As the project progresses, we will have to complete **four fixed deliveries**. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
 
 ### Concept Discovery (11th March) :
 
@@ -42,9 +44,9 @@ The objective of this first milestone is to establish and write all the informat
 * Production Plan
 
 ### Sprint 1: (25/2/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content: 
+**Content:**
 * Welcome Page of the wiki
 * Half Game Design Document      
 * User Interface Document        
@@ -53,9 +55,9 @@ Content:
 * Production Plan
 
 ### Sprint 2: (4/3/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content: 
+**Content:**
 * Quality Assurance Plan 
 * Audio Bible   
 * Analysis of the original game
@@ -70,15 +72,15 @@ Content:
 The elements of which this milestone consists are based on all those elements necessary to make a playable version of our project to check how good the initial idea is. From there, tests will be carried out to enhance the elements that work and eliminate or change those that do not.
 
 ### Sprint 3: (11/3/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.0): 
+**Content** (Build 0.0): 
 * All Modules and functions we will needed.
 
 ### Sprint 4: (18/3/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.1):
+**Content** (Build 0.1):
 * Gamepad Controller .
 * Player Control.
 * First version of basic enemy.
@@ -86,27 +88,27 @@ Content (Build 0.1):
 
 
 ### Sprint 5: (25/3/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.2):
+**Content** (Build 0.2):
 * First map version.
 * enemy movement with pathfinding.
 * UI in game.
 * Game loop.
 
 ### Sprint 6: (1/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.3):
+**Content** (Build 0.3):
 * Diferent enemies.
 * Cooperative.
 * Splitscreen.
 * First IA and behaivor of enemies.
 
 ### Sprint 7: (8/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.4):
+**Content** (Build 0.4):
 * First skills and bonuses.
 * First Boss.
 * Progressive difficulty.
@@ -114,9 +116,9 @@ Content (Build 0.4):
 
 
 ### Sprint 8: (15/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.5): 
+**Content** (Build 0.5): 
 * Tutorial.
 * leaderboard + Score.
 * Test and polish.
@@ -130,38 +132,38 @@ Content (Build 0.5):
 This milestone aims to develop all the remaining elements of the game and create a very advanced version with everything that will include it, after having made an intense phase of testing.
 
 ### Sprint 9: (15/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.6): 
+**Content** (Build 0.6): 
 * All skills.
 * All bonuses.
 * Adjust the mechanics with the feedback we’ve received from our first playable demo.
 
 ### Sprint 10: (15/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 0.7): 
+**Content** (Build 0.7): 
 * 2 Vehicles.
 * 2nd map.
 * All enemies .
 
 ### Sprint 11: (15/4/2019) 
-Duration: 5 days.
+**Duration:** 5 days.
 
-Content (Build 0.8): 
+**Content** (Build 0.8): 
 * Last vehicle.
 * Skippable cinematic.
 
 ### Sprint 12: (15/4/2019) 
-Duration: 2 days.
+**Duration:** 2 days.
 
-Content (Build 0.9): 
+**Content** (Build 0.9): 
 * Test cooperative with all tanks.
 
 ### Sprint 13: (15/4/2019) 
-Duration: 1 week.
+**Duration:** 1 week.
 
-Content (Build 1.0): 
+**Content** (Build 1.0 Alpha): 
 * Test All.
 * Presentation.
 
@@ -174,15 +176,13 @@ Content (Build 1.0):
 Once the Alpha of the game is done, nothing new will be implemented that could influence the gameplay of the game. It will focus especially for this milestone in correcting those bugs that may arise or that have been dragged. The last phase of testing will also be carried out, from which the final version will be released.
 
 ### Sprint 14: (15/4/2019) 
-Duration: 1 week.
-
-Content (Build 1.0): 
+**Duration:** 1 week.
+**:Content:** 
 * Adjust with the feedback we’ve received from our Alpha.
 
-### Sprint 15: (15/4/2019) 
-Duration: 1 week.
+### Sprint 15: (15Duration: 1 week.
 
-Content (Build 1.0): 
+ContentCoBuild 1.0t**  (Gold): 
 * Last test and polish.
 * Prepare the presentation.
 
@@ -190,9 +190,9 @@ Content (Build 1.0):
 ![](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)
 
 # Risk and Contingency List
-To avoid possible cases that may interfere negatively with the development of the project, we have created a list of all the risks that may arise with the most optimal solutions to prevent how we will react to these cases.
+To avoid possible cases that may interfere negatively with the development of the project, we have created a **list of all the risks** that may arise with the **most optimal solutions** to prevent how we will react to these cases.
 
-The consequences of each problem that may arise will not be the same, and their probability of occurrence will vary depending on several factors. therefore, we have established a degree of probability and impact of its consequences on the project for each risk based on the following interval:
+The consequences of each problem that may arise will not be the same, and their probability of occurrence will vary depending on several factors. therefore, we have established a degree of **probability** and **impact** of its consequences on the project for each risk based on the following interval:
 
 * Very Low
 * Low
