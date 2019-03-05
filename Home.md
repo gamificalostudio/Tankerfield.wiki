@@ -9,7 +9,9 @@ Each one of you will control a tank and defend against enldess rounds of invader
 </p>
 
 
-<p align="center">**Follow us:**</p>
+<p align="center">
+  <b>Follow us</p>
+</p>
 
 <p align="center">
   <a href="https://github.com/gamificalostudio"> <img width="64" height="64" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">
