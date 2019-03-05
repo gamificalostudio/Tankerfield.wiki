@@ -79,11 +79,19 @@ story style [<sup>2</sup>]
 <col style="width: 201px">
 </colgroup>
   <tr>
-    <td class="tg-uys7">Previous</td>
-    <td class="tg-baqh">Top</td>
-    <td class="tg-baqh">Next</td>
+ <td class="tg-baqh">Top</td>
   </tr>
 </table>
+
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
+
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Game-Design-Document">
+<img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
 
 [<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
 [<sup>2</sup>]: https://www.pcgamer.com/funny-self-aware-and-still-fun-today-command-conquer-red-alert-2-holds-up/
