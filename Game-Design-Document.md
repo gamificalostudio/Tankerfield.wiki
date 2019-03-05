@@ -31,7 +31,7 @@ The secondary shot is weaker and have infinite ammo. The player starts with it.
 * **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Game Rewards
-This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones.
+This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
 * **Abilities**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
@@ -47,6 +47,12 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * 10 seconds double damage.
   * **Implosion**: All enemies inside 5 meters of radious from the player die.
 
+|   | Bonus  | Abilities| Ammo  | 
+|---|---|---|---|
+| Basic Enemies  | X  |   | X (only 1 for 1 player)| 
+| Reward Zones  | X (2-4 bonus) | X | X ( unit of max ammunition for all the players or 1-3 units of max ammunition for one player)| 
+| Completing rounds  | X (1 bonus only)|   |   |
+| Bosses | X (4 bonus) | X (1 ability) |   |
 ### Controls
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
