@@ -1,15 +1,15 @@
 # How are we going to organize:
 During the course of the project, we will use the union of the following two agile methodologies: Kanban and Scrum. 
 
-* As a result, we plan to use ClickUp as the main tool, which allows us to keep track of the tasks to be performed, establishing deadlines in order of importance, and provides us with a shared calendar linked to a Kanban style board. The set of these characteristics, among others, provides us with the ability to maintain an updated view of the current status of the project for all team members.
+As a result, we plan to use ClickUp as the main tool, which allows us to keep track of the tasks to be performed, establishing deadlines in order of importance, and provides us with a shared calendar linked to a Kanban style board. The set of these characteristics, among others, provides us with the ability to maintain an updated view of the current status of the project for all team members.
 
 <p align="center">
   <img src="https://i.gyazo.com/eadb14b46ef0c16e09a6f5a2f1313910.png">
 </p>
 
-* In addition, we will do two weekly sprints to keep a more concrete track of all the tasks that are being done in parallel to solve possible problems that may arise during the development of each one before each build, maintaining a rate of 1 build per week. For this, we will use the Excel tool of the Google drive to distribute the tasks to be realized in each sprint based on the available time of each member. 
+In addition, we will do two weekly sprints to keep a more concrete track of all the tasks that are being done in parallel to solve possible problems that may arise during the development of each one before each build, maintaining a rate of 1 build per week. For this, we will use the Excel tool of the Google drive to distribute the tasks to be realized in each sprint based on the available time of each member. 
 
-* On the other hand, it will allow us to keep a total record of the estimated and dedicated time of all the tasks performed before the current sprint and the same sprint separately, where once the current sprint is finished, these tasks go to the total registry and will be filled the sprint with the next tasks. In this way we can calculate the Log of average estimation deviation automatically and we will have a reference of the time that each member spends, which will allow us to redistribute the tasks to improve the efficiency of the team.
+On the other hand, it will allow us to keep a total record of the estimated and dedicated time of all the tasks performed before the current sprint and the same sprint separately, where once the current sprint is finished, these tasks go to the total registry and will be filled the sprint with the next tasks. In this way we can calculate the Log of average estimation deviation automatically and we will have a reference of the time that each member spends, which will allow us to redistribute the tasks to improve the efficiency of the team.
 
 ![](https://i.gyazo.com/d98a5c06d8018e01e80caa5e4625c56c.png)
 
