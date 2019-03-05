@@ -23,7 +23,9 @@ In addition, we will do one weekly sprints to keep a more concrete track of all 
 
 On the other hand, it will allow us to keep a total record of the estimated and dedicated time of all the tasks performed before the current sprint and the same sprint separately, where once the current sprint is finished, these tasks go to the total registry and will be filled the sprint with the next tasks. In this way we can calculate the Log of average estimation deviation automatically and we will have a reference of the time that each member spends, which will allow us to redistribute the tasks to improve the efficiency of the team.
 
-![](https://i.gyazo.com/d98a5c06d8018e01e80caa5e4625c56c.png)
+<p align="center">
+  <img src="https://i.gyazo.com/d98a5c06d8018e01e80caa5e4625c56c.png">
+</p>
 
 Click [here](https://docs.google.com/spreadsheets/d/113tm7NAg_KK83d1rDMhxiy8_wCKlocxPwiix-iR6Y-M/edit#gid=0) to go to excel.
 
@@ -34,7 +36,9 @@ For the whole process to work, it requires a great effort of communication by th
 
 For the Postmortems and to maintain a good communication between members, we will constantly use the Discord application and to share all the necessary documents we will use Google drive.
 
-![](https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png)
+<p align="center">
+  <img src="https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png">
+</p>
 
 # General Calendar of work:
 To reach our goal of creating _Tankerfield_, we have different milestones in which we have divided and classified the most important parts of our game.
