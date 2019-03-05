@@ -270,7 +270,7 @@ int y = NULL;
 The same applies to conditionals, for example:
 ```c++
 if (true)
-    return 1;
+    return example;
 ```
 In the example above, it would be wrong if the return was written right after the condition on the same line.
 
