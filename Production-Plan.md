@@ -66,3 +66,9 @@ Once the Alpha of the game is done, nothing new will be implemented that could i
 ![](https://i.gyazo.com/4cc65cc7314ac42742775d923ac69866.png)
 ![](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)
 ***
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Technical-Design-Document">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
+
+</p>
