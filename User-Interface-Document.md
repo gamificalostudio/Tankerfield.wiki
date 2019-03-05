@@ -38,8 +38,8 @@ Other important elements are:
 * **(i-2) Menu Background** with epic tanks
 * **(i-1) Game Logo** of Tankerfield
 
-### 1.1. & 1.2. Select game windows
->  **1.1. & 1.2. Windows**
+### 1.1. Select game windows
+>  **1.1. Windows**
 ![1.1. & 1.2. Windows](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/1a.jpeg)
 >
 The both windows 1.1 SinglePlayer & 1.2 MultiPlayer are the same except for the l-2 label that changes its text between Single Player and Multiplayer in the corresponding order. Both contain:
@@ -49,6 +49,18 @@ The both windows 1.1 SinglePlayer & 1.2 MultiPlayer are the same except for the 
   * **(l-2) Panel Name** 
   * **(b-6) New Game** creates a new game, deleting the previous one
   * **(b-7) Continue** resumes the current game
+
+### 1.2. Select tank Window 
+>  **1.2. Window**
+![1.2. Window](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/ui_document/1a2.jpeg)
+>
+If you select a new game in window 1.1. the panel p-7 will open where each player will choose the tank of his choice. If it is a single player game, only the elements of player 1 will be shown, if it is multiplayer the 4 will appear as in the previous image.
+
+* **(l-60) Panel Name**
+* **(l-61 to l-64) Player & Number** 
+* **(l-65 to l-68) Player State** indicates with "ready?" when the player is chooising, if it is ready, it will change to "ok"
+* **(i-61 to l-64) Player Tank**  shows the tank that the player currently has selected
+* **(t-2) Tank table** is a board of buttons that serve to select the tank, players can move around the board with the control. Each player must choose a different tank. When a player chooses a tank this will no longer be selectable for the rest. It will be marked with a graphic element (i-64 to 68) on which tank each player is.
 
 ### 1.3. Options Window
 >  **1.3. Window**
@@ -129,7 +141,7 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 
 # In-Game Performance 
 ## Head Up Display (HUD)
-# Screen Layouts
+
 # Sprites
 
 <p >
