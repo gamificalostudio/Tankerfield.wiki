@@ -238,7 +238,7 @@ The header files also need to follow a specific rule. The words need to define t
 
 #endif /* __SAMPLEHEADER_H__ */
 ```
-Any file created in the project must be written in PascalCase. Also, if the file created is a module, the word 'Module' needs to be added at the starting place of the file name, e.g. 'ModuleRender.h'.
+Any file created in the project must be written in PascalCase. Also, if the file created is a module, the word 'Module' needs to be added at the starting place of the file name, e.g. 'ModuleRender.h'. It is obligatory that a .cpp file must have the same name to the correspondent .h file.
 
 ### 7. Comments
 
