@@ -405,5 +405,13 @@ The team will upload a release every week on the [GitHub release section](https:
 
 The release consists of a .ZIP file with the necessary files to run the program and an executable .EXE to play the videogame.
 
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Art-Bible">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
 
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Quality-Assurance-Plan">
+<img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
 
