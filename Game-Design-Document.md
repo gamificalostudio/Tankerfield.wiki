@@ -1,6 +1,6 @@
 ## Introduction
 
-Tankerfield is a cooperative survival action tank game where you have to face round of enemies and stay alive all you and your comrades can. Tankerfield is inspired by Command and Conquer: Red Alert 2, an RTS released in 2000, and the sprites and art are taken from it.
+Tankerfield is a cooperative survival action tank game where the players will have to face rounds of enemies and stay alive all they can. Tankerfield is inspired by Command and Conquer: Red Alert 2, an RTS released in 2000, and the sprites and art are taken from it.
 
 The players will have to create a strategy and cooperate in order to survive every round and achieve the highest scores.
 
@@ -20,25 +20,25 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 ## Gameplay
 ### Mechanics 
-* **Tank Shooter**: The most basic mechanic of our game, you control a tank and you have to shoot with it in order to survive. There are two types of shoots, the main one, that is stronger and have a limited quantity of ammunition. You don't start with the main shoot and you must get it in the **Reward Zones**. You can only have one at the same time. The recharge is automatic when you have no ammo left on the primary magazine or clicking Y on the controller. Is you click Y, you can't shoot during the same time as the automatic recharge.
-The secondary shoot is weaker and have infinite ammo. You start with it.
-* **Reward Zones**: This zones are delimited in the map and give you a reward when you complete the challenge. The rewards
-are random, changing since simple ammo for your weapon to new wepons or upgrades. There are different quests to complete this Zones, that are:
+* **Tank Shooter**: The most basic mechanic of our game, the player controls a tank and have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the **Reward Zones**. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. Is the player click Y, he can't shoot during the same time as the automatic recharge.
+The secondary shot is weaker and have infinite ammo. The player starts with it.
+* **Reward Zones**: This zones are delimited in the map and gives the player a reward when he completes the challenge. The rewards are random, changing since simple ammo for the weapons to new wepons or upgrades. There are different quests to complete this Zones, that are:
   * Kill 15 enemies inside the area.
   * Keep yourself inside the area for 1 minute straight.
   * 
+  *
 * **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
 * **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones.
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
-* **Abilities**: One random ability, if you get one that you already have, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
-  * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
-  * **Laser Shot**: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
-  * **Charged Shot**: This type of shoot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
-    * The first one: its a weak shot, similar to a pistol one. Don't go thought enemies. Consumes 1 bullet and can be shoot immediately.
-    * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. Consumes 2 bullets and can be shoot after 3 seconds mantaining the shot button.
+* **Abilities**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
+  * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
+  * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
+  * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
+    * The first one: its a weak shot, similar to a pistol one. Don't go thought enemies. Consumes 1 bullet and can be shot immediately.
+    * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. Consumes 2 bullets and can be shot after 3 seconds mantaining the shot button.
     * The fully charged: strongest shot: it consumes 3 bullets and requires 6 seconds to charge. It shoots a wave that go thought enemies and do massive damage.
   * **Spectral shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 10 seconds.
 * **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
@@ -56,8 +56,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
 ### Win/Lose Condition:
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
 * **Lose**: The players lose when they all die.
-
-### Target
+### Tutorial
+## Target
 The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
 ***
 
