@@ -8,6 +8,7 @@ This UI Document contains all Tankerfield project user interface. All the inform
 The previous diagram shows the global flow between all menus, splash screens, etc and how to navigate between them. Scenes like the pause menu are only accessible in-game.
 
 ## UI Element Types
+
 All UI elements are identified with a number (id) and a letter (type) in the wireframes. The types are:
 * **(p) Panel**,  its main function is to contain other UI elements
 * **(s) Slider**,  when you move its thumb change its variable that goes from 0 to 1
@@ -18,6 +19,15 @@ All UI elements are identified with a number (id) and a letter (type) in the wir
 * **(tp) Text Panel**, a panel that contains a text  
 * **(it) Input Text**, the users can write on it
 * **(g) Group**, groups several elements
+
+# Design & Art Specifications
+Unlike Red Alert 2, our project, Tankerfield, is a different genre from the RTS so the design of the original UI does not adapt to it. Therefore, we have decided to redesign the UI from scratch and that also implies generating all the art.
+
+## Design
+As our game is a cooperative game, we have taken inspiration from local and survival multiplayer games, a simple and intuitive design, not too loaded that does not distract the player while he is in a game, with the necessary information, period. Some examples are Super Smash Bros for character selection and Black Ops Zombies for HUD.
+
+## Art
+The art of Red Alert 2 follows a military style and our project also contains military elements, especially tanks. The art of our UI will follow a military style simulating the metal of the tanks. This can be seen in more depth in the section of UI within the Art Bible
 
 # Menus Performance
 
