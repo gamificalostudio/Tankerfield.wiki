@@ -131,3 +131,13 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 ## Head Up Display (HUD)
 # Screen Layouts
 # Sprites
+
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Game-Design-Document">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
+
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Audio-Bible">
+<img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
