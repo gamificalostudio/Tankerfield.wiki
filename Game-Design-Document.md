@@ -48,11 +48,15 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * **Implosion**: All enemies inside 5 meters of radious from the player die.
 
 |   | Ammo  | Bonus  | Abilities| 
-|---|---|---|---|
+|:-:|:-:|:-:|:-:|:-:|
 | Basic Enemies  | X |  X  |   |
 | Reward Zones  | X |  X  | X |
 | Completing rounds  | | X |   |
 | Bosses |  | X | X  | 
+   * Basic enemies can only drop 1 max ammo for one player or 1 bonus.
+   * Reward Zones can drop 1 max ammo for everyone or 1-3 max ammo for one player, 2-4 bonus, or 1-2 abilities.
+   * Completing Rounds: 1 bonus can spawn.
+   * Bosses: Can drop 1 ability or 2 bonus.
 ### Controls
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
