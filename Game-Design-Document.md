@@ -47,12 +47,12 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * 10 seconds double damage.
   * **Implosion**: All enemies inside 5 meters of radious from the player die.
 
-|   | Bonus  | Abilities| Ammo  | 
+|   | Ammo  | Bonus  | Abilities| 
 |---|---|---|---|
-| Basic Enemies  | X  |   | X (only 1 for 1 player)| 
-| Reward Zones  | X (2-4 bonus) | X | X ( unit of max ammunition for all the players or 1-3 units of max ammunition for one player)| 
-| Completing rounds  | X (1 bonus only)|   |   |
-| Bosses | X (4 bonus) | X (1 ability) |   |
+| Basic Enemies  | X (only 1 for 1 player)|  X  |   |
+| Reward Zones  | X ( unit of max ammunition for all the players or 1-3 units of max ammunition for one player)|  X (2-4 bonus) | X |
+| Completing rounds  | | X (1 bonus only)  |   |
+| Bosses |  | X (4 bonus) | X (1 ability) | 
 ### Controls
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
