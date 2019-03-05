@@ -1,9 +1,14 @@
 # Index
-
+* [Introduction](#Introduction)
 * [How are we going to organize](#How-are-we-going-to-organize)
 * [General Calendar of work](#General-Calendar-of-work)
 * [Risk and Contingency List](#Risk-and-Contingency-List)
 
+
+# Introduction
+In this document we will present how we will organize ourselves as a group, including all the tools with links to these that we will use. In addition, all meetings and all project sprints will be planned with all the included tasks also shown in a calendar. This calendar will be accompanied by a Gantt chart and all the milestones of the project.
+
+In order to avoid future problems, a list of possible risks has been defined with their degree of possibility and impact with the solutions to which we would turn.
 
 # How are we going to organize:
 During the course of the project, we will use the union of the following two agile methodologies: Kanban and Scrum. 
