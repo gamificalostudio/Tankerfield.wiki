@@ -40,3 +40,12 @@ Aseprite: For making any sprite that we don't own and distribution of all the sp
 
 ![aseprite](https://user-images.githubusercontent.com/25900809/53685278-cd09ed00-3d18-11e9-8160-2b9b1b7f5b8f.jpg)
 
+<p >
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Audio-Bible">
+<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+</a>
+
+<a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Technical-Design-Document">
+<img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
+</a>
+</p>
