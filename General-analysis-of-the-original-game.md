@@ -71,18 +71,6 @@ When it was released it was the biggest expansion ever developed by Westwood Stu
 story style [<sup>2</sup>]
 
 # Similar Games
-
-<table class="tg" style="undefined;table-layout: fixed; width: 604px">
-<colgroup>
-<col style="width: 202px">
-<col style="width: 201px">
-<col style="width: 201px">
-</colgroup>
-  <tr>
- <td class="tg-baqh">Top</td>
-  </tr>
-</table>
-
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki">
 <img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
