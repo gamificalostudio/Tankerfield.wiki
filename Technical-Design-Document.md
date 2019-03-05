@@ -242,6 +242,8 @@ Any file created in the project must be written in PascalCase. Also, if the file
 
 ### 7. Comments
 
+The team needs to write comments whenever the person considers it absolutely necessary. If the code is not so clear, there should be a comment explaining how, why and what is for the code written.
+
 There are many types of comments in C++.
 Firstly, the use of '/* */' will be for commenting the end of a header file (see subsection 6). 
 Secondly, to comment a line of code, the comment needs to be the line before the line of code that is going to be commented. The comment needs to by of the type '//'. Examples:
