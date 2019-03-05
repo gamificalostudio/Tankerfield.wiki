@@ -1,3 +1,10 @@
+# Index
+
+* [How are we going to organize](#How-are-we-going-to-organize)
+* [General Calendar of work](#General-Calendar-of-work)
+* [Risk and Contingency List](#Risk-and-Contingency-List)
+
+
 # How are we going to organize:
 During the course of the project, we will use the union of the following two agile methodologies: Kanban and Scrum. 
 
