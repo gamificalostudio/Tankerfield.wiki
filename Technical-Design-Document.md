@@ -119,7 +119,7 @@ mod = a % b;
 ```c++
 a > b ? true : false;
 ```
-- Spacing in the colon operator, for example, used in classes or range-based loops, works the same way as binary and terniary operators.
+- Spacing in the colon operator, for example, used in classes or range-based loops, works the same way as binary and ternary operators.
 ```c++
 class DerClass : public BaseClass
 {
