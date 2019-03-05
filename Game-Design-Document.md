@@ -45,7 +45,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * **Implosion**: All enemies inside 5 meters of radious from the player die.
 
 ### Controls
-![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
 * **Mid Term Objective**: Complete the Reward Zones to get ammo, get new abilities or upgrade them.
