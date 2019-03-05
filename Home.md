@@ -53,7 +53,15 @@ PHOTO
 <img width="258" height="344" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG_20190125_173100_496.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/YessicaSD) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/YessWhite?lang=es) [<img width="32" height="32" src="http://pluspng.com/img-png/instagram-png-instagram-png-icon-1024.png">](https://www.instagram.com/randomgerbit/)
+
 ---
+>  **QA:** Aitor Vélez Tolosa
+
+<img width="218" height="231" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG-20180819-WA0001.jpg">
+
+[<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/AitorVelez) <img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png"> <img width="32" height="32" src="http://pluspng.com/img-png/instagram-png-instagram-png-icon-1024.png">
+---
+
 
 >  **Art & Audio:** Sergio Gómez Roldán
 
