@@ -33,8 +33,11 @@ This are the types of rewards that the player receives by killing enemies, bosse
 * **Abilities**: One random ability, if you get one that you already have, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
   * **Doble Missile shoot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time you shoot. When upgraded, the explosion covers more ground.  
   * **Laser Shoot**: This shoot is fast and go throught 10 enemies. It does not have to recharge. Every time you upgrade this shoot the laser can go thought 10 enemies more.
-* **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. Types of bonus:
+* **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
   * 20 seconds of infinite ammunition.
+  * 20 seconds double speed.
+  * 10 seconds double damage.
+  * **Implosion**: All enemies inside 5 meters of radious from the player die.
 
 ### Controls
 ![](https://i.gyazo.com/123ce1250a8bb293610fca0927fbfa39.png)
