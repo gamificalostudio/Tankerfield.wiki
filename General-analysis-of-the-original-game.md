@@ -72,12 +72,18 @@ story style [<sup>2</sup>]
 
 # Similar Games
 
-<center>
-
-|Previous| Top | Next |
-|:------:|:---:|:----:|
-
-</center>
+<table class="tg" style="undefined;table-layout: fixed; width: 604px">
+<colgroup>
+<col style="width: 202px">
+<col style="width: 201px">
+<col style="width: 201px">
+</colgroup>
+  <tr>
+    <td class="tg-uys7">Previous</td>
+    <td class="tg-baqh">Top</td>
+    <td class="tg-baqh">Next</td>
+  </tr>
+</table>
 
 [<sup>1</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_2
 [<sup>2</sup>]: https://www.pcgamer.com/funny-self-aware-and-still-fun-today-command-conquer-red-alert-2-holds-up/
