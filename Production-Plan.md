@@ -189,6 +189,129 @@ Content (Build 1.0):
 ![](https://i.gyazo.com/4cc65cc7314ac42742775d923ac69866.png)
 ![](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)
 
+# Risk and Contingency List
+To avoid possible cases that may interfere negatively with the development of the project, we have created a list of all the risks that may arise with the most optimal solutions to prevent how we will react to these cases.
+
+The consequences of each problem that may arise will not be the same, and their probability of occurrence will vary depending on several factors. therefore, we have established a degree of probability and impact of its consequences on the project for each risk based on the following interval:
+
+* Very Low
+* Low
+* Medium
+* High
+* Very High
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Risk</b></th>
+    <th class="tg-yw4l"><b>Probability</b></th>
+    <th class="tg-yw4l"><b>Impact</b></th>
+    <th class="tg-yw4l"><b>Solution</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">A team member decides to leave the team</td>
+    <td class="tg-yw4l">Very Low</td>
+    <td class="tg-yw4l">Very High</td>
+    <td class="tg-yw4l">their work and responsibilities will be redistributed among the rest of the members</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">A team member can not advance their work or is limited for personal reasons (e.x. disease)</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">he or she will contact the leader or management to determine the extent to which you can complete and distribute the remaining tasks among the team members.</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A team member can not advance their work or is limited for technical reasons (e.x their computer stops working)</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">An attempt will be made to find a solution to the problem and until it is solved, the computers of the university will be used in the time they are available. Depending on the situation, tasks that can not be carried out must be redistributed</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">The objectives established by the sprint have not been completed</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">Depending on the time available and the reasons, the delivery time will be extended and, if necessary, what is missing among the team members will be redistributed.</td>
+  </tr>
+
+<tr>
+    <td class="tg-yw4l">The objectives for a milestone have not been completed</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">Very High</td>
+    <td class="tg-yw4l">The unrealized objectives will be in top priority and will be redistributed among team members</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A team member can not participate in the meeting</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">Very Low</td>
+    <td class="tg-yw4l">This will contact the leader or managment to communicate the points of the meeting and the conclusions drawn</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A member who must appear in a presentation does not arrive on time</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">In the case that a member can replace it, it will be done. If this is not the case, the leader will be responsible for presenting his part with the key information</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">The build that has been formed is not valid</td>
+    <td class="tg-yw4l">Very Low</td>
+    <td class="tg-yw4l">Very High</td>
+    <td class="tg-yw4l">In order to avoid that the delivery build is incorrectly formed, we will leave a margin of time to ensure that it is valid and previous versions will be delivered in case the final one is not delivered correctly</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">The game is not balanced, so it's not fun</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">Before each delivery will be left a long period dedicated to the testing and balancing of the game without implementing new factors that affect the gameplay that are not tested</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Some team members do the same job because of confusion</td>
+    <td class="tg-yw4l">Very Low</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">At the beginning of each sprint, each task that each member must carry out will be detailed and the status of each task will be reviewed in the meetings.</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A member of the team unintentionally modifies the work of another member negatively</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l"></td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A member finishes his or her part and runs out of tasks to do</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">Very Low</td>
+    <td class="tg-yw4l">That member will help in the tasks of the rest that are more backward. If it is not necessary, the next task will begin, even if it is not within the current sprint as long as it has been confirmed by the leader that his task is well done</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">An important bug causes a stoppage in the development of a task or several, affecting the development of the project</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">First, the person in charge of QA will be informed, who will be responsible for choosing which members will be necessary to solve the bug according to its importance.</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Some member of the team can not continue their task because it is necessary to finish another task of another member</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">The member who can not progress will help the task that needs to be completed.</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Poor code optimization influences the speed of the game and does not go to the one that should</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">Medium</td>
+    <td class="tg-yw4l">the responsibles for code will have as a priority to fix this problem</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">The writing of the code of each member is different and interferes negatively in the development process.</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">In the TDD is established the way in which the code should be structured and written to avoid similar problems or derivatives</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">A team member has difficulty doing his or her task.</td>
+    <td class="tg-yw4l">High</td>
+    <td class="tg-yw4l">Low</td>
+    <td class="tg-yw4l">This member will communicate with the leader and decide who will help or how tasks will be redistributed.</td>
+  </tr>
+
+</table>
 
 ***
 <p >
