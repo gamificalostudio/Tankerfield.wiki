@@ -105,7 +105,7 @@ The plot is set in a future in the middle of a galactic war, the battles are pla
 
 <p>
 <img  src="https://upload.wikimedia.org/wikipedia/en/1/1f/Empire_Earth.jpg" width="265" height="376"></img>
-<img align="right" src="https://vignette.wikia.nocookie.net/totalannihilation/images/a/a5/Total_Annihilation-_The_Core_Contingency_Box_Cover.jpg/revision/latest?cb=20091125001343" width="300" height="363"></img>
+<img align="right" src="https://media.moddb.com/images/games/1/1/198/00115968-photo-empire-earth-2.jpg" width="363" height="272"></img>
 </p>
 
 <p>
@@ -123,7 +123,7 @@ The plot is set in a future in the middle of a galactic war, the battles are pla
 ---
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki">
-<img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
+<img  border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
 </a>
 
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Game-Design-Document">
