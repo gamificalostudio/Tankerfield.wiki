@@ -17,6 +17,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 ## Game Flow
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow.png?raw=true)
 ## Narrative Structure
+This story begins after the Soviet Union emerged victorious from the Second World War thanks to its military power and Yuri, a Russian who has his own army and a very advanced technology for his time. Yuri after a few years realized that the Soviet Union was not fulfilling what was promised by the alliance they formed, so to get revenge Yuri decided to build a time machine (which does not quite go very well at all ) to recover all his army and attack the Soviet Union. For this reason, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
 
 ## Gameplay
 ### Mechanics 
