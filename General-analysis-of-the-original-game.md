@@ -47,6 +47,17 @@ for a rts(controlls, main mecanics), all this coupled with the improvement of gr
 # Technical profile
 Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
 
+* Windows 95, 98, NT 6.0, 2000, or Millennium
+* Pentium II 266 or better
+* 64 MB of RAM
+* 2 MB of Video RAM
+* 16 bit color
+* 4X CD-ROM drive
+* 100% Microsoft Compatible Mouse
+* Direct Sound Compliant Sound Card
+* 200 MB of additional hard drive space
+* 3D Hardware acceleration (optional)
+
 # History of the game
 
 ## Franchise
