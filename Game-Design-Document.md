@@ -62,14 +62,20 @@ What drops each:
 
 ### Enemies
 
-* Tesla trooper: The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color.
-![tesla trooper](https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG)
+* **Tesla trooper**: The basic enemy of the game. Is the weakest enemy and will appear a lot of them. They attack sorrounding the tank and doing melee attacks. 
+<p align="left">
+  <img width="200" height="200" src="https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG">
+</p>
 
-* Brute: This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops.
-![brute](https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg)
+* **Brute**: This enemy is the mini boss. He will appear in some Reward Zones in the earlier rounds as a boss and will continuously appear in higher rounds to complete the waves of enemies.
+<p align="left">
+  <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg">
+</p>
 
-* T-rex: The T-rex is a mini boss that will appear from a certain amount of rounds. It's bigger than all other units.
-![trex](https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG)
+* **T-rex**: The T-rex is the boss of the game. He will appear every 5 rounds after the round 10 and will be the boss to beat in the Reward Zones after he shows up for the first time.
+<p align="left">
+  <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG">
+</p>
 
 ### Controls
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
