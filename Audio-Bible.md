@@ -2,7 +2,7 @@
 
 # Audio Pillars
 
-# Description
+# Introduction
 
 This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
 
@@ -25,6 +25,8 @@ This is a game project made by students, based on the original game Command and 
 
 ### Voice over and Dialogue
 
+Voice over is vital in this game, since all the missions are explained by the same voice (dir exactament qui). This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching,the creation and destruction of structures and the loss of troops.(falten alguns)
+
 
 
 
@@ -32,7 +34,13 @@ This is a game project made by students, based on the original game Command and 
 
 # Implementation
 
-# Audio assets(?)
+# Audio assets
+
+All audio assets can be found in the following links:
+
+Music
+FX
+Dialogue
 
 
 
