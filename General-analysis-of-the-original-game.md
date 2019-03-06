@@ -72,6 +72,10 @@ When it was released it was the biggest expansion ever developed by Westwood Stu
 story style [<sup>2</sup>]
 
 # Similar Games
+The real-time strategy genre has been relatively stable since 1995 with Warcraft II: Tides of Darkness's release. Since there most of RTS emphasize on the basic elements and trying to improve them.
+
+As Total Annihilation release at 1997, which uses the core mechanics of Command & Conquer, and introduced the first 3D units and terain in RTS games.
+
 - StarCraft II: Wings of Liberty
 - Stronghold
 - Warcraft II: Tides of Darkness
