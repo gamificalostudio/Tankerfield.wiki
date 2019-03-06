@@ -4,6 +4,10 @@
 
 # Description
 
+This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game.
+
+We don't own any of this content(explicar en plan guai)
+
 ### Sound 
 
 Ambience:
