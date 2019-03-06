@@ -1,7 +1,7 @@
 # Index
 * [Introduction](#Introduction)
 * [How are we going to organize](#How-are-we-going-to-organize)
-* [General Calendar of work](#General-Calendar-of-work)
+* [Milestones and sprints](#Milestones-and-sprints)
 * [Risk and Contingency List](#Risk-and-Contingency-List)
 
 
@@ -40,14 +40,10 @@ For the Postmortems and to maintain a good communication between members, we wil
   <img src="https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png">
 </p>
 
-# Milestones and sprints    and overall gantt chart:
+# Milestones and sprints:
 To reach our goal of creating _Tankerfield_, we have different milestones in which we have divided and classified the most important parts of our game. 
 
 As the project progresses, we will have to complete **four fixed deliveries**. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
-
-## :
-
-
 
 The duration of the project consists of 14 weeks, 2 for the Concept discovery, 6 for the Vertical slice, 4 for the Alpha and 2 for the Gold.
 
