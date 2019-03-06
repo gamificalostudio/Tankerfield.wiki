@@ -1,3 +1,5 @@
+# Command & Conquer: Red Alert 2
+---
 # Index
 * [Introduction](#Introduction)
 * [The RTS genre](#The-RTS-genre)
