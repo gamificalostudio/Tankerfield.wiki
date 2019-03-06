@@ -24,6 +24,8 @@ Quality Assurance (QA) Plan
 
 # QA Workflow
 
+#Explain how we got the audio assets?
+
 
 
 
