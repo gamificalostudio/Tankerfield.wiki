@@ -91,7 +91,7 @@ When it was released it was the biggest expansion ever developed by Westwood Stu
 story style [<sup>2</sup>]
 
 # Similar Games
-The real-time strategy genre has been relatively stable since 1995 with Warcraft II: Tides of Darkness's release. Since there most of RTS emphasize on the basic elements and trying to improve them.
+By the time Red Alert 2 launched the real-time strategy genre has been relatively stable since 1995 coinciding with Warcraft II: Tides of Darkness's release. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
 
 As Total Annihilation, released in 1997 and known to be the first game to introduce the first 3D models in RTS, it uses the main mechanics of Command & Conquer, which are the same mechanics establish in most RTS games. 
 The plot is set in a future in the middle of a galactic war, the battles are placed on the surface of different planets and moons. The efforts of the player are centered on constructing a base and an offensive force, and conquering opponents zones. The player is also concerned with gathering resources, to evolve units and terrain. Battles take place against AI in a story-driven campaign, although the Ia quality is pretty low, cause the software doesn't know which units are better for different maps, this produced sometimes ridiculous situations.
