@@ -45,7 +45,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
-  * **Implosion**: All enemies inside 5 meters of radious from the player die.
+  * **Implosion**: All enemies inside 5 meters of radius from the player die.
 
 |   | Ammo  | Bonus  | Abilities| 
 |:-:|:-:|:-:|:-:|
