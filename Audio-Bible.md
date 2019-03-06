@@ -6,21 +6,35 @@
 
 ### Sound 
 
+Ambience:
+
+Weapons/Items:
+
+Enemies/Creatures:
+
+Visual Effects: 
+
+Players:
+
 
 ### Music 
 
-### Dialogue
+Style:
 
-### Animations
+Instrumentation:
+
+Implementation:
+
+### Voice over and Dialogue
 
 
-# References
+# Tech Aspects:
 
 # Implementation
 
-# Samples
+# Audio assets(?)
 
-# Technical Aspects
+
 
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/User-Interface-Document">
