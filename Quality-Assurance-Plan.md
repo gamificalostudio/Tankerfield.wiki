@@ -1,5 +1,12 @@
 Quality Assurance (QA) Plan
 
+# Index
+
+* [Workflows](#Workflows)
+* [Milestone Delivery Protocol](#Milestone)
+* [Bug Properties](#Bug)
+* [Process for Quality Control](#Process)
+* [QA Workflow](#QA)
 
 # Workflows 
 
