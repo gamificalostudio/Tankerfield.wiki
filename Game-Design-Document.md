@@ -64,7 +64,7 @@ What drops each:
 
 * **Tesla trooper**: The basic enemy of the game. Is the weakest enemy and will appear a lot of them. They attack sorrounding the tank and doing melee attacks. 
 <p align="left">
-  <img width="200" height="200" src="https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG">
+  <img width="250" height="200" src="https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG">
 </p>
 
 * **Brute**: This enemy is the mini boss. He will appear in some Reward Zones in the earlier rounds as a boss and will continuously appear in higher rounds to complete the waves of enemies.
