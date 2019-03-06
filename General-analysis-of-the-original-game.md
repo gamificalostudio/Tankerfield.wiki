@@ -47,6 +47,8 @@ for a rts(controlls, main mecanics), all this coupled with the improvement of gr
 # Technical profile
 Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>].
 
+The minimun requirement for the red alert 2 are:
+To play the single player mode it's neede:
 * Windows 95, 98, NT 6.0, 2000, or Millennium
 * Pentium II 266 or better
 * 64 MB of RAM
@@ -57,6 +59,13 @@ Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to 
 * Direct Sound Compliant Sound Card
 * 200 MB of additional hard drive space
 * 3D Hardware acceleration (optional)
+
+To play the multiplayer mode it's needed the previous ones and:
+* 56 Kbps Modem
+* TCP/IP Internet Connection or LAN w/ IPX
+* ISP for Internet Play
+* Pentium II 450 or better
+* 128 MB of RAM
 
 # History of the game
 
