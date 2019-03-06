@@ -37,8 +37,7 @@ Each one of you will control a tank and defend against enldess rounds of invader
 ---
 
 >  **UI:** Aurelio Gamarra Niño
-<img width="160" height="160" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/team_images/IMG_20181227_182532_282.jpg
-">
+<img width="160" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/team_images/IMG_20181227_182532_282.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/alejandro61299) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
