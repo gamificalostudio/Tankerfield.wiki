@@ -104,7 +104,8 @@ The plot is set in a future in the middle of a galactic war, the battles are pla
 </p>
 
 ## Empire Earth 
-
+It is developed by Stainless Steel Studios and released on November 2001. It's the first game of Empire Earth series. The game was inspired by Age of Empires, the big difference between them was that Empire Earth got a bigger historical timeline since prehistory to the future.
+The game requires players to collect resources to construct buildings, produce citizens, and conquer opposing civilizations. But the way Empire Earth comes with some innovative ideas, a moral system that afects units states, units called heroes; The "strategist heroes" that had special abilities like heal nearby units and demoralize enemy's units but got a low attack power, and "warriors heroes" that give encouragement and got a higher attack power.
 <p>
 <img  src="https://upload.wikimedia.org/wikipedia/en/1/1f/Empire_Earth.jpg" width="265" height="376"></img>
 <img align="right" src="https://media.moddb.com/images/games/1/1/198/00115968-photo-empire-earth-2.jpg" width="363" height="272"></img>
