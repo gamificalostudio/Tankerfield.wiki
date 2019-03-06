@@ -4,30 +4,28 @@
 
 # Description
 
-This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game.
-
-We don't own any of this content(explicar en plan guai)-Electronic Arts/Frank Klepacki(composer)
+This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
 
 ### Sound 
 
-Ambience: The game is frenetic and consequently there are sounds reproducing everytime. There are very few moments of silence, and in this moments the ambience sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music it constantly joins the gameplay (Mirar això)
+**Ambience** : The game is frenetic and consequently there are sounds reproducing everytime. There are very few moments of silence, and in this moments the ambience sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music it constantly joins the gameplay (Mirar això)
 
-Characters: 
+**Characters**: 
 
-Purpouse in game: Sound in this game is vital, specifically voice-over sounds and troops sounds.They constantly inform the player about the state of the game. Every action the player performs in-game, gets an immediate response of an audio.
+**Purpouse in game**: Sound in this game is vital, specifically voice-over sounds and troops sounds.They constantly inform the player about the state of the game. Every action the player performs in-game, gets an immediate response of an specific audio.
 
 
 ### Music 
 
-Style:
+**Style**: The music in this game is very energic, which gives the player a sense of powerness that makes users more involved in the gameplay. There are rock and electronic music in the game that perfectly suit the gameplay to create a more frenetic atmosphere.
 
-Genre:
+**Instrumentation**:
 
-Instrumentation:
-
-Implementation:
+**Implementation**:
 
 ### Voice over and Dialogue
+
+
 
 
 # Tech Aspects:
