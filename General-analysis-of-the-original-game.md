@@ -77,7 +77,7 @@ The real-time strategy genre has been relatively stable since 1995 with Warcraft
 As Total Annihilation release at 1997, which uses the core mechanics of Command & Conquer, and introduced the first 3D units and terain in RTS games.
 <p>
 <img align="right" src="https://vignette.wikia.nocookie.net/totalannihilation/images/a/a5/Total_Annihilation-_The_Core_Contingency_Box_Cover.jpg/revision/latest?cb=20091125001343" width="300" height="363"></img>
-<img src="https://media.alienwarearena.com/media/fb86cb2f412ca7cd24b0c3b069e39b64.png" width="340" height="260"></img>
+<img src="https://media.alienwarearena.com/media/fb86cb2f412ca7cd24b0c3b069e39b64.png" width="360" height="290"></img>
 </p>
 
 - StarCraft II: Wings of Liberty
