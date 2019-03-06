@@ -11,7 +11,7 @@ In this document we will present how we will organize ourselves as a group, incl
 In order to avoid future problems, a list of possible risks has been defined with their degree of possibility and impact with the solutions to which we would turn.
 
 # How are we going to organize:
-During the course of the project, we will use the union of the following two agile methodologies: _Kanban _and _Scrum_. 
+During the course of the project, we will use the union of the following two agile methodologies: _Kanban_ and _Scrum_. 
 
 As a result, we plan to use **ClickUp** as the main tool, which allows us to **keep track of the tasks** to be performed, establishing deadlines in order of importance, and provides us with a **shared calendar** linked to a Kanban style board. The set of these characteristics, among others, provides us with the ability to maintain an updated view of the current status of the project for all team members.
 
