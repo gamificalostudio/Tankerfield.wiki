@@ -53,10 +53,9 @@ The game will have two different gamemodes:
 * **Singleplayer**
 * **4 players local cooperrative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
-### Game Rewards
-This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
-* **Weapons**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
+### Weapons
+Weapons change the player's main shot. 
+If they get a weapon they already have, the weapon gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
@@ -74,6 +73,10 @@ This are the types of rewards that the player receives by killing enemies, bosse
 |Charged Shoot Max| 250| 3/30| When Primary Magazine empty  |
 |Spectral | 0 | 1/19 | Each time you shoot |
 |Secondary Shoot| 25 | ∞ | - |
+
+### Game Rewards
+This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
+* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 
 * **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
   * 20 seconds of infinite ammunition.
