@@ -52,7 +52,7 @@ In cooperative, the camera will split on 4 and each one will take a corner, as i
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammunition (ammo)**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
+* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 * **Weapons**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
@@ -60,8 +60,19 @@ This are the types of rewards that the player receives by killing enemies, bosse
     * The first one: its a weak shot, similar to a pistol one. Don't go thought enemies. Consumes 1 bullet and can be shot immediately.
     * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. Consumes 2 bullets and can be shot after 3 seconds mantaining the shot button.
     * The fully charged: strongest shot: it consumes 3 bullets and requires 6 seconds to charge. It shoots a wave that go thought enemies and do massive damage.
-  * **Spectral shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 10 seconds.
-* **Objects**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
+  * **Spectral shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 5 seconds. If it hits a Brute, the posion will reduce Brute's life to a half. T-Rex is immune to this weapon.
+
+| Shot Type  | Damage| Ammunition| Recharge Type| 
+|:-:|:-:|:-:|:-:|
+| Doble Missile | 300 each |  2/12 | Each time you shoot  |
+| Laser  | 75 |  25 | - |
+|Charged Shoot 1| 50 | 3/30| When Primary Magazine empty |
+|Charged Shoot 2| 100| 3/30| When Primary Magazine empty |
+|Charged Shoot Max| 250| 3/30| When Primary Magazine empty  |
+|Spectral | 0 | 1/19 | Each time you shoot |
+|Secondary Shoot| 25 | ∞ | - |
+
+* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
@@ -75,10 +86,10 @@ This are the types of rewards that the player receives by killing enemies, bosse
 | Bosses |  | X | X  | 
 
 What drops each:
-   * Basic enemies can only drop 1 max ammo for one player or 1 bonus.
+   * Basic enemies can only drop 1 max ammo for one player or 1 object.
    * Reward Zones can drop 1 max ammo for everyone or 1-3 max ammo for one player, 2-4 bonus, or 1-2 abilities.
-   * Completing Rounds: 1 bonus can spawn.
-   * Bosses: Can drop 1 ability or 2 bonus.
+   * Completing Rounds: 1 object can spawn.
+   * Bosses: Can drop 1 ability or 2 objects.
 
 ### Enemies
 
