@@ -5,21 +5,21 @@ The game that we get most of the references is Command & Conquer: Red alert 2, t
 
 # Art Style
 ## Tank
-Our players will control a tank, most specifically the Apocalypse tank. We choose this tank because its cool and if the player will see all the time the tank they are playing with, at least the tank be good visually, and second because if there is more than one players playing change the color red of the tank to distinguish between them.
+Our players will control a tank. The tanks will have mainly gray and black colors, and to differentiate each player, shades of colors chosen by them. With this we want to make each player quickly distinguish the others simply by looking at the color. We have decided that they can choose a color from predefined ones so that they feel more comfortable and have that customizable point.
 
 ![apocalypse tank](https://user-images.githubusercontent.com/25900809/53685125-10635c00-3d17-11e9-9e44-78a6acb835d3.PNG)
 
 ## Tesla trooper
-The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color.
+The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
 
 ![tesla trooper](https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG)
 
 ## Brute
-This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops.
+This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops. Like the tesla trooper, the brute is very easy to differentiate thanks to the fact that its body is very large and has different colors both in the head and in the pants, making it also very quick to identify one when you see it
 ![brute](https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg)
 
 ## T-rex
-The T-rex is a mini boss that will appear from a certain amount of rounds. It's bigger than all other units.
+The T-rex is a mini boss that will appear from a certain amount of rounds. We chose the T-rex because we wanted a big unit type to be able to make a tough enemy, it is very big compared to the other units which makes you already have an idea of ​​the power it has.
 
 ![trex](https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG)
 
