@@ -50,7 +50,7 @@ In cooperative, the camera will split on 4 and each one will take a corner, as i
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * **Ammunition (ammo)**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
-* **Abilities**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
+* **Weapons**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
@@ -58,7 +58,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
     * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. Consumes 2 bullets and can be shot after 3 seconds mantaining the shot button.
     * The fully charged: strongest shot: it consumes 3 bullets and requires 6 seconds to charge. It shoots a wave that go thought enemies and do massive damage.
   * **Spectral shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 10 seconds.
-* **Bonus**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
+* **Objects**: Bonus are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
