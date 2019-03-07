@@ -37,8 +37,9 @@ The rewards are random ranging from simple ammo for the weapons to new wepons or
 * **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and bonus in his possession, but will keep the level of upgrades in his future weapons. 
 
 ### Game Modes
-* SinglePlayer 
-* 4 players local cooperrative: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
+The game will have two different gamemodes:
+* **Singleplayer**
+* **4 players local cooperrative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
 ### Camera
 The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
