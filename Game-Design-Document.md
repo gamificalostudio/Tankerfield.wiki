@@ -85,7 +85,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * 10 seconds double damage.
   * **Implosion**: All enemies inside 5 meters of radius from the player die.
   * Heal the player to full live.
-  * Heal all the player 50% of their lives.
+  * Heal all 75% of the total live to the players in a 5x5 area around the player that active the object.
 
 |   | Ammo  | Bonus  | Abilities| 
 |:-:|:-:|:-:|:-:|
