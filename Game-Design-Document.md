@@ -46,9 +46,10 @@ The camera of our game will be isometric and will keep some distance to the play
 In cooperative, the camera will split on 4 and each one will take a corner, as in the image:
 
 ![](https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654)
+
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
+* **Ammunition (ammo)**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
 * **Abilities**: One random ability, if the player gets an ability and already have it, the ability gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different habilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
