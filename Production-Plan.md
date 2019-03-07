@@ -31,7 +31,6 @@ Click [here](https://docs.google.com/spreadsheets/d/113tm7NAg_KK83d1rDMhxiy8_wCK
 
 ## Meetings and Postmortems:
 
-
 For the whole process to work, it requires a **great effort of communication** by the team. Because of this, we plan to hold a **face-to-face** meeting every **Wednesday** from 12:00 to 15:00 in order to discuss all those questions or issues that have not been resolved. In addition, one Postmortem will be made online every **Monday** at 20:00 with a maximum duration of 1 hour, and one online meeting on **Saturday** at 16:00 with a maximum duration of one hour too, in order to see the status of each member's individual tasks in order to react according to how the project progresses.
 
 For the Postmortems and to maintain a good communication between members, we will constantly use the **Discord** application and to share all the necessary documents we will use **Google drive**. The reasons for which we have decided to use Discord are based on the **creation of a server** dedicated especially to work in a group and connected among all. In addition, within this server we can **create different specific channels** to talk or write things in a specific and orderly way. Another feature in favor of the use of this tool is based on the possibility of **sharing different screens of each member simultaneously**, so that the communication problems that may arise when not doing them in person are drastically reduced. As a result, we provide personal comfort by conducting meetings at home each time reducing problems of schedules or trips to reach a meeting in person.
@@ -46,6 +45,8 @@ To reach our goal of creating _Tankerfield_, we have different milestones in whi
 As the project progresses, we will have to complete **four fixed deliveries**. Each delivery will consist of some tasks to be done that we will distribute among team members to complete them and get to have a final version of our game.
 
 The duration of the project consists of 14 weeks, 2 for the Concept discovery, 6 for the Vertical slice, 4 for the Alpha and 2 for the Gold.
+
+**(Click on the photos to open them).**
 
 ## Concept Discovery (11th March) :
 
@@ -77,7 +78,7 @@ The objective of this first milestone is to establish and write all the informat
 [![Concept discovery](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)
         
 ### Gantt chart:
-![](https://i.gyazo.com/16dd119f2fe35844fd24268551d77f3b.png) 
+[![Gold](https://i.gyazo.com/16dd119f2fe35844fd24268551d77f3b.png)](https://i.gyazo.com/16dd119f2fe35844fd24268551d77f3b.png)
 
 ## Vertical Slice (23th April):
 
@@ -137,12 +138,12 @@ The elements of which this milestone consists are based on all those **elements 
 
 ### Calendar:
 ![](https://i.gyazo.com/2e85924c5895285c6f2a062e7beeea15.png)
-![](https://i.gyazo.com/89999f9003f5e7f8b593a635b067f509.png)
-![](https://i.gyazo.com/358e11c387b7b69eb2fd07f5e818ddc5.png)
+[![Gold](https://i.gyazo.com/89999f9003f5e7f8b593a635b067f509.png)](https://i.gyazo.com/89999f9003f5e7f8b593a635b067f509.png)
+[![Gold](https://i.gyazo.com/358e11c387b7b69eb2fd07f5e818ddc5.png)](https://i.gyazo.com/358e11c387b7b69eb2fd07f5e818ddc5.png)
 
 ### Gantt chart:
-![](https://i.gyazo.com/823073b0447203be80421b22759ddb86.png)
-![](https://i.gyazo.com/510076383a7b635fa671f52e99e70f97.png)
+[![Gold](https://i.gyazo.com/823073b0447203be80421b22759ddb86.png)](https://i.gyazo.com/823073b0447203be80421b22759ddb86.png)
+[![Gold](https://i.gyazo.com/510076383a7b635fa671f52e99e70f97.png)](https://i.gyazo.com/510076383a7b635fa671f52e99e70f97.png)
 
 ## Alpha (20th May):
 
@@ -186,11 +187,10 @@ This milestone aims to develop all the **remaining elements of the game** and cr
 
 ### Calendar:
 ![](https://i.gyazo.com/59de718b80c22fbe063be1c39166d38d.png)
-![](https://i.gyazo.com/d2779e0e351fcfd4095e232b1dadcbba.png)
-![](https://i.gyazo.com/0b773b79296ac6676010253712342f69.png)
-
+[![Gold](https://i.gyazo.com/d2779e0e351fcfd4095e232b1dadcbba.png)](https://i.gyazo.com/d2779e0e351fcfd4095e232b1dadcbba.png)
+[![Gold](https://i.gyazo.com/0b773b79296ac6676010253712342f69.png)](https://i.gyazo.com/0b773b79296ac6676010253712342f69.png)
 ### Gantt chart:
-![](https://i.gyazo.com/9da1d1fe08b3f86a456f3dad4592523c.png)
+[![Gold](https://i.gyazo.com/9da1d1fe08b3f86a456f3dad4592523c.png)](https://i.gyazo.com/9da1d1fe08b3f86a456f3dad4592523c.png)
 
 ## Gold (3th June):
 
@@ -211,10 +211,10 @@ Once the Alpha of the game is done, **nothing new will be implemented** that cou
 
 ### Calendar:
 ![](https://i.gyazo.com/4cc65cc7314ac42742775d923ac69866.png)
-![](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)
+[![Gold](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)](https://i.gyazo.com/b757eba0328f6233bcafe6becd5de2d0.png)
 
 ### Gantt chart:
-![](https://i.gyazo.com/bf84ae009fca600f70a20559aa419f6f.png)
+[![Gold](https://i.gyazo.com/bf84ae009fca600f70a20559aa419f6f.png)](https://i.gyazo.com/bf84ae009fca600f70a20559aa419f6f.png)
 
 # Risk and Contingency List
 To avoid possible cases that may interfere negatively with the development of the project, we have created a **list of all the risks** that may arise with the **most optimal solutions** to prevent how we will react to these cases.
@@ -235,101 +235,101 @@ The consequences of each problem that may arise will not be the same, and their 
     <th class="tg-yw4l"><b>Solution</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">A team member decides to leave the team</td>
+    <td class="tg-yw4l">A team member decides to leave the team.</td>
     <td class="tg-yw4l">Very Low</td>
     <td class="tg-yw4l">Very High</td>
-    <td class="tg-yw4l">their work and responsibilities will be redistributed among the rest of the members</td>
+    <td class="tg-yw4l">their work and responsibilities will be redistributed among the rest of the members.</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">A team member can not advance their work or is limited for personal reasons (e.x. disease)</td>
+    <td class="tg-yw4l">A team member can not advance their work or is limited for personal reasons (e.x. disease).</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">High</td>
     <td class="tg-yw4l">he or she will contact the leader or management to determine the extent to which you can complete and distribute the remaining tasks among the team members.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">A team member can not advance their work or is limited for technical reasons (e.x their computer stops working)</td>
+    <td class="tg-yw4l">A team member can not advance their work or is limited for technical reasons (e.x their computer stops working).</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">Medium</td>
-    <td class="tg-yw4l">An attempt will be made to find a solution to the problem and until it is solved, the computers of the university will be used in the time they are available. Depending on the situation, tasks that can not be carried out must be redistributed</td>
+    <td class="tg-yw4l">An attempt will be made to find a solution to the problem and until it is solved, the computers of the university will be used in the time they are available. Depending on the situation, tasks that can not be carried out must be redistributed.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">The objectives established by the sprint have not been completed</td>
+    <td class="tg-yw4l">The objectives established by the sprint have not been completed.</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">Depending on the time available and the reasons, the delivery time will be extended and, if necessary, what is missing among the team members will be redistributed.</td>
   </tr>
 
 <tr>
-    <td class="tg-yw4l">The objectives for a milestone have not been completed</td>
+    <td class="tg-yw4l">The objectives for a milestone have not been completed.</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">Very High</td>
-    <td class="tg-yw4l">The unrealized objectives will be in top priority and will be redistributed among team members</td>
+    <td class="tg-yw4l">The unrealized objectives will be in top priority and will be redistributed among team members.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">A team member can not participate in the meeting</td>
+    <td class="tg-yw4l">A team member can not participate in the meeting.</td>
     <td class="tg-yw4l">High</td>
     <td class="tg-yw4l">Very Low</td>
-    <td class="tg-yw4l">This will contact the leader or managment to communicate the points of the meeting and the conclusions drawn</td>
+    <td class="tg-yw4l">This will contact the leader or managment to communicate the points of the meeting and the conclusions drawn.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">A member who must appear in a presentation does not arrive on time</td>
+    <td class="tg-yw4l">A member who must appear in a presentation does not arrive on time.</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">Medium</td>
-    <td class="tg-yw4l">In the case that a member can replace it, it will be done. If this is not the case, the leader will be responsible for presenting his part with the key information</td>
+    <td class="tg-yw4l">In the case that a member can replace it, it will be done. If this is not the case, the leader will be responsible for presenting his part with the key information.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">The build that has been formed is not valid</td>
+    <td class="tg-yw4l">The build that has been formed is not valid.</td>
     <td class="tg-yw4l">Very Low</td>
     <td class="tg-yw4l">Very High</td>
-    <td class="tg-yw4l">In order to avoid that the delivery build is incorrectly formed, we will leave a margin of time to ensure that it is valid and previous versions will be delivered in case the final one is not delivered correctly</td>
+    <td class="tg-yw4l">In order to avoid that the delivery build is incorrectly formed, we will leave a margin of time to ensure that it is valid and previous versions will be delivered in case the final one is not delivered correctly.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">The game is not balanced, so it's not fun</td>
+    <td class="tg-yw4l">The game is not balanced, so it's not fun.</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">High</td>
-    <td class="tg-yw4l">Before each delivery will be left a long period dedicated to the testing and balancing of the game without implementing new factors that affect the gameplay that are not tested</td>
+    <td class="tg-yw4l">Before each delivery will be left a long period dedicated to the testing and balancing of the game without implementing new factors that affect the gameplay that are not tested.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">Some team members do the same job because of confusion</td>
+    <td class="tg-yw4l">Some team members do the same job because of confusion.</td>
     <td class="tg-yw4l">Very Low</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">At the beginning of each sprint, each task that each member must carry out will be detailed and the status of each task will be reviewed in the meetings.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">A member of the team unintentionally modifies the work of another member negatively</td>
+    <td class="tg-yw4l">A member of the team unintentionally modifies the work of another member negatively.</td>
     <td class="tg-yw4l">Low</td>
     <td class="tg-yw4l">Medium</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">We will use [[Branching policy|Technical-Design-Document#Branching-policy]] to avoid the problem.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">A member finishes his or her part and runs out of tasks to do</td>
+    <td class="tg-yw4l">A member finishes his or her part and runs out of tasks to do.</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">Very Low</td>
-    <td class="tg-yw4l">That member will help in the tasks of the rest that are more backward. If it is not necessary, the next task will begin, even if it is not within the current sprint as long as it has been confirmed by the leader that his task is well done</td>
+    <td class="tg-yw4l">That member will help in the tasks of the rest that are more backward. If it is not necessary, the next task will begin, even if it is not within the current sprint as long as it has been confirmed by the leader that his task is well done.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">An important bug causes a stoppage in the development of a task or several, affecting the development of the project</td>
+    <td class="tg-yw4l">An important bug causes a stoppage in the development of a task or several, affecting the development of the project.</td>
     <td class="tg-yw4l">High</td>
     <td class="tg-yw4l">High</td>
     <td class="tg-yw4l">First, the person in charge of QA will be informed, who will be responsible for choosing which members will be necessary to solve the bug according to its importance.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">Some member of the team can not continue their task because it is necessary to finish another task of another member</td>
+    <td class="tg-yw4l">Some member of the team can not continue their task because it is necessary to finish another task of another member.</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">The member who can not progress will help the task that needs to be completed.</td>
   </tr>
 <tr>
-    <td class="tg-yw4l">Poor code optimization influences the speed of the game and does not go to the one that should</td>
+    <td class="tg-yw4l">Poor code optimization influences the speed of the game and does not go to the one that should.</td>
     <td class="tg-yw4l">Medium</td>
     <td class="tg-yw4l">Medium</td>
-    <td class="tg-yw4l">the responsibles for code will have as a priority to fix this problem</td>
+    <td class="tg-yw4l">the responsibles for code will have as a priority to fix this problem.</td>
   </tr>
 <tr>
     <td class="tg-yw4l">The writing of the code of each member is different and interferes negatively in the development process.</td>
     <td class="tg-yw4l">High</td>
     <td class="tg-yw4l">Low</td>
-    <td class="tg-yw4l">In the TDD is established the way in which the code should be structured and written to avoid similar problems or derivatives</td>
+    <td class="tg-yw4l">In the TDD is established the way in which the code should be structured and written to avoid similar problems or derivatives.</td>
   </tr>
 <tr>
     <td class="tg-yw4l">A team member has difficulty doing his or her task.</td>
