@@ -2,6 +2,8 @@
 
 # Audio Pillars
 
+
+
 # Introduction
 
 This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
@@ -10,7 +12,7 @@ This is a game project made by students, based on the original game Command and 
 
 **Ambience** : The game is frenetic and consequently there are sounds reproducing everytime. There are very few moments of silence, and in this moments the ambience sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music it constantly joins the gameplay (Mirar això)
 
-**Characters**: 
+**Characters**: (cinematic or soldiers?)
 
 **Purpouse in game**: Sound in this game is vital, specifically voice-over sounds and troops sounds.They constantly inform the player about the state of the game. Every action the player performs in-game, gets an immediate response of an specific audio.
 
@@ -21,26 +23,33 @@ This is a game project made by students, based on the original game Command and 
 
 **Instrumentation**:
 
-**Implementation**:
+**Implementation**: 
 
 ### Voice over and Dialogue
 
 Voice over is vital in this game, since all the missions are explained by the same voice (dir exactament qui). This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching,the creation and destruction of structures and the loss of troops.(falten alguns)
 
+There are also video scenes with actors, that explain the story of the game, and keep on explaining until the end of the game, this cinematics can mainly be seen between each map.
 
 
 
-# Tech Aspects:
+# Tech Aspects: 
 
-# Implementation
+
+
+# Implementation: 
+
+
 
 # Audio assets
 
+
+
 All audio assets can be found in the following links:
 
-Music
-FX
-Dialogue
+Link to Music
+Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
+Link to Dialogue
 
 
 
