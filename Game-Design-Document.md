@@ -21,7 +21,7 @@ This story begins after the Soviet Union emerged victorious from the Second Worl
 
 ## Gameplay
 ### Mechanics 
-* **Coopertative*
+* **Coopertative**: The game will have to gamemodes: singleplayer and 4 players local cooperative. The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 * **Tank Shooter**: The most basic mechanic of our game, the player controls a tank and have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the **Reward Zones**. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. Is the player click Y, he can't shoot during the same time as the automatic recharge.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
 * **Reward Zones**: This zones are delimited in the map and gives the player a reward when he completes the challenge. The rewards are random, changing since simple ammo for the weapons to new wepons or upgrades. There are different quests to complete this Zones, that are:
@@ -33,7 +33,10 @@ The secondary shot is weaker and have infinite ammo. The player starts with it.
 * **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Camera
-
+The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
+![](https://media.moddb.com/images/downloads/1/15/14025/roachs_mammoth_tanks_144.png)
+In cooperative, the camera will split on 4 and each one will take a corner, as in the image:
+![](https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654)
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * **Ammo**: 1 unit of max ammunition for all the players or 1-3 units of max ammunition for one player(just 1 if singleplayer).
