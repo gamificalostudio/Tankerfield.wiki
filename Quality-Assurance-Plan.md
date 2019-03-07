@@ -19,7 +19,7 @@ Welcome to the Quality Assurance Plan section. Here, you can read all the necess
 
 ![Internal Milsetones](https://github.com/gamificalostudio/Tankerfield/blob/63c4aa6ca1df6ddca4a974c12ee067911a8f29c0/docs/QA_images/Internal%20Milestone.png?raw=true)
 
-We have planned to make 2 meetings a week, a presential on wednesdays and the online on saturdays. In some days that the depelopment process needs it, we have an optional meeting on Mondays. The build will be made on Fridays and tested on saturdays. Bugs will be fixed on Sundays
+We have planned to make 2 meetings a week, a presential on wednesdays and the online on saturdays. In some days that the depelopment process needs it, we have an optional meeting on Mondays. The build will be made on Fridays and tested on saturdays. Bugs will be fixed on Sundays.
 
 ### External Milestones:
 
