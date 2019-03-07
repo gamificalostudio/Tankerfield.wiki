@@ -94,6 +94,7 @@ What drops each:
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG">
 </p>
 
+* **Enemy Stats**:
 |   | Life | Damage| Speed| 
 |:-:|:-:|:-:|:-:|
 | Tesla Troopers  | 100 |  100  | 1  |
