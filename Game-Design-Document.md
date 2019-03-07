@@ -34,8 +34,11 @@ The secondary shot is weaker and have infinite ammo. The player starts with it.
 
 ### Camera
 The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
+
 ![](https://media.moddb.com/images/downloads/1/15/14025/roachs_mammoth_tanks_144.png)
+
 In cooperative, the camera will split on 4 and each one will take a corner, as in the image:
+
 ![](https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654)
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
