@@ -9,6 +9,8 @@
 
 ## Introduction
 
+Welcome to the Quality Assurance Plan section. Here, you can read all the necessary information about our way to do the Quality Assurance process.
+
 ## Workflows 
 
 ### Pre-production:
@@ -20,6 +22,10 @@
 ## Milestone Delivery Protocol
 
 ## Bug Properties
+
+First off, there is a common Bug Report template for all the team. Whenever a team member finds out a bug, it is needed to write detailed information about it. The bug template is as follows.
+
+* **Title:**
 
 ## Process for Quality Control
 
