@@ -77,14 +77,14 @@ To play the multiplayer mode it's needed the previous ones and:
 ## Command and Conquer: Red Alert 2
 - It puts us in the same situation as Red Alert, a war between the Allies and Russia but both sides have better technology[<sup>3</sup>].
 - Team
-Developed by Westwood studios.
+Developed by Westwood Studios.
 Published by EA.
 Harvard Bonin was its boss of production[<sup>3</sup>].
 Mark Skaggs was its producer[<sup>4</sup>].
-On March 12 of 2012 an editor that let users create their own maps was released[<sup>5</sup>].
+On March 12 of 2012, an editor that let users create their own maps was released[<sup>5</sup>].
 
 ### Yuri's Revenge
-Yuri's revenge is an expansion for Command and Conquer: Red Alert 2 released on October 10, 2001 by EA Games.
+Yuri's revenge is an expansion for Command and Conquer: Red Alert 2 released on October 10, 2001, by EA Games.
 It follows the story of Yuri, who has created its own army and is trying to take over the world [<sup>6</sup>] [<sup>7</sup>].
 It adds new allied and soviet units, single player campaings, multiplayer options, cooperative campaigns, cutscenes and a new faction, Yuri's army [<sup>4</sup>].
 When it was released it was the biggest expansion ever developed by Westwood Studio [<sup>4</sup>].
@@ -95,6 +95,11 @@ story style [<sup>2</sup>]
 # Similar Games
 By the time Red Alert 2 launched the real-time strategy genre has been relatively stable since 1995. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
 
+## Dune II
+<p>
+<img  src="https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg" width="260" height="327"></img>
+<img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Dune_2_screenshot_attack_on_base.jpg/220px-Dune_2_screenshot_attack_on_base.jpg" width="320" height="238"></img>
+</p>
 ## Warcraft II: Tides of Darkness
 Warcraft II is created by Blizzard Entertainment released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
 <p>
