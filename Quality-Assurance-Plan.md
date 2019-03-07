@@ -49,8 +49,9 @@ First off, there is a common Bug Report template for all the team. Whenever a te
 * **Screenshots (optional):** Although is optional, some screenshots definitely help to understand the problem better.
 * **Observations (optional):** Any useful information that the team member considers important.
 
-There are also the labels we will use in the development of the videogame in order to tag the bugs.
+There are also the labels we will use in the development of the videogame in order to tag the bugs. Check them out in the next image. As can be seen, there are the name, color and description of the labels
 
+<img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/QA_images/GitHub_Issues_Labels_Gamificalo_Studio.png">
 
 ## Process for Quality Control
 
