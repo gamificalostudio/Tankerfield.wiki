@@ -8,7 +8,7 @@ Quality Assurance (QA) Plan
 * [Process for Quality Control](#Process-for-quality)
 * [QA Workflow](#QA-workflow)
 
-# Workflows 
+## Workflows 
 
 ### Pre-production:
 
@@ -16,13 +16,13 @@ Quality Assurance (QA) Plan
 
 ### Beta:
 
-# Milestone Delivery Protocol
+## Milestone Delivery Protocol
 
-# Bug Properties
+## Bug Properties
 
-# Process for Quality Control
+## Process for Quality Control
 
-# QA Workflow
+## QA Workflow
 
 #Explain how we got the audio assets?
 
