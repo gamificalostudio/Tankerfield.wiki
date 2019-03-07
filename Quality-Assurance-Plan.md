@@ -37,10 +37,18 @@ First off, there is a common Bug Report template for all the team. Whenever a te
   * **Important:** The bug needs to be corrected fairly soon.
   * **Slightly important:** The bug needs to be corrected somewhat soon, but don't rush it.
   * **Not important:** The bug might be corrected in the future.
+* **Frequency:** The rate at which the bug is produced.
+  * **Permanent:** The bug always occurs.
+  * **High:** The bug happens a high amount of times.
+  * **Medium:** The bug happens sometimes.
+  * **Low:** The bug hardly ever happens. It is even hard to reproduce it.
 * **Issue reproduction:** A step-by-step of the actions to do in order to reproduce the issue.
 * **Issue corrected:** The explanation of what should be the correct behavior of the program.
 * **Screenshots (optional):** Although is optional, some screenshots definitely help to understand the problem better.
 * **Observations (optional):** Any useful information that the team member considers important.
+
+There are also the labels we will use in the development of the videogame in order to tag the bugs.
+
 
 ## Process for Quality Control
 
