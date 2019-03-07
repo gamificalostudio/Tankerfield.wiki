@@ -12,7 +12,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 * **Tension**: The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. Although when the player completes a big enough challenge, the player will feel powerfull.
 
-* **Accessible**: Game is easy to learn.
+* **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
 ## Game Flow
 ![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(1).png?raw=true)
