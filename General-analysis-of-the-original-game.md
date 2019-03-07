@@ -7,7 +7,7 @@
 * [Similar Games](#Similar-Games)
 
 
-# Introduction
+## Introduction
 In this section, we will analyze Command & Conquer: Red Alert 2, the game we will be taking the sprites and inspiration from. 
 Red Alert 2 is a real-time strategy game developed by Westwood Studios and published by EA on October 2000.
 
@@ -17,7 +17,7 @@ Red Alert 2 is a real-time strategy game developed by Westwood Studios and publi
 
 _Cover of the original game_
 
-# The RTS genre
+## The RTS genre
 It is a subgenre of strategy games in which, as opposed to turn-based strategy, the time goes moves forward constantly. That results in a more dynamic game because the players have to be constantly responding to the changing game state. 
 The term "real-time strategy" was coined by Brett Sperry to market Dune II in the early 1990s.
 
@@ -29,7 +29,7 @@ Usually, in this kind of games take place in a military ambient; because most ac
 
 
 
-# Market Positioning
+## Market Positioning
 
 Red Alert 2 was a commercial success with 334.400 units sold at the end of 2000, meaning a revenue of $13.2 million. It was the 13th best-selling videogame in the United States during 2000. Received a "Platinum" sales award from the Entertainment and Leisure Software Publishers Association (ELSPA), indicating sales of at least 300,000 copies in the United Kingdom.
 
@@ -46,17 +46,17 @@ The game received mostly positive reviews, with IGN calling it outstanding and G
 
 Their great success was due to the fact that they had already launched other command & conquers, with which the saga was built a good reputation. On the other hand the rts were booming and were in high demand, and by then
 they had already learned what worked well and what did not, the rules had been established
-for a rts(controlls, main mecanics), all this coupled with the improvement of graphic quality while maintaining aesthetics and a good narrative that public loved in previous games.
+for a RTS(controls, main mechanics), all this coupled with the improvement of graphics quality while maintaining aesthetics and a good narrative that the public loved in previous games.
 
-# Technical profile
-Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>]. The game was created for the computer platform with Microsoft Windows operation sistem.
+## Technical profile
+Command and Conquer: Red Alert 2 uses an upgraded version of the engine used to create Tiberian Sun, another game from Westwood Studio[<sup>3</sup>]. The game was created for the computer platform with Microsoft Windows operation system.
 
-The minimun requirement at the moment of launch:
+The minimum requirement at the moment of launch:
 * Operation system: Windows 95, 98, NT 6.0, 2000, or Millennium
 * CPU: Pentium II 266 or better or Pentium II 450(to play the multiplayer mode)
 * RAM: 64 MB or 128 MB (Multiplayer Mode)
 * Video RAM: 2 MB
-* Color Mode: 16 bit color
+* Color Mode: 16-bit color
 * Support: 4X CD-ROM drive
 * Direct Sound Compliant Sound Card
 * 200 MB of additional hard drive space
@@ -68,13 +68,13 @@ To play the multiplayer mode it's needed the previous ones and:
 * ISP for Internet Play
 
 
-# History of the game
+## History of the game
 
-## Franchise
+### Franchise
 - Command and Conquer
 - Red Alert
 
-## Command and Conquer: Red Alert 2
+### Command and Conquer: Red Alert 2
 - It puts us in the same situation as Red Alert, a war between the Allies and Russia but both sides have better technology[<sup>3</sup>].
 - Team
 Developed by Westwood Studios.
@@ -89,30 +89,30 @@ It follows the story of Yuri, who has created its own army and is trying to take
 It adds new allied and soviet units, single player campaings, multiplayer options, cooperative campaigns, cutscenes and a new faction, Yuri's army [<sup>4</sup>].
 When it was released it was the biggest expansion ever developed by Westwood Studio [<sup>4</sup>].
 
-# Plot and narrative
+## Plot and narrative
 story style [<sup>2</sup>]
 
-# Similar Games
+## Similar Games
 By the time Red Alert 2 launched the real-time strategy genre has been relatively stable. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
 
-## Dune II
-Dune II: The Building of a Dynasty developed by **Westwood Studios** and realeased by **Virgin Games** in **December 1992**. The history and stetic is based on David Lynch's 1984 movie Dune, an adaptation of Frank Herbert's science fiction novel with the same name. It's considered as an archetypal real-time strategy game, cause this one stablished the format and structures of the RTS videogames. It was success for the moment and was an inspiration for other games like Command & Conquer(Created by the same company), Warcraft, etc. 
+### Dune II
+Dune II: The Building of a Dynasty developed by **Westwood Studios** and released by **Virgin Games** in **December 1992**. The history and stetic is based on David Lynch's 1984 movie Dune, an adaptation of Frank Herbert's science fiction novel with the same name. It's considered as an archetypal real-time strategy game, cause this one established the format and structures of the RTS videogames. It was a success for the moment and was an inspiration for other games like Command & Conquer(Created by the same company), Warcraft, etc. 
 
-In Dune I, player have to command one of the three interplanetary houses, the Atreides, the Harkonnen or the Ordos. The objetive is to posses Arrakis(A dessert planet). 
+In Dune I, player have to command one of the three interplanetary houses, the Atreides, the Harkonnen or the Ordos. The objective is to possess Arrakis(A desert planet). 
 To do this the player have to harvest spice,a drug, using harvester vehicle, and convert this into credits to build units in order to destroy and defend from enemies.
 <p>
 <img  src="https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg" width="260" height="327"></img>
 <img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Dune_2_screenshot_attack_on_base.jpg/220px-Dune_2_screenshot_attack_on_base.jpg" width="320" height="238"></img>
 </p>
 
-## Warcraft II: Tides of Darkness
+### Warcraft II: Tides of Darkness
 Warcraft II is created by **Blizzard Entertainment** released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
 <p>
 <img  src="https://images-na.ssl-images-amazon.com/images/I/51JPRQ5CDTL._SX258_BO1,204,203,200_.jpg" width="260" height="327"></img>
 <img align="right" src="https://www.mobygames.com/images/promo/l/278616-warcraft-ii-tides-of-darkness-screenshot.gif" width="363" height="278"></img>
 </p>
 
-## Total Annihilation
+### Total Annihilation
 Total Annihilation, created in **1997** by **Chris Taylor y Cavedog Entertainment**. Known to be the first game to introduce the first 3D models in RTS, it uses the main mechanics of Command & Conquer, which are the same mechanics establish in most RTS games. 
 The plot is set in a future in the middle of a galactic war, the battles are placed on the surface of different planets and moons. The efforts of the player are centered on constructing a base and an offensive force and conquering opponents zones. The player is also concerned with gathering resources, to evolve units and terrain. Battles take place against AI in a story-driven campaign, although the Ia quality is pretty low, cause the software doesn't know which units are better for different maps, this produced sometimes ridiculous situations.
 
@@ -121,7 +121,7 @@ The plot is set in a future in the middle of a galactic war, the battles are pla
 <img align="right" src="https://media.alienwarearena.com/media/fb86cb2f412ca7cd24b0c3b069e39b64.png" width="360" height="290"></img>
 </p>
 
-## Empire Earth 
+### Empire Earth 
 It is developed by **Stainless Steel Studios** and released on **November 2001**.
 It's the first game of Empire Earth series. The game was inspired by Age of Empires, the big difference between them was that Empire Earth got a bigger historical timeline since prehistory to the future.
 The game requires players to collect resources to construct buildings, produce citizens, and conquer opposing civilizations. But the way Empire Earth comes with some innovative ideas, a moral system that afects units states, units called heroes; The "strategist heroes" that had special abilities like heal nearby units and demoralize enemy's units but got a low attack power, and "warriors heroes" that give encouragement and got a higher attack power.
