@@ -112,7 +112,7 @@ What drops each:
 
 * **Enemy Stats**:
 
-|   | Life | Damage| Speed| 
+|   | Life | Damage| Speed (units/s)| 
 |:-:|:-:|:-:|:-:|
 | Tesla Troopers  | 100 |  100  | 1  |
 | T-Rex  | 5000 |  500  | 2 |
