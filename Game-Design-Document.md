@@ -79,7 +79,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 * **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 
 * [[Weapons|Game-Design-Document#weapons]]
-* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
+* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another. Types of objects:
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
