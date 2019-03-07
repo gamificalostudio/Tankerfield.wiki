@@ -100,6 +100,7 @@ By the time Red Alert 2 launched the real-time strategy genre has been relativel
 <img  src="https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg" width="260" height="327"></img>
 <img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Dune_2_screenshot_attack_on_base.jpg/220px-Dune_2_screenshot_attack_on_base.jpg" width="320" height="238"></img>
 </p>
+
 ## Warcraft II: Tides of Darkness
 Warcraft II is created by Blizzard Entertainment released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
 <p>
