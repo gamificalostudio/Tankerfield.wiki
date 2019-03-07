@@ -96,14 +96,14 @@ story style [<sup>2</sup>]
 By the time Red Alert 2 launched the real-time strategy genre has been relatively stable since 1995. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
 
 ## Warcraft II: Tides of Darkness
-Warcraft II is created by Blizzard Entertainment released at 1995, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
+Warcraft II is created by Blizzard Entertainment released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
 <p>
 <img  src="https://images-na.ssl-images-amazon.com/images/I/51JPRQ5CDTL._SX258_BO1,204,203,200_.jpg" width="260" height="327"></img>
 <img align="right" src="https://www.mobygames.com/images/promo/l/278616-warcraft-ii-tides-of-darkness-screenshot.gif" width="363" height="278"></img>
 </p>
 
 ## Total Annihilation
-Total Annihilation, released in 1997 and known to be the first game to introduce the first 3D models in RTS, it uses the main mechanics of Command & Conquer, which are the same mechanics establish in most RTS games. 
+Total Annihilation, released in **1997** and known to be the first game to introduce the first 3D models in RTS, it uses the main mechanics of Command & Conquer, which are the same mechanics establish in most RTS games. 
 The plot is set in a future in the middle of a galactic war, the battles are placed on the surface of different planets and moons. The efforts of the player are centered on constructing a base and an offensive force and conquering opponents zones. The player is also concerned with gathering resources, to evolve units and terrain. Battles take place against AI in a story-driven campaign, although the Ia quality is pretty low, cause the software doesn't know which units are better for different maps, this produced sometimes ridiculous situations.
 
 <p>
@@ -112,7 +112,7 @@ The plot is set in a future in the middle of a galactic war, the battles are pla
 </p>
 
 ## Empire Earth 
-It is developed by Stainless Steel Studios and released on November 2001.
+It is developed by **Stainless Steel Studios** and released on **November 2001**.
 It's the first game of Empire Earth series. The game was inspired by Age of Empires, the big difference between them was that Empire Earth got a bigger historical timeline since prehistory to the future.
 The game requires players to collect resources to construct buildings, produce citizens, and conquer opposing civilizations. But the way Empire Earth comes with some innovative ideas, a moral system that afects units states, units called heroes; The "strategist heroes" that had special abilities like heal nearby units and demoralize enemy's units but got a low attack power, and "warriors heroes" that give encouragement and got a higher attack power.
 <p>
