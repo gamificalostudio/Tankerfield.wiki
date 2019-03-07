@@ -4,6 +4,7 @@
   * [[Table of contents|home#table-of-contents]]
   * [[License|home#license]]
 * [[General analysis of the original game|general-analysis-of-the-original-game]]
+  * [[Introduction|general-analysis-of-the-original-game#Introduction]]
   * [[The RTS genre|general-analysis-of-the-original-game#The-RTS-genre]]
   * [[Market Positioning|general-analysis-of-the-original-game#Market Positioning]]
   * [[Description and positioning |general-analysis-of-the-original-game#description-and-positioning]]
