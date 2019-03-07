@@ -34,9 +34,11 @@ First off, there is a common Bug Report template for all the team. Whenever a te
 * **Priority:** The degree of importance of the bug.
   * **Critical:** The bug needs to be corrected as soon as possible.
   * **Very important:** The bug needs to be rectified soon.
-  * **Important:** 
+  * **Important:** The bug needs to be corrected fairly soon.
+  * **Slightly important:** The bug needs to be corrected somewhat soon, but don't rush it.
+  * **Not important:** The bug might be corrected in the future.
 * **Issue reproduction:** A step-by-step of the actions to do in order to reproduce the issue.
-* **Issue corrected:** The explanation of what should be the correct behaviour of the program.
+* **Issue corrected:** The explanation of what should be the correct behavior of the program.
 * **Screenshots (optional):** Although is optional, some screenshots definitely help to understand the problem better.
 * **Observations (optional):** Any useful information that the team member considers important.
 
