@@ -29,7 +29,7 @@ The secondary shot is weaker and have infinite ammo. The player starts with it.
   * Keep yourself inside the area for 1 minute straight.
   * Defeat the boss inside the area.
   *
-* **Rounds**: The game is a survival, so we are going to make rounds, everyone more difficult than the previous one. We will do that increasing the number of enemies and making the stronger. A round only ends when all the enemies are killed.
+* **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 * **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Camera
@@ -97,6 +97,9 @@ What drops each:
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
 * **Lose**: The players lose when they all die.
 ### Tutorial
+At the start of the game, the game will show in the screen the basic buttons with the actions they are asigned to: move, aim, secondary shot, recharge, and action button.
+When the player picks up his first ability, the game will show the primary shot button. The same with the bonus, when the player picks up his first bonus, the bonus button will appear.
+In all the cases, after 5 seconds in the screen the message will fade.
 ## Target
 The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
 ***
