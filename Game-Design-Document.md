@@ -21,15 +21,21 @@ This story begins after the Soviet Union emerged victorious from the Second Worl
 
 ## Gameplay
 ### Mechanics 
-* **Coopertative**: The game will have to gamemodes: singleplayer and 4 players local cooperative. The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
+
+* **Cooperative**: The game will have to gamemodes: singleplayer and 4 players local cooperative. The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
+
 * **Tank Shooter**: The most basic mechanic of our game, the player controls a tank and have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the **Reward Zones**. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. Is the player click Y, he can't shoot during the same time as the automatic recharge.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
-* **Reward Zones**: This zones are delimited in the map and gives the player a reward when he completes the challenge. The rewards are random, changing since simple ammo for the weapons to new wepons or upgrades. There are different quests to complete this Zones, that are:
+
+* **Reward Zones**: They are limited areas that appear on the map and give a the player reward when they complete a certain challenge.
+The different challenges that this zones can offer are:
   * Kill 15 enemies inside the area.
   * Keep yourself inside the area for 1 minute straight.
   * Defeat the boss inside the area.
-  *
+The rewards are random ranging from simple ammo for the weapons to new wepons or upgrades.
+
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
+
 * **Revive**: When a player dies, he will remain **fallen** until the round ends or another player revives him. Revive someone will last 5 seconds and while reviving a player, the player doing the action of revive will not be able to shoot or move, and the enemies will be able to atack him. If the player stops pressing the Revive button and the revive time isn't finished yet, it will reestart to 0. If a player is **fallen**, he/she won't be able to atack or move. Once a player is **fallen**, he will lose all the abilities and bonus in his possession, but he will keep the level of upgrades in his future weapons. 
 
 ### Camera
