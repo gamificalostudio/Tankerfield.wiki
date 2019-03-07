@@ -10,9 +10,10 @@ This is a game project made by students, based on the original game Command and 
 
 ### Sound 
 
-**Ambience** : The game is frenetic and consequently there are sounds reproducing everytime. There are very few moments of silence, and in this moments the ambience sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music it constantly joins the gameplay (Mirar això)
+**Ambience** : The game is frenetic and consequently there are sounds reproducing everytime. There are very few moments of silence, and in this moments the ambience sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music it constantly joins the gameplay, and it volume varies depending on the situation of the game.
 
-**Characters**: (cinematic or soldiers?)
+
+**Characters**: In the game, soldiers can be heard talking about the action that they are going to perform. in our game, we will use this sounds,and use them for the tank drivers.
 
 **Purpouse in game**: Sound in this game is vital, specifically voice-over sounds and troops sounds.They constantly inform the player about the state of the game. Every action the player performs in-game, gets an immediate response of an specific audio.
 
@@ -21,21 +22,20 @@ This is a game project made by students, based on the original game Command and 
 
 **Style**: The music in this game is very energic, which gives the player a sense of powerness that makes users more involved in the gameplay. There are rock and electronic music in the game that perfectly suit the gameplay to create a more frenetic atmosphere.
 
-**Instrumentation**:
 
-**Implementation**: 
+**Implementation**:
 
 ### Voice over and Dialogue
 
 Voice over is vital in this game, since all the missions are explained by the same voice (dir exactament qui). This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching,the creation and destruction of structures and the loss of troops.
 
-There are also video scenes with actors, that explain the story of the game, and keep on explaining until the end of the game, this cinematics can mainly be seen between each map.
+There are also video scenes with actors, that explain the story of the game, and keep on explaining until the end of the game, this cinematics can mainly be seen between each map. 
 
 
 
 # Tech Aspects: 
 
-
+We are going to use the .wav format for SFX and .ogg for music.
 
 # Implementation: 
 
