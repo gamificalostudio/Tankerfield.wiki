@@ -26,7 +26,7 @@
   * [[External libraries|Technical-Design-Document#External-libraries]]
   * [[Build delivery method|Technical-Design-Document#Build-delivery-method]]
 * [[Quality Assurance plan | quality-assurance-plan]]
-  * [[Introduction|quality-assurance-control#Introduction]]
+  * [[Introduction|quality-assurance-plan#Introduction]]
   * [[Workflows|quality-assurance-plan#Workflows]]
   * [[Milestone delivery protocol|quality-assurance-plan#Milestone-Delivery-Protocol]]
   * [[Bug properties|quality-assurance-plan#Bug-Properties]]
