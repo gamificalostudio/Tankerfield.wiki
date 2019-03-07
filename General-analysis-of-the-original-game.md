@@ -93,16 +93,17 @@ When it was released it was the biggest expansion ever developed by Westwood Stu
 story style [<sup>2</sup>]
 
 # Similar Games
-By the time Red Alert 2 launched the real-time strategy genre has been relatively stable since 1995. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
+By the time Red Alert 2 launched the real-time strategy genre has been relatively stable. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
 
 ## Dune II
+Dune II: The Building of a Dynasty developed by **Westwood Studios** and realeased by **Virgin Games** in **December 1992**. The history and stetic is based on David Lynch's 1984 movie Dune, an adaptation of Frank Herbert's science fiction novel with the same name. It's considered as an archetypal real-time strategy game, cause this one stablished the format and structures of the RTS videogames. It was success for the moment and was an inspiration for other games like Command & Conquer(Created by the same company), Warcraft, etc. 
 <p>
 <img  src="https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg" width="260" height="327"></img>
 <img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Dune_2_screenshot_attack_on_base.jpg/220px-Dune_2_screenshot_attack_on_base.jpg" width="320" height="238"></img>
 </p>
 
 ## Warcraft II: Tides of Darkness
-Warcraft II is created by Blizzard Entertainment released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
+Warcraft II is created by **Blizzard Entertainment** released at **1995**, the game happens in an epic medieval fantastic air where humans exist with different mythological creatures. In this delivery, it maintains the essence of the last Warcraft, but in this one, you got the capacity to choose in which side, humans or orcs, also the number of creatures are larger, humans got helped by elves, dwarves and gnomes by the other hand orcs got trolls, ogres and goblins. Controls and graphics had been improved as artificial intelligence. 
 <p>
 <img  src="https://images-na.ssl-images-amazon.com/images/I/51JPRQ5CDTL._SX258_BO1,204,203,200_.jpg" width="260" height="327"></img>
 <img align="right" src="https://www.mobygames.com/images/promo/l/278616-warcraft-ii-tides-of-darkness-screenshot.gif" width="363" height="278"></img>
@@ -125,18 +126,6 @@ The game requires players to collect resources to construct buildings, produce c
 <img  src="https://upload.wikimedia.org/wikipedia/en/1/1f/Empire_Earth.jpg" width="265" height="376"></img>
 <img align="right" src="https://media.moddb.com/images/games/1/1/198/00115968-photo-empire-earth-2.jpg" width="363" height="272"></img>
 </p>
-
-<p>
-- StarCraft II: Wings of Liberty
-- Stronghold
-- Warcraft II: Tides of Darkness
-- StarCraft: Brood War
-- Rise of Nations
-- Homeworld
-- Age of Mythology
-</p>
-
-
 
 ---
 <p >
