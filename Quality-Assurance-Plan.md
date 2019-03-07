@@ -25,7 +25,10 @@ Welcome to the Quality Assurance Plan section. Here, you can read all the necess
 
 First off, there is a common Bug Report template for all the team. Whenever a team member finds out a bug, it is needed to write detailed information about it. The bug template is as follows.
 
-* **Title:**
+* **Title:** Brief description about the found issue.
+* **Description:** Detailed information about the bug.
+* **Category:** The type of bug. This is defined by how the found bug affects the videogame.
+* ****
 
 ## Process for Quality Control
 
