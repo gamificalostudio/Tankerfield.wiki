@@ -78,6 +78,7 @@ If they get a weapon they already have, the weapon gets an upgrade. If one of th
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 
+* [[Weapons|Game-Design-Document#weapons]]
 * **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. Types of bonus:
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
