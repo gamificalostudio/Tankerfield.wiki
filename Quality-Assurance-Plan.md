@@ -28,6 +28,13 @@ First off, there is a common Bug Report template for all the team. Whenever a te
 * **Title:** Brief description about the found issue.
 * **Description:** Detailed information about the bug.
 * **Category:** The type of bug. This is defined by how the found bug affects the videogame.
+  * **A:** The bug crashes the game or freezes the screen.
+  * **B:** Gameplay and game logic bug.
+  * **C:** Graphics and audio issue.
+* **Priority:** The degree of importance of the bug.
+  * **Critical:** The bug needs to be corrected as soon as possible.
+  * **Very important:** The bug needs to be rectified soon.
+  * **Important:** 
 * **Issue reproduction:** A step-by-step of the actions to do in order to reproduce the issue.
 * **Issue corrected:** The explanation of what should be the correct behaviour of the program.
 * **Screenshots (optional):** Although is optional, some screenshots definitely help to understand the problem better.
