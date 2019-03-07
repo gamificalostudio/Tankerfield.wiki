@@ -74,7 +74,7 @@ The objective of this first milestone is to establish and write all the informat
 * Revise and correct the wiki.
 
 ### Calendar:
-![](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)
+[![Concept discovery](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)](https://i.gyazo.com/d0463514707f8643037a05fd123854d1.png)
         
 ### Gantt chart:
 ![](https://i.gyazo.com/16dd119f2fe35844fd24268551d77f3b.png) 
