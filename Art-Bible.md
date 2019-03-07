@@ -23,8 +23,9 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 
 ![trex](https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG)
 
-# Scenario
-Our scenario is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. Because as much as we and Yuri are Russians the scenario will be a post war sovietic base with a ton of whites with some abandoned structures.
+# Scenarios
+Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones. The other scenario it's a city, where a part of the city is destroyed with some sovietic structures, the city will have a lot of grey and dark orange.
+
 
 # Exporting
 The format we are using for all the images is .png, is the best format and the only one that meets our requirements for future implementation inside our videogame.
