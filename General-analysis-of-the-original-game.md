@@ -97,6 +97,9 @@ By the time Red Alert 2 launched the real-time strategy genre has been relativel
 
 ## Dune II
 Dune II: The Building of a Dynasty developed by **Westwood Studios** and realeased by **Virgin Games** in **December 1992**. The history and stetic is based on David Lynch's 1984 movie Dune, an adaptation of Frank Herbert's science fiction novel with the same name. It's considered as an archetypal real-time strategy game, cause this one stablished the format and structures of the RTS videogames. It was success for the moment and was an inspiration for other games like Command & Conquer(Created by the same company), Warcraft, etc. 
+
+In Dune I, player have to command one of the three interplanetary houses, the Atreides, the Harkonnen or the Ordos. The objetive is to posses Arrakis(A dessert planet). 
+To do this the player have to harvest spice,a drug, using harvester vehicle, and convert this into credits to build units in order to destroy and defend from enemies.
 <p>
 <img  src="https://upload.wikimedia.org/wikipedia/en/7/78/Dune2_BOD.jpg" width="260" height="327"></img>
 <img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Dune_2_screenshot_attack_on_base.jpg/220px-Dune_2_screenshot_attack_on_base.jpg" width="320" height="238"></img>
