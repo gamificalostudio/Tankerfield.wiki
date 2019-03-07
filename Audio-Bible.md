@@ -27,7 +27,7 @@ This is a game project made by students, based on the original game Command and 
 
 ### Voice over and Dialogue
 
-Voice over is vital in this game, since all the missions are explained by the same voice (dir exactament qui). This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching,the creation and destruction of structures and the loss of troops.(falten alguns)
+Voice over is vital in this game, since all the missions are explained by the same voice (dir exactament qui). This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching,the creation and destruction of structures and the loss of troops.
 
 There are also video scenes with actors, that explain the story of the game, and keep on explaining until the end of the game, this cinematics can mainly be seen between each map.
 
@@ -39,16 +39,17 @@ There are also video scenes with actors, that explain the story of the game, and
 
 # Implementation: 
 
+We are going to implement the audio in a same way that it has been done in the original game. We will use the theme music and the FX.
 
 
 # Audio assets
 
-
-
-All audio assets can be found in the following links:
+All audio assets have been extracted from the original file games. Audio assets can be found in the following links:
 
 Link to Music
+
 Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
+
 Link to Dialogue
 
 
