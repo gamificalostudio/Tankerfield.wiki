@@ -40,8 +40,10 @@ If one of the players that complete the Reward Zone don't have an ability, the r
 
 | Rounds | Gamemode | Tesla Troopers per Round| Brutes per Round | T-Rex |
 |:-:|:-:|:-:|:-:|:-:|
-| 1-5| Singleplayer| 10+(Round-1)*3| (Round-2)| - |
-| 1-5| Cooperative| 10+(Round-1) * 3 * 4| (Round-1)*2 | - |
+| 1-5| Singleplayer| 10+(Round-1)*3| (Round-2)| In Round 5: 1|
+| 1-5| Cooperative| 10+(Round-1) * 3 * 4| (Round-1)*2 | In Round 5: 2 |
+| 6-∞ | Singleplayer| Round*5+Round*2| Round | Every 5 rounds |
+| 6-∞ | Coopertative| (Round*4+Round*2)*4  | Round*2 | Every 5 rounds |
 
 * **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and objects in his possession and they fall to the ground and they'll last there for 30 seconds, but will keep the level of upgrades in his future weapons. 
 
