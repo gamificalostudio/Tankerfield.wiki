@@ -3,6 +3,12 @@ In this document we are going to explain how the art will be in our game, during
 # References
 The game that we get most of the references is Command & Conquer: Red alert 2, the game we are based on mostly. The game style will be totally diferent but the art will still the same, with a little twicks of colors but mostly all the sprites and visual art will remain the same.
 
+<img src="https://user-images.githubusercontent.com/25900809/54059850-e7513880-41fa-11e9-8a50-791b93db3d2f.png" width="600" height="400" />
+
+The other game is Dead Ops Arcade, a secret game mode of Call of Duty: Black Ops. It's a frenetic game mode that coincides with several of our decisions when it comes to watching the game, the camera is completely down 90 degrees which our game does not share, but the size of the elements and simplicity is very similar to ours.
+
+<img src="https://user-images.githubusercontent.com/25900809/54060162-00a6b480-41fc-11e9-8b7b-fed44f1bd09f.png" width="640" height="360" />
+
 # Art Style
 ## Tank
 Our players will control a tank. The tanks will have mainly gray and black colors, and to differentiate each player, shades of colors chosen by them. With this we want to make each player quickly distinguish the others simply by looking at the color. We have decided that they can choose a color from predefined ones so that they feel more comfortable and have that customizable point.
