@@ -3,8 +3,6 @@
 <p align="center">
   <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/coop_tanks.png">
 </p>
-
-# Description
 Tankerfield is a cooperative survival tank game made by 8 students in UPC.
 Each one of you will control a tank and defend against endless rounds of invaders to try to survive as much as you can.
 
