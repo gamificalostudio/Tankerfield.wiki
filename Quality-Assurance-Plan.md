@@ -55,20 +55,27 @@ There are also the labels we will use in the development of the videogame in ord
 
 ## Process for Quality Control
 
-### Team Quality Assurance testing
+### Team Quality Assurance playtesting
 
 As every Saturday there will be a new release available, Sunday is the day where our team members carry out a playtesting of the videogame in order to find al kind of bugs and issues about the videogame. The length of every session is about one hour, even though it can vary depending the size of the release. All the bugs found out must be reported to GitHub Issues.
 
-### External Quality Assurance testing
+### External Quality Assurance playtesting
 
+It is key to have testers that are neither developers nor friends with the development team members. This way, we have feedback from different points of views. The team must discuss who is the external tester. The QA manager will contact this person.
 
+#### External playtesting structure
 
+##### 1. Introduction
+**Duration: 2 minutes.** Brief explanation of how the playtesting will be developed. Explain why the information we will obtain will be useful.
+##### 2. Pre-play
+**Duration: 5 minutes.** Interview with the playtester to obtain information about the type of gamer this person is.
+##### 3. Play
+**Duration: 15 minutes.** Methods used: thinking aloud and observation.
+##### 4. Post-play
+**Duration: 10 minutes.** Interview with the playtester to get information about the user experience and the aspects related to the gameplay.
+##### 5. Closure
+**Duration: 2 minutes.** Thanks and farewell.
 ## QA Workflow
-
-#Explain how we got the audio assets?
-
-
-
 
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Technical-Design-Document">
