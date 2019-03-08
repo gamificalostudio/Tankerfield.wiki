@@ -37,6 +37,10 @@ The rewards are random ranging from simple ammo for the weapons to new wepons or
 If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
+| Rounds | Gamemode | Tesla Troopers per Round| Brutes per Round | T-Rex |
+|:-:|:-:|:-:|:-:|:-:|
+| 1-5| Singleplayer| 10+(Round-1)*3| (Round-2)| - |
+| 1-5| Cooperative| 10+(Round-1)*3*4| (Round-1)*2 | - |
 
 * **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and objects in his possession and they fall to the ground and they'll last there for 30 seconds, but will keep the level of upgrades in his future weapons. 
 
