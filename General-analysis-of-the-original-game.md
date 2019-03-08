@@ -69,6 +69,70 @@ To play the multiplayer mode it's needed the previous ones and:
 
 
 ## History of the game
+As stated earlier, Command & Conquer: Red Alert 2 is an RTS video game released by Westwood Pacific,which was released for Microsoft Windows and published by EA Games on October 23, 2000 in North America and 27th in Europe. 
+
+This game is the follow-up to Command & Conquer: Red Alert. Red Alert 2 picks up at the conclusion of the Allied campaign of the first game.
+
+<table class="tg">
+<tr>
+    <th class="tg-yw4l">Genre</th>
+    <td><i>Real-time strategy</i></td>
+  </tr>
+
+  <tr>
+    <th class="tg-yw4l"><b>Developer</b></th>
+    <td class="tg-yw4l"><i>Westwood Pacific</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Publisher</b></th>
+    <td class="tg-yw4l"><i>EA Games</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Designers</b></th>
+    <td class="tg-yw4l"><i>Dustin Browder,
+John Hight,
+Brett W. Sperry</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Programmer</b></th>
+    <td class="tg-yw4l"><i>Henry Yu</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Artist</b></th>
+    <td class="tg-yw4l"><i>Chris Ashton</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Composer</b></th>
+    <td class="tg-yw4l"><i>Frank Klepacki</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Plataform</b></th>
+    <td class="tg-yw4l"><i>Microsoft Windows</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Artist</b></th>
+    <td class="tg-yw4l"><i>Chris Ashton</i></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Realese</b></th>
+    <td class="tg-yw4l"><i>NA: October 23, 2000 |
+EU: October 27, 2000</i></td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Mode</b></th>
+    <td class="tg-yw4l"><i>Single-player and multiplayer</i></td>
+  </tr>
+
+</table>
 
 ### Franchise
 - Command and Conquer
