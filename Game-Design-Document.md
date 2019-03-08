@@ -37,6 +37,7 @@ The rewards are random ranging from simple ammo for the weapons to new wepons or
 If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
+
 | Rounds | Gamemode | Tesla Troopers per Round| Brutes per Round | T-Rex |
 |:-:|:-:|:-:|:-:|:-:|
 | 1-5| Singleplayer| 10+(Round-1)*3| (Round-2)| - |
