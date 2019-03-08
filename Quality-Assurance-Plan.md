@@ -30,6 +30,10 @@ We have planned to make 3 meetings a week, a presential on Wednesdays and two on
 
 ### External Milestones:
 
+In case of having an external milestone,we are going to make the build on fridays,and make long sessions of playtesting,involving team members and other players, and ask them for feedback and any bug that they have found.In this case only critical bugs would be fixed, and new features wouldn't be added until the next milestone.
+
+
+
 
 
 ## Bug Properties
