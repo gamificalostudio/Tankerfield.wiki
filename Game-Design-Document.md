@@ -100,7 +100,7 @@ The different abilities will be:
 | Healing Shot | 10*upgrade | 20/100 | Until hits something | When Primary Magazine empty | 0.5 |
 | Rear Shot | 100 | 30/100 | Until hits something |When Primary Magazine empty | 0.75 |
 | Flamethrower | 200 | 300 | 1+2*Upgrade | - | - |
-| Secondary Shoot | 25 | 20/∞ | When Primary Magazine empty | 0.75 |
+| Secondary Shoot | 25 | 20/∞ | Until hits something | When Primary Magazine empty | 0.75 |
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
