@@ -134,10 +134,6 @@ EU: October 27, 2000</i></td>
 
 </table>
 
-### Franchise
-- Command and Conquer
-- Red Alert
-
 ### Command and Conquer: Red Alert 2
 - It puts us in the same situation as Red Alert, a war between the Allies and Russia but both sides have better technology[<sup>3</sup>].
 - Team
@@ -152,6 +148,208 @@ Yuri's revenge is an expansion for Command and Conquer: Red Alert 2 released on 
 It follows the story of Yuri, who has created its own army and is trying to take over the world [<sup>6</sup>] [<sup>7</sup>].
 It adds new allied and soviet units, single player campaings, multiplayer options, cooperative campaigns, cutscenes and a new faction, Yuri's army [<sup>4</sup>].
 When it was released it was the biggest expansion ever developed by Westwood Studio [<sup>4</sup>].
+
+### Franchise
+- Command and Conquer
+- Red Alert series
+- Tiberian/Tiberium series
+- Generals series
+
+<table class="tg">
+<tr>
+    <th class="tg-yw4l">Title</th>
+    <th><b>Release</b></th>
+  </tr>
+
+  <tr>
+    <th class="tg-yw4l"><b>Command & Conquer</b></th>
+    <td class="tg-yw4l">
+
+NA 1995: <b>MS-DOS</b>, August 31
+
+NA 1996: <b>Macintosh</b>, <b>Saturn</b> December 18
+
+NA 1997: <b>PlayStation</b>  December 18, <b>Windows 95</b> March 10
+
+NA  1999: <b>Nintendo 64</b> June 29</td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: The Covert Operations</b></th>
+    <td class="tg-yw4l">NA 1996: <b>MS-DOS</b></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert</b></th>
+    <td class="tg-yw4l">
+
+NA and EU 1996: <b>MS-DOS</b> and <b>Microsoft Windows</b> , October 31, 
+
+NA 1997: <b>PlayStation</b>  October 25</td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert: Counterstrike</b></th>
+    <td class="tg-yw4l">
+
+NA 1997: <b>DOS</b> and <b>Microsoft Windows</b> , April 3</td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert: The Aftermath</b></th>
+    <td class="tg-yw4l">
+
+NA 1997: <b>DOS</b> and <b>Microsoft Windows</b></td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Sole Survivor</b></th>
+    <td class="tg-yw4l">
+
+NA 1997: <b>Microsoft Windows</b>, November 30</td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert: Retaliation</b></th>
+    <td class="tg-yw4l">
+
+NA 1998: <b>PlayStation</b>, August 28</td>
+  </tr>
+
+ <tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Tiberian Sun</b></th>
+    <td class="tg-yw4l">
+
+NA 1999: <b>Microsoft Windows</b>, August 27</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Tiberian Sun – Firestorm</b></th>
+    <td class="tg-yw4l">
+
+NA 2000: <b>Microsoft Windows</b>, March 7</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert 2</b></th>
+    <td class="tg-yw4l">
+
+NA 2000: <b>Microsoft Windows</b>, October 23
+
+EU 2000: <b>Microsoft Windows</b>, October 27</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Yuri's Revenge</b></th>
+    <td class="tg-yw4l">
+
+NA 2001: <b>Microsoft Windows</b>, October 10
+
+EU 2001: <b>Microsoft Windows</b>, October 19</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Renegade</b></th>
+    <td class="tg-yw4l">
+
+NA 2002: <b>Microsoft Windows</b>, February 26
+
+EU 2002: <b>Microsoft Windows</b>, February 14</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Generals</b></th>
+    <td class="tg-yw4l">
+
+NA 2003: <b>Microsoft Windows</b>, February 10
+
+EU 2003: <b>Microsoft Windows</b>, February 14
+
+NA 2004: <b>Macintosh</b>, April</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Generals: Zero Hour</b></th>
+    <td class="tg-yw4l">
+
+NA 2003: <b>Microsoft Windows</b>, September 22
+
+NA 2005: <b>Macintosh</b>, February</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer 3: Tiberium Wars</b></th>
+    <td class="tg-yw4l">
+
+NA 2007: <b>Microsoft Windows</b>, March 28
+
+EU 2007: <b>Microsoft Windows</b>, March 29
+
+NA 2007: <b>Xbox 360</b>, May 10
+
+EU 2007: <b>Xbox 360</b>, May 11
+
+NA 2007: <b>Mac OS X</b>, August 28</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer 3: Kane's Wrath</b></th>
+    <td class="tg-yw4l">
+
+NA 2008: <b>Microsoft Windows</b>, March 24
+
+EU 2008: <b>Microsoft Windows</b>, March 28
+
+NA 2008: <b>Xbox 360</b>, June 24</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert 3</b></th>
+    <td class="tg-yw4l">
+
+NA 2008: <b>Microsoft Windows</b>, Octubre 28
+
+EU 2008: <b>Microsoft Windows</b>, Octubre 31
+
+NA 2008: <b>Xbox 360</b>, November 11
+
+EU 2008: <b>Xbox 360</b>, November 14
+
+NA 2009: <b>playStation 3</b>, March 27
+
+EU 2009: <b>PlayStation 3</b>, March 23</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Red Alert 3 – Uprising</b></th>
+    <td class="tg-yw4l">
+
+WW(Worldwide) 2009: <b>Microsoft Windows</b> , March 12</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer 4: Tiberian Twilight</b></th>
+    <td class="tg-yw4l">
+
+NA 2010: <b>Microsoft Windows</b> , March 16
+
+EU 2010: <b>Microsoft Windows</b> , March 19</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Tiberian Alliances</b></th>
+    <td class="tg-yw4l">
+
+WW 2012: <b>Web</b> , May 24</td>
+  </tr>
+
+<tr>
+    <th class="tg-yw4l"><b>Command & Conquer: Rivals</b></th>
+    <td class="tg-yw4l">
+
+WW 2018: <b>Android and iOS</b> , December 4</td>
+  </tr>
+</table>
 
 ## Plot and narrative
 story style [<sup>2</sup>]
