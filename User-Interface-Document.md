@@ -27,6 +27,9 @@ Unlike Red Alert 2, our project, Tankerfield, is a different genre from the RTS 
 As our game is a cooperative game, we have taken inspiration from local and survival multiplayer games, a simple and intuitive design, not too loaded that does not distract the player while he is in a game, with the necessary information, period. Some examples are Super Smash Bros for character selection and Black Ops Zombies for HUD.
 
 ## Art
+>  **Main Menu MockUp**
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/ui_document/MainMenu.jpg)
+>
 The art of Red Alert 2 follows a military style and our project also contains military elements, especially tanks. The art of our UI will follow a military style simulating the metal of the tanks. This can be seen in more depth in the section of UI within the Art Bible
 
 # Menus Performance
