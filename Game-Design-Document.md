@@ -32,6 +32,7 @@ The different challenges that this zones can offer are:
   * Keep yourself inside the area for 1 minute straight.
   * Defeat the boss inside the area.
 The rewards are random ranging from simple ammo for the weapons to new wepons or upgrades.
+If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
@@ -58,8 +59,9 @@ The game will have two different gamemodes:
 * **4 players local cooperrative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
 ### Weapons
-Weapons change the player's main shot. 
-If they get a weapon they already have, the weapon gets an upgrade. If one of the players that complete the Reward Zone don't have an ability, the reward will always be one. The different abilities will be:
+Weapons are objects which change the player's main shot.
+They can be obtained from reward zones or bosses. If the player gets a weapon they already have, their weapon gets an upgraded.
+The different abilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
