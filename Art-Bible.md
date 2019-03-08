@@ -12,12 +12,20 @@ Our players will control a tank. The tanks will have mainly gray and black color
 ## Tesla trooper
 The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
 Here in game:
+
 ![tesla trooper](https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG)
+Here a concept art with color for the game:
+
 ![imagen](https://user-images.githubusercontent.com/25900809/54025809-f5bc3780-419b-11e9-8961-3fe4d634caba.png)
 
 ## Brute
 This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops. Like the tesla trooper, the brute is very easy to differentiate thanks to the fact that its body is very large and has different colors both in the head and in the pants, making it also very quick to identify one when you see it
-![brute](https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg) ![imagen](https://user-images.githubusercontent.com/25900809/54025909-4e8bd000-419c-11e9-8bec-6d53efebcac6.png)
+Here in game:
+
+![brute](https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg)
+Here a concept art:
+
+![imagen](https://user-images.githubusercontent.com/25900809/54025909-4e8bd000-419c-11e9-8bec-6d53efebcac6.png)
 
 
 ## T-rex
@@ -26,8 +34,13 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 ![trex](https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG)
 
 # Scenarios
-Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones. The other scenario it's a city, where a part of the city is destroyed with some sovietic structures, the city will have a lot of grey,black and green.
+Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
+
 ![imagen](https://user-images.githubusercontent.com/25900809/54026066-e093d880-419c-11e9-9b04-67eade6a192f.png)
+
+
+The other scenario it's a city, where a part of the city is destroyed with some sovietic structures, the city will have a lot of grey, black and green. With the city we want to convey that in this place there was a war, these were the consequences and that is why there are devastated cities.
+
 ![imagen](https://user-images.githubusercontent.com/25900809/54026439-0e2d5180-419e-11e9-974d-e81a8bc6521a.png)
 
 # Exporting
