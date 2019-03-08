@@ -15,7 +15,9 @@ The players will have to create a strategy and cooperate in order to survive eve
 * **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
 ## Game Flow
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(2).png?raw=true)
+<p align="center">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(2).png?raw=true">
+</p>
 
 ## Narrative Structure
 This story begins after the Soviet Union emerged victorious from the Second World War thanks to its military power and Yuri, a Russian who has his own army and a very advanced technology for his time. Yuri after a few years realized that the Soviet Union was not fulfilling what was promised by the alliance they formed, so to get revenge Yuri decided to build a time machine (which does not quite go very well at all) to recover all his army and attack the Soviet Union. For this reason, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
@@ -42,16 +44,20 @@ If one of the players that complete the Reward Zone don't have an ability, the r
 The movement of the tank will be responsive. It will start to move as soon as the joystick is dragged to a direction. It will feature a small degree of acceleration to make it feel more real. However, it won't be enought to push the tank when the player wants to stop or turn around.
 
 ### Controls
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
+<p align="center">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true">
+</p>
 
 ### Camera
 The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
-
-![](https://media.moddb.com/images/downloads/1/15/14025/roachs_mammoth_tanks_144.png)
+<p align="center">
+  <img src="https://media.moddb.com/images/downloads/1/15/14025/roachs_mammoth_tanks_144.png">
+</p>
 
 In cooperative, the camera will split on 4 and each one will take a corner, as in the image:
-
-![](https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654)
+<p align="center">
+  <img src="https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654">
+</p>
 
 ### Game Modes
 The game will have two different gamemodes:
