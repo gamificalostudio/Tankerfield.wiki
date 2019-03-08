@@ -118,7 +118,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
 ### Player Stats
 | Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
 |:-:|:-:|:-:|:-:|:-:|
-| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage|
+| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage. Bellow that, the vehicle only stops and does no crushing damage |
+
 *For exemple, 75% speed would make 300 damage.
 
 ### Enemies
