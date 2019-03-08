@@ -100,10 +100,10 @@ This are the types of rewards that the player receives by killing enemies, bosse
 | Completing rounds  | | 25% |   |
 | Bosses | - | 10% x1; 25% x2 | 25%  | 
 
-### Player
-| Life | Speed (units/s)| 
-|:-:|:-:|
-| 1000| 1'5 |
+### Player Stats
+| Life | Speed (units/s)| Main Damage | Secondary Damage |
+|:-:|:-:|:-:|:-:|
+| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications |
 
 ### Enemies
 
