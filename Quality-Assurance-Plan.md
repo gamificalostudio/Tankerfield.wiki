@@ -90,7 +90,6 @@ It is key to have testers that are neither developers nor friends with the devel
 **Duration: 10 minutes.** Interview with the playtester to get information about the user experience and the aspects related to the gameplay.
 ##### 5. Closure
 **Duration: 2 minutes.** Thanks and farewell.
-## QA Workflow
 
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Technical-Design-Document">
