@@ -11,18 +11,22 @@ Our players will control a tank. The tanks will have mainly gray and black color
 
 ## Tesla trooper
 The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
+
 Here in game:
 
 ![tesla trooper](https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG)
+
 Here a concept art with color for the game:
 
 ![imagen](https://user-images.githubusercontent.com/25900809/54025809-f5bc3780-419b-11e9-8961-3fe4d634caba.png)
 
 ## Brute
-This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops. Like the tesla trooper, the brute is very easy to differentiate thanks to the fact that its body is very large and has different colors both in the head and in the pants, making it also very quick to identify one when you see it
+This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops. Like the tesla trooper, the brute is very easy to differentiate thanks to the fact that its body is very large and has different colors both in the head and in the pants, making it also very quick to identify one when you see it.
+
 Here in game:
 
 ![brute](https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg)
+
 Here a concept art:
 
 ![imagen](https://user-images.githubusercontent.com/25900809/54025909-4e8bd000-419c-11e9-8bec-6d53efebcac6.png)
