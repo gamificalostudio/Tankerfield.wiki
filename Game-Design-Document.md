@@ -25,7 +25,7 @@ This story begins after the Soviet Union emerged victorious from the Second Worl
 ## Gameplay
 ### Mechanics 
 
-* **Shooting**: The most basic mechanic of our game, the player controls a tank so they have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge.
+* **Shooting**: The most basic mechanic of our game, the player controls a tank so they have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge. Recharging will take always 2 seconds.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
 
 * **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies and hit Brutes hard. Every time the tank hit an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. When hit a Tesla Trooper, the tank will take a reduction of 20% in his speed. If it hits a Brute, the reduction will be of 60%, and if it hits the T-Rex, will be reduced to 0. With the exception of a speed boost, the damage will boost within the same ratio.
@@ -77,23 +77,30 @@ The game will have two different gamemodes:
 Weapons are abilities which change the player's main shot.
 They can be obtained from reward zones or bosses. If the player gets a weapon they already have, their weapon gets an upgraded.
 The different abilities will be:
-  * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
+  * **Doble Missile Shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
     * The first one: its a weak shot, similar to a pistol one. Don't go thought enemies. Consumes 1 bullet and can be shot immediately.
     * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. Consumes 2 bullets and can be shot after 3 seconds mantaining the shot button.
     * The fully charged: strongest shot: it consumes 3 bullets and requires 6 seconds to charge. It shoots a wave that go thought enemies and do massive damage.
-  * **Spectral shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 5 seconds. If it hits a Brute, the posion will reduce Brute's life to a half. T-Rex is immune to this weapon.
+  * **Spectral Shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 5 seconds. If it hits a Brute, the posion will reduce Brute's life to a half. T-Rex is immune to this weapon.
+  * **Healing Shot**: Very weak shot. If a player hits an ally, the ally heals 10% of his healt. When upgrade, it deals double damage and heals the double. If max upgraded, it dels three times more damage and heals 30% of the ally health.
+  * **Rear Shot**: The base shot shoots one bullet for the front and one for the back. When upgraded, it shoots 3 bullets to the front and three to the back. If max upgrade, shoots five to the front and five to the back. Each multiple shot only consumes one bullet.
+  * **Flamethrower**: Throws a flame with short range but great damage. Basically a fire shotgun. It leaves the enemies burning for 5 seconds. Every upgrade makes the ranger larger by 2 meters. It consumes 1 unit of ammo every 100 miliseconds.
 
-| Shot Type  | Damage| Ammunition| Recharge Type| 
-|:-:|:-:|:-:|:-:|
-| Doble Missile | 300 each |  2/12 | Each time you shoot  |
-| Laser  | 75 |  25 | - |
-|Charged Shoot 1| 50 | 3/30| When Primary Magazine empty |
-|Charged Shoot 2| 100| 3/30| When Primary Magazine empty |
-|Charged Shoot Max| 250| 3/30| When Primary Magazine empty  |
-|Spectral | 0 | 1/19 | Each time you shoot |
-|Secondary Shoot| 25 | ∞ | - |
+
+| Shot Type  | Damage| Ammunition| Range(meters) | Recharge Type and Time| Time Between Shots(seconds)
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| Doble Missile | 200 each |  2/12 | Until hits something| Each time you shoot  | - |
+| Laser  | 75 |  25 | Until hits something | - | 0.5 |
+| Charged Shot 1| 50 | 3/30| Until hits something | When Primary Magazine empty | 1 |
+| Charged Shot 2| 100| 3/30| Until hits something | When Primary Magazine empty | 1 |
+| Charged Shot Max| 250 | 3/30| Until hits something | When Primary Magazine empty  | 1 |
+| Spectral | 0 | 1/19 | 10 | Each time you shoot | - |
+| Healing Shot | 10*upgrade | 20/100 | Until hits something | When Primary Magazine empty | 0.5 |
+| Rear Shot | 100 | 30/100 | Until hits something |When Primary Magazine empty | 0.75 |
+| Flamethrower | 200 | 300 | 1+2*Upgrade | - | - |
+| Secondary Shoot | 25 | 20/∞ | When Primary Magazine empty | 0.75 |
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
