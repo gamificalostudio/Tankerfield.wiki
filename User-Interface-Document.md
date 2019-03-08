@@ -168,7 +168,7 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 * If a tank comes out of a viewport we can know the direction it is in thanks to the **arrows** of its color that will follow it in all directions
 
 # Sprites
-All the sprites and PSD of the UI as the Atlas are in this link
+All the sprites and PSD of the UI as the Atlas are in this [link](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Art%20Assets/UI)
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Game-Design-Document">
 <img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
