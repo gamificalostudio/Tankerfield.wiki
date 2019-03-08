@@ -161,11 +161,14 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 ![HUD Specification](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUDa.jpg)
 >
 ## Helpers
->  **HUD Specification**
-![HUD Specification](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUDb.jpg)
+>  **HUD Helpers**
+![HUD Helpers](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUDb.jpg)
 >
-# Sprites
+* The **pointers** indicate where each player is by their distinctive color
+* If a tank comes out of a viewport we can know the direction it is in thanks to the **arrows** of its color that will follow it in all directions
 
+# Sprites
+All the sprites and PSD of the UI as the Atlas are in this link
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Game-Design-Document">
 <img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
