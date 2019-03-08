@@ -46,7 +46,7 @@ We are going to implement the audio in a same way that it has been done in the o
 
 All audio assets have been extracted from the original file games. Audio assets can be found in the following links:
 
-Link to [Music] (https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music)
+Link to [Music](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music)
 
 Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
 
