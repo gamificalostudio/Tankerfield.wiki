@@ -46,7 +46,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 ---
 
 >  **Management:** Jorge Gemas Herencia
-<img width="160" height="160" src="https://i.gyazo.com/0c340d1dfe2ab1a6c9e45e37ceae46da.png">
+<img width="160" height="130" src="https://i.gyazo.com/0c340d1dfe2ab1a6c9e45e37ceae46da.png">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/jorgegh2) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
@@ -73,7 +73,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 
 >  **Code:** Yessica Servin Dominguez
 
-<img width="258" height="344" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG_20190125_173100_496.jpg">
+<img width="200" height="200" src="https://github.com/gamificalostudio/Tankerfield/blob/development/docs/team_images/yessica_photo.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/YessicaSD) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/YessWhite?lang=es) [<img width="32" height="32" src="http://pluspng.com/img-png/instagram-png-instagram-png-icon-1024.png">](https://www.instagram.com/randomgerbit/)
 
