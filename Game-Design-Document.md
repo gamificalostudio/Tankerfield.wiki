@@ -28,7 +28,7 @@ This story begins after the Soviet Union emerged victorious from the Second Worl
 * **Shooting**: The most basic mechanic of our game, the player controls a tank so they have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
 
-* **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies and hit Brutes hard. Every time the tank hit an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. 
+* **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies and hit Brutes hard. Every time the tank hit an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. When hit an enemy, the tank will take a reduction of 20% in his speed.
 
 * **Reward Zones**: They are limited areas that appear on the map and give the player a reward when they complete a certain challenge.
 The different challenges that this zones can offer are:
@@ -118,7 +118,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
 ### Player Stats
 | Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
 |:-:|:-:|:-:|:-:|:-:|
-| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation for slower speeds|
+| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage|
+*For exemple, 75% speed would make 300 damage.
 
 ### Enemies
 
