@@ -23,10 +23,10 @@ This story begins after the Soviet Union emerged victorious from the Second Worl
 ## Gameplay
 ### Mechanics 
 
-* **Tank Shooter**: The most basic mechanic of our game, the player controls a tank and have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge.
+* **Shooting**: The most basic mechanic of our game, the player controls a tank so they have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
 
-* **Reward Zones**: They are limited areas that appear on the map and give a the player reward when they complete a certain challenge.
+* **Reward Zones**: They are limited areas that appear on the map and give the player a reward when they complete a certain challenge.
 The different challenges that this zones can offer are:
   * Kill 15 enemies inside the area.
   * Keep yourself inside the area for 1 minute straight.
@@ -83,7 +83,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 * **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 
 * [[Weapons|Game-Design-Document#weapons]]
-* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the bonus. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another. Types of objects:
+* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the object, if it's not especified the other way. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another object. Types of objects:
   * 20 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
@@ -91,7 +91,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * Heal the player to full live.
   * Heal all 75% of the total live to the players in a 5x5 area around the player that active the object.
 
-|   | Ammo  | Bonus  | Abilities| 
+|   | Ammo  | Objects| Weapons| 
 |:-:|:-:|:-:|:-:|
 | Basic Enemies  | X |  X  |   |
 | Reward Zones  | X |  X  | X |
@@ -100,7 +100,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 What drops each:
    * Basic enemies can only drop 1 max ammo for one player or 1 object.
-   * Reward Zones can drop 1 max ammo for everyone or 1-3 max ammo for one player, 2-4 bonus, or 1-2 abilities.
+   * Reward Zones can drop 1 max ammo for everyone or 1-3 max ammo for one player, 2-4 objects, or 1-2 abilities.
    * Completing Rounds: 1 object can spawn.
    * Bosses: Can drop 1 ability or 2 objects.
 
@@ -138,7 +138,7 @@ What drops each:
 * **Lose**: The players lose when they all die.
 ### Tutorial
 At the start of the game, the game will show in the screen the basic buttons with the actions they are asigned to: move, aim, secondary shot, recharge, and action button.
-When the player picks up his first ability, the game will show the primary shot button. The same with the bonus, when the player picks up his first bonus, the bonus button will appear.
+When the player picks up his first ability, the game will show the primary shot button. The same with the objects, when the player picks up his first object, the object button will appear.
 In all the cases, after 5 seconds in the screen the message will fade.
 ## Target
 The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
