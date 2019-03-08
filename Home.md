@@ -39,26 +39,26 @@ Each one of you will control a tank and defend against endless rounds of invader
 # Memebers
 
 >  **Leader:** Jaume Montagut Guix
-<img width="160" height="160" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/jaume.jpg">
+<img width="200" height="200" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/jaume.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/JaumeMontagut) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/_wadoren)
 [<img width="32" height="32" src="https://cdn3.iconfinder.com/data/icons/capsocial-round/500/linkedin-128.png">](https://www.linkedin.com/in/jaume-montagut-guix-7389a4166/)
 ---
 
 >  **Management:** Jorge Gemas Herencia
-<img width="160" height="130" src="https://i.gyazo.com/0c340d1dfe2ab1a6c9e45e37ceae46da.png">
+<img width="200" height="170" src="https://i.gyazo.com/0c340d1dfe2ab1a6c9e45e37ceae46da.png">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/jorgegh2) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
 >  **UI:** Aurelio Gamarra Niño
-<img width="160" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/team_images/IMG_20181227_182532_282.jpg">
+<img width="200" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/team_images/IMG_20181227_182532_282.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/alejandro61299) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
 >  **Design:** Victor Segura Blanco
-<img width="160" height="160" src="https://i.gyazo.com/6b411d15e5a13383cc83b346907e1d93.png">
+<img width="200" height="200" src="https://i.gyazo.com/6b411d15e5a13383cc83b346907e1d93.png">
 
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/VictorSegura99) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">](https://twitter.com/VictorSegura_17)
@@ -66,7 +66,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 
 >  **Code:** Gerard Marcos Freixas
 
-<img width="160" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG_4385.jpg">
+<img width="200" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG_4385.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/vsRushy) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
@@ -80,7 +80,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 ---
 >  **QA:** Aitor Vélez Tolosa
 
-<img width="218" height="231" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG-20180819-WA0001.jpg">
+<img width="200" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/IMG-20180819-WA0001.jpg">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/AitorVelez) <img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png"> <img width="32" height="32" src="http://pluspng.com/img-png/instagram-png-instagram-png-icon-1024.png">
 ---
@@ -88,7 +88,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 
 >  **Art & Audio:** Sergio Gómez Roldán
 
-<img width="218" height="231" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/l.PNG">
+<img width="200" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/team_images/l.PNG">
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/Sersius) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
