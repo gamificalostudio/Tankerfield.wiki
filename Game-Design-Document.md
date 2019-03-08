@@ -6,7 +6,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 ## Game Pillars 
 
-* **Cooperative**: The game must be remembered by this aspect of the game. It will be a main focus of the gameplay and will complete the experience of the players by giving them a los of cooperating aspects.
+* **Cooperative**: The game must be remembered by this aspect of the game. It will be a main focus of the gameplay and will complete the experience of the players by giving them lots of cooperating aspects. The game mechanics will make the players interact between them so the only way to get to a high number of rounds will be by communicating and making strategies between the players.
 
 * **Responsive controls**: The controls of the game must be smooth and very responsive. The player will feel in control all the time and the system must provide an skill-based experiencie.
 
