@@ -15,7 +15,8 @@ The players will have to create a strategy and cooperate in order to survive eve
 * **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
 ## Game Flow
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(1).png?raw=true)
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(2).png?raw=true)
+
 ## Narrative Structure
 This story begins after the Soviet Union emerged victorious from the Second World War thanks to its military power and Yuri, a Russian who has his own army and a very advanced technology for his time. Yuri after a few years realized that the Soviet Union was not fulfilling what was promised by the alliance they formed, so to get revenge Yuri decided to build a time machine (which does not quite go very well at all) to recover all his army and attack the Soviet Union. For this reason, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
 
@@ -38,6 +39,9 @@ The rewards are random ranging from simple ammo for the weapons to new wepons or
 
 ### Movement
 The movement of the tank will be responsive. It will start to move as soon as the joystick is dragged to a direction. It will feature a small degree of acceleration to make it feel more real. However, it won't be enought to push the tank when the player wants to stop or turn around.
+
+### Controls
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 
 ### Camera
 The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
@@ -125,8 +129,6 @@ What drops each:
 | T-Rex  | 5000 |  500  | 2 |
 |Brute  | 1000 | 300 | 3  |
 
-### Controls
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true)
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
 * **Mid Term Objective**: Complete the Reward Zones to get ammo, get new abilities or upgrade them.
