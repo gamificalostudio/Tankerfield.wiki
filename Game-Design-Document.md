@@ -89,7 +89,7 @@ The different abilities will be:
   * **Flamethrower**: Throws a flame with short range but great damage. Basically a fire shotgun. It leaves the enemies burning for 5 seconds. Every upgrade makes the ranger larger by 2 meters. It consumes 1 unit of ammo every 100 miliseconds.
 
 
-| Shot Type  | Damage| Ammunition| Range(meters) | Recharge Type and Time| Time Between Shots(seconds)
+| Shot Type  | Damage| Ammunition| Range(meters) | Recharge Type | Time Between Shots(seconds)
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Doble Missile | 200 each |  2/12 | Until hits something| Each time you shoot  | - |
 | Laser  | 75 |  25 | Until hits something | - | 0.5 |
