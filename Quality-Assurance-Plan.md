@@ -55,6 +55,14 @@ There are also the labels we will use in the development of the videogame in ord
 
 ## Process for Quality Control
 
+### Team Quality Assurance testing
+
+As every Saturday there will be a new release available, Sunday is the day where our team members carry out a playtesting of the videogame in order to find al kind of bugs and issues about the videogame. The length of every session is about one hour, even though it can vary depending the size of the release. All the bugs found out must be reported to GitHub Issues.
+
+### External Quality Assurance testing
+
+
+
 ## QA Workflow
 
 #Explain how we got the audio assets?
