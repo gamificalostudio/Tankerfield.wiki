@@ -95,9 +95,9 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 |   | Ammo  | Objects| Weapons| 
 |:-:|:-:|:-:|:-:|
-| Basic Enemies  | 2% |  1%  |   |
+| Basic Enemies  | 2% |  1%  | -  |
 | Reward Zones  | 10% x1 max ammo; individual ammo: 3% x1, 3% x2, 4% x3 | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
-| Completing rounds  | | 25% |   |
+| Completing rounds  | - | 25% |  - |
 | Bosses | - | 10% x1; 25% x2 | 25%  | 
 
 ### Player Stats
