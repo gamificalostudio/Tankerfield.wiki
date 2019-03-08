@@ -114,6 +114,9 @@ This are the types of rewards that the player receives by killing enemies, bosse
   * **Implosion**: All enemies inside 5 meters of radius from the player die.
   * Heal the player to full live.
   * Heal all 75% of the total live to the players in a 5x5 area around the player that active the object.
+  * Teleports the player to the ally aimed.
+  * Automatically shoots the secondary shot of the player for 10 seconds with no reloding and with time between shots of 0.2 seconds.
+  * Creates a barries that blocks 5 meters in the direction perpendicular the player is looking to.
 
 |   | Ammo  | Objects| Weapons| 
 |:-:|:-:|:-:|:-:|
