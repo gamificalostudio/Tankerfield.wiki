@@ -1,5 +1,7 @@
-<p align="center" style="font-size:120px">TANKERFIELD</p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/GeneralWiki_Images/TankerfieldLogo.jpg">
+</p>
 <p align="center">
   <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/coop_tanks.png">
 </p>
