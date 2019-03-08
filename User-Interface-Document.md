@@ -154,8 +154,13 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 >  **HUD MockUp**
 ![HUD MockUp](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUD.jpg)
 >
+>  **HUD Specification**
+![HUD Specification](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUDa.jpg)
+>
 ## Helpers
-
+>  **HUD Specification**
+![HUD Specification](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUDb.jpg)
+>
 # Sprites
 
 <p >
