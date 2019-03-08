@@ -4,6 +4,9 @@
 * [Introduction](#Introduction)
 * [The RTS genre](#The-RTS-genre)
 * [Market Positioning](#Market-Positioning)
+* [Technical profile](#Technical-profile)
+* [History of the game](#History-of-the-game)
+* [Plot and narrative](#Plot-and-narrative)
 * [Similar Games](#Similar-Games)
 
 
@@ -25,8 +28,6 @@ Usually, in this kind of games take place in a military ambient; because most ac
 - Be able to position structures and units under the player's control to secure areas of the map and/or destroy their opponents' assets. 
 - Create units and structures during the course of the game in exchange for materials, money, etc. 
 - Produce resources or/and collect these. By controlling special points on the map and/or possessing certain types of units and structures.  
-
-
 
 
 ## Market Positioning
