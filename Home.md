@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img width="341" height="109" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/GeneralWiki_Images/TankerfieldLogo.jpg">
+  <img width="455" height="146" src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/GeneralWiki_Images/TankerfieldLogo.jpg">
   <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/coop_tanks.png">
 </p>
 Tankerfield is a cooperative survival tank game made by 8 students in UPC.
