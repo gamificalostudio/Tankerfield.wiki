@@ -6,6 +6,17 @@
 Tankerfield is a cooperative survival tank game made by 8 students in UPC.
 Each one of you will control a tank and defend against endless rounds of invaders to try to survive as much as you can.
 
+# Table of Contents
+* [[Home|home]]
+* [[General analysis of the original game|general-analysis-of-the-original-game]]
+* [[Game Design Document|game-design-document]]
+* [[User Interface Document|user-interface-document]]
+* [[Audio bible|audio-bible]]
+* [[Art bible|art-bible]]
+* [[Technical Design Document|technical-design-document]]
+* [[Quality Assurance Plan|quality-assurance-plan]]
+* [[Production Plan|production-plan]]
+
 # Team
 
 <p align="center">
@@ -81,17 +92,6 @@ Each one of you will control a tank and defend against endless rounds of invader
 
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/Sersius) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
-
-# Table of Contents
-* [[Home|home]]
-* [[General analysis of the original game|general-analysis-of-the-original-game]]
-* [[Game Design Document|game-design-document]]
-* [[User Interface Document|user-interface-document]]
-* [[Audio bible|audio-bible]]
-* [[Art bible|art-bible]]
-* [[Technical Design Document|technical-design-document]]
-* [[Quality Assurance Plan|quality-assurance-plan]]
-* [[Production Plan|production-plan]]
 
 # License
 
