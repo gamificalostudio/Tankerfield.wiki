@@ -151,6 +151,10 @@ Part 2 shows the top 10 leaderboard (3.2 Leaderboard).
 
 # In-Game Performance 
 ## Head Up Display (HUD)
+>  **HUD MockUp**
+![HUD MockUp](https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUD.jpg)
+>
+## Helpers
 
 # Sprites
 
