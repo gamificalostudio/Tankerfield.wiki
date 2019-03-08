@@ -10,7 +10,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 * **Responsive controls**: The controls of the game must be smooth and very responsive. The player will feel in control all the time and the system must provide an skill-based experiencie.
 
-* **Tension**: The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. Although when the player completes a big enough challenge, the player will feel powerfull.
+* **Tension**: The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. The main emotion to enforce will this same game pillar: tension. Although when the player completes a big enough challenge, the player will feel powerfull. The Game Flow must be a main focus for the game, so the tension accumulated compensates after with feeling powerfull.
 
 * **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
