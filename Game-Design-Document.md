@@ -59,7 +59,7 @@ The game will have two different gamemodes:
 * **4 players local cooperrative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
 ### Weapons
-Weapons are objects which change the player's main shot.
+Weapons are abilities which change the player's main shot.
 They can be obtained from reward zones or bosses. If the player gets a weapon they already have, their weapon gets an upgraded.
 The different abilities will be:
   * **Doble Missile shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
