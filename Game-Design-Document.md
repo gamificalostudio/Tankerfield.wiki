@@ -169,8 +169,6 @@ Our objective is that the player can learn the game while they are having fun. T
 
 When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
 The images and text that will be shown in each situation are the following:
-- When the game starts an animated image with of left joystick turninhg around and a text saying "Move" will be shown.
-It will disappear when thr player starts moving.
 - When the player first encounters an enemy an animated image of the right joystick turning around and the right trigger being pressed with a text saying "Secondary shoot" will be shown.
 It will disappear when the player shoots.
 - When the player runs out of bullets an animated image with the Y button being pressed and a text saying "Reload" will appear.
@@ -182,10 +180,12 @@ It will disappear after being present for 5 seconds on the screen.
 - When the player is near a pickable item (weapon or item) an animated image of the X button being pressed and the text "Pick up item" will be shown.
 - When the player is near a fallen ally, an animated image of the X button being held and a text saying "revive" will be shown.
 
-| Clue | Shown when | Image | Text | Disappears when |
+| Clue | Shown when | Animated image | Text | Disappears when |
 |:-:|:-:|:-:|:-:|:-:|
 | Move | Play scene loads | Left joystick being turned around | "Move" | Player starts moving |
-
+| Secondary shot | Player encounters their first enemy | Left joystick being turned around and right joystick being pressed | "Secondary shoot" | Player shoots |
+| Pick weapon | Player is near a weapon | X button being pressed | "Pick weapon" | Player gets away from the weapon or picks it |
+| Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
 These clues can be toggled off in the setting menu.
 
 
