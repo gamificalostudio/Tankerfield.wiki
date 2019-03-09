@@ -22,6 +22,14 @@ As our game is an small project we are going too use Github Issues as our QA tra
 
 ## Workflows 
 
+Every week, we are going to make a build every Saturday using Appveyor. There will be a testing sessions performed by the Qa manager during the weekend. In case of external milestones other members of the team will also be testing the build in order to find as many bugs as possible. When finding a bug this will be the steps to take:
+
+1. Introduce the bug in Github Issues and classyfy it.
+2. Verify if it is a recurring bug.
+3. Bug fixing
+4. Testing fixed feature
+5. Closing issue
+
 ## Milestone Delivery Protocol
 
 ### Internal Milestones:
