@@ -163,10 +163,26 @@ This are the types of rewards that the player receives by killing enemies, bosse
 ### Win/Lose Condition:
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
 * **Lose**: The players lose when they all die.
-### Tutorial
-At the start of the game, the game will show in the screen the basic buttons with the actions they are asigned to: move, aim, secondary shot, recharge, and action button.
-When the player picks up his first ability, the game will show the primary shot button. The same with the objects, when the player picks up his first object, the object button will appear.
-In all the cases, after 5 seconds in the screen the message will fade.
+
+### Teaching the game to the player
+Our objective is that the player can learn the game while they are having fun. Therefore we will not have a separate tutorial or a static image which shows the controls.
+When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
+The images and text that will be shown in each situation are the following:
+- When the game starts an animated image with of left joystick turninhg around and a text saying "Move" will be shown.
+It will disappear when thr player starts moving.
+- When the player first encounters an enemy an animated image of the right joystick turning around and the right trigger being pressed with a text saying "Secondary shoot" will be shown.
+It will disappear when the player shoots.
+- When the player runs out of bullets an animated image with the Y button being pressed and a text saying "Reload" will appear.
+It will last until the player reloads their weapon.
+- When the player first picks up a weapon an animated image of the right joystick turning around and the left trigger being pressed with a text saying "Primary shoot" will appear.
+It will disappear after being present for 5 seconds on the screen.
+- When the player first picks up an object an animated image with the X button being pressed (and the right joystick being tuned around for the items ehich are aimed) and a short text or image explaining what it does will be shown.
+It will disappear after being present for 5 seconds on the screen.
+- When the player is near a pickable item (weapon or item) an animated image of the X button being pressed and the text "Pick up item" will be shown.
+- When the player is near a fallen ally, an animated image of the X button being held and a text saying "revive" will be shown.
+
+These clues can be toggled off in the setting menu.
+
 
 ## Map Basic Scheme
 This is the Scheme we are gonna use for our maps. The Spawn Point is where the players start the game, the red squares possible enemy spawn points and the yellow ones the Reward Zones.
