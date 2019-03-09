@@ -166,6 +166,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 ### Teaching the game to the player
 Our objective is that the player can learn the game while they are having fun. Therefore we will not have a separate tutorial or a static image which shows the controls.
+
 When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
 The images and text that will be shown in each situation are the following:
 - When the game starts an animated image with of left joystick turninhg around and a text saying "Move" will be shown.
@@ -180,6 +181,10 @@ It will disappear after being present for 5 seconds on the screen.
 It will disappear after being present for 5 seconds on the screen.
 - When the player is near a pickable item (weapon or item) an animated image of the X button being pressed and the text "Pick up item" will be shown.
 - When the player is near a fallen ally, an animated image of the X button being held and a text saying "revive" will be shown.
+
+| Clue | Shown when | Image | Text | Disappears when |
+|:-:|:-:|:-:|:-:|:-:|
+| Move | Play scene loads | Left joystick being turned around | "Move" | Player starts moving |
 
 These clues can be toggled off in the setting menu.
 
