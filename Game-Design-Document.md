@@ -169,10 +169,6 @@ Our objective is that the player can learn the game while they are having fun. T
 
 When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
 The images and text that will be shown in each situation are the following:
-- When the player first encounters an enemy an animated image of the right joystick turning around and the right trigger being pressed with a text saying "Secondary shoot" will be shown.
-It will disappear when the player shoots.
-- When the player runs out of bullets an animated image with the Y button being pressed and a text saying "Reload" will appear.
-It will last until the player reloads their weapon.
 - When the player first picks up a weapon an animated image of the right joystick turning around and the left trigger being pressed with a text saying "Primary shoot" will appear.
 It will disappear after being present for 5 seconds on the screen.
 - When the player first picks up an object an animated image with the X button being pressed (and the right joystick being tuned around for the items ehich are aimed) and a short text or image explaining what it does will be shown.
@@ -183,9 +179,13 @@ It will disappear after being present for 5 seconds on the screen.
 | Clue | Shown when | Animated image | Text | Disappears when |
 |:-:|:-:|:-:|:-:|:-:|
 | Move | Play scene loads | Left joystick being turned around | "Move" | Player starts moving |
-| Secondary shot | Player encounters their first enemy | Left joystick being turned around and right joystick being pressed | "Secondary shoot" | Player shoots |
+| Secondary shot | Player first encounters an enemy | Left joystick being turned around and right joystick being pressed | "Secondary shoot" | Player shoots |
 | Pick weapon | Player is near a weapon | X button being pressed | "Pick weapon" | Player gets away from the weapon or picks it |
 | Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
+| Primary shoot | Player just picked a new weapon | Left joystick being turned around, left trigger being pressed and animation of what the weapom does | name of the weapon | After 5 seconds on the screen |
+| Reload | Player runs out of bullets | Y button being pressed | "Reload" | Player reloads |
+||||||
+
 These clues can be toggled off in the setting menu.
 
 
