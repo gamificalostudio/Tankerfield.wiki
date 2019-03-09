@@ -66,7 +66,7 @@ The camera of our game will be isometric and will keep some distance to the play
 
 In cooperative, the camera will split on 4 and each one will take a corner, as in the image:
 <p align="center">
-  <img src="https://assets.change.org/photos/6/fn/rp/mafnrpuQJBUhxEJ-800x450-noPad.jpg?1526463654">
+  <img src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUD.jpg">
 </p>
 
 ### Game Modes
