@@ -176,6 +176,7 @@ This is the Scheme we are gonna use for our maps. The Spawn Point is where the p
 That main target for our game will be players with Killer and Sociallizer personality, with the Bartle Type theory as a reference. We'll aim for this target adding features to attract this type of players:
 * Socializer: This Bartle Type personality consist in players that enjoy the most when interacting with other players. For this type of players we'll implement the 4 Cooperative system as a Core Feature. This feature will give socializer players tons of mechanics to make easy cooperate, create group strategies and coordinate.
 * Killers: This type of players enjoy to dominate mechanics and systems and become the best player possible. To atract this type of players, we'll make and skill-based experiencie, where the players will have to take good decisions and execute them well in order to survive. In addition, we'll add a leaderboard that will show the max rounds reached by another players to stablish an objective for this type of player.
+The age of our target will be between 18-30 years old, because many of them have grown with this type of survival round based games.
 ***
 
 <p >
