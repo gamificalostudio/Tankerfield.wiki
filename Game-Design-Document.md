@@ -167,6 +167,11 @@ This are the types of rewards that the player receives by killing enemies, bosse
 At the start of the game, the game will show in the screen the basic buttons with the actions they are asigned to: move, aim, secondary shot, recharge, and action button.
 When the player picks up his first ability, the game will show the primary shot button. The same with the objects, when the player picks up his first object, the object button will appear.
 In all the cases, after 5 seconds in the screen the message will fade.
+
+## Map Basic Scheme
+This is the Scheme we are gonna use for our maps. The Spawn Point is where the players start the game, the red squares possible enemy spawn points and the yellow ones the Reward Zones.
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Map%20Scheme.jpg?raw=true)
+
 ## Target
 The target of our game was chosen having in mind players with Killer and/or Socializer personality types, acording to the Bartle Type theory. We'll focus on players from 15 to 30 years, players that have grown up playing this type of games in his early years and provide them a similar experience.
 ***
