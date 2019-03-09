@@ -169,9 +169,6 @@ Our objective is that the player can learn the game while they are having fun. T
 
 When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
 The images and text that will be shown in each situation are the following:
-- When the player first picks up an object an animated image with the X button being pressed (and the right joystick being tuned around for the items ehich are aimed) and a short text or image explaining what it does will be shown.
-It will disappear after being present for 5 seconds on the screen.
-- When the player is near a fallen ally, an animated image of the X button being held and a text saying "revive" will be shown.
 
 | Clue | Shown when | Animated image | Text | Disappears when |
 |:-:|:-:|:-:|:-:|:-:|
