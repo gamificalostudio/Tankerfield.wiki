@@ -37,6 +37,7 @@ The different challenges that this zones can offer are:
   * Defeat the boss inside the area.
 The rewards are random ranging from simple ammo for the weapons to new wepons or upgrades.
 If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
+Every Reward Zone can oly be completed once per round.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
