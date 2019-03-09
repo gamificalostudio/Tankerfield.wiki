@@ -58,6 +58,7 @@ In this section we will write the rules of use and production of our art for all
 
 ## Exporting
 The format we are using for all the images is .png, is the best format and the only one that meets our requirements for the implementation of the sprites inside our videogame.
+For the exctraction of the Command & Conquer: Red alert 2 sprites, [here](https://docs.google.com/document/d/16XNQ1d__5q4TYVjy4psCvzC7xiOP--fVO3ffcOKbyrc/edit#heading=h.ig5s1bpuad1z) is a detailed guide of how to do it.
 
 ## Tools
 For the art we will use:
