@@ -125,6 +125,7 @@ class DerClass : public BaseClass
 {
 
 };
+
 for(auto& var : vars)
 {
 
