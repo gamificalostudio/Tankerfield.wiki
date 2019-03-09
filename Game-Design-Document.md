@@ -169,11 +169,8 @@ Our objective is that the player can learn the game while they are having fun. T
 
 When the player needs it, a UI image will appear on their screen with an animated button an a very short text (always under 3 words). In this way, the player will have the information when they need it and not have to memorize it from the start.
 The images and text that will be shown in each situation are the following:
-- When the player first picks up a weapon an animated image of the right joystick turning around and the left trigger being pressed with a text saying "Primary shoot" will appear.
-It will disappear after being present for 5 seconds on the screen.
 - When the player first picks up an object an animated image with the X button being pressed (and the right joystick being tuned around for the items ehich are aimed) and a short text or image explaining what it does will be shown.
 It will disappear after being present for 5 seconds on the screen.
-- When the player is near a pickable item (weapon or item) an animated image of the X button being pressed and the text "Pick up item" will be shown.
 - When the player is near a fallen ally, an animated image of the X button being held and a text saying "revive" will be shown.
 
 | Clue | Shown when | Animated image | Text | Disappears when |
@@ -181,10 +178,11 @@ It will disappear after being present for 5 seconds on the screen.
 | Move | Play scene loads | Left joystick being turned around | "Move" | Player starts moving |
 | Secondary shot | Player first encounters an enemy | Left joystick being turned around and right joystick being pressed | "Secondary shoot" | Player shoots |
 | Pick weapon | Player is near a weapon | X button being pressed | "Pick weapon" | Player gets away from the weapon or picks it |
-| Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
-| Primary shoot | Player just picked a new weapon | Left joystick being turned around, left trigger being pressed and animation of what the weapom does | name of the weapon | After 5 seconds on the screen |
+| Primary shot | Player just picked a new weapon | Left joystick being turned around, left trigger being pressed and animation of what the weapom does | "Shoot " + name of the weapon | After clue has been 5 seconds on the screen |
 | Reload | Player runs out of bullets | Y button being pressed | "Reload" | Player reloads |
-||||||
+| Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
+| Use item | Player gets a new object | A button being pressed (and right joystick being turned around for those that are aimed) and animation of what the item does | "Use " + name of the item | After clue has been 5 seconds on the screen. |
+| Revive ally | Player is near a fallen ally | X button being held | "Revive" | Player gets away from the ally or ally is revived |
 
 These clues can be toggled off in the setting menu.
 
