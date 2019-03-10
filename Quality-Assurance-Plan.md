@@ -21,6 +21,20 @@ As our game is an small project we are going too use Github Issues as our QA tra
 
 ## Workflows 
 
+### Pre-production
+
+In the pre-production we have followed this workflow,our pre-production has been the external mileston called Concept discovery:
+
+1. Assingn every document to a team member.
+
+2. Update our scrum software(ClickUp) and move tasks to review when they are done.
+
+3. This tasks will be randomly to a team member and he will have look for mistakes or things to change.
+
+4. If mistakes are found, the task will be reopened, if there are no mistakes,task will be considered DONE.
+
+### Beta and Alpha
+
 Every week, we are going to make a build every Saturday using Appveyor. There will be a testing sessions performed by the Qa manager during the weekend. In case of external milestones other members of the team will also be testing the build in order to find as many bugs as possible. When finding a bug this will be the steps to take:
 
 1. Introduce the bug in Github Issues and classyfy it.
