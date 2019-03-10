@@ -1,5 +1,13 @@
+# Index
+* [Introduction](#Introduction)
+* [General Specifications](#General-Specifications)
+* [Design & Art Specifications](#Design-&-Art-Specifications)
+* [Menus Performance](#Menus-Performance)
+* [In-Game Performance ](#In-Game-Performance)
+* [Sprites](#Sprites)
+
 ## Introduction
-This UI Document contains all Tankerfield project user interface. All the information necessary for its creation is written and ordered from the technical, design and artistic point of view. All information will be accompanied by flowcharts and wireframes for better understanding and visualization.. This document  is open to minor modifications during development, these modifications will be filtered by the UI manager who will approve and include them.
+This UI Document contains all Tankerfield project user interface. All the information necessary for its creation is written and ordered from the technical, design and artistic point of view. All information will be accompanied by flowcharts and wireframes for better understanding and visualization. This document is open to minor modifications during development, these modifications will be filtered by the UI manager who will approve and include them.
 
 ## General Specifications
 >  **General UI Flow**
