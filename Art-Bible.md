@@ -2,6 +2,7 @@
 * [Introduction](#Introduction)
 * [References](#References)
 * [Art Style](#Art-Style)
+* [Fonts](#Fonts)
 * [Scenarios](#Scenarios)
 * [Technical Guidelines](#Technical-Guidelines)
 
