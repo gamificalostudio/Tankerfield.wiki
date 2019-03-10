@@ -29,7 +29,7 @@ In the pre-production we have followed this workflow,our pre-production has been
 
 2. Update our scrum software(ClickUp) and move tasks to review when they are done.
 
-3. This tasks will be randomly to a team member and he will have look for mistakes or things to change.
+3. This tasks will be randomly assigned to a team member and he will have look for mistakes or things to change.
 
 4. If mistakes are found, the task will be reopened, if there are no mistakes,task will be considered DONE.
 
