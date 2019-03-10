@@ -130,7 +130,7 @@ Objects are specific effects that only last some seconds. It's an active object 
   * **Implosion**: All enemies inside 5 meters of radius from the player die.
   * **Health Bag**: Heal the player to full live.
   * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the object. *Only Cooperative*.
-  * **Instant Help**Teleports the player to the ally aimed. *Only Cooperative*.
+  * **Instant Help**: Teleports the player to the ally aimed. *Only Cooperative*.
   * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
   * **Should not Pass**: Creates a barries that blocks 5 meters in the direction perpendicular the player is looking to.
 
