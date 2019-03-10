@@ -5,7 +5,7 @@
 * [Narrative Structure](#Narrative-Structure)
 * [Gameplay](#Gameplay)
 * [Map Basic Scheme](#Map-Basic-Scheme)
-* [Similar Games](#Similar-Games)
+* [Target](#Target)
 
 ## Introduction
 
