@@ -71,7 +71,7 @@ The both windows 1.1 SinglePlayer & 1.2 MultiPlayer are the same except for the 
   * **(b-6) New Game** creates a new game, deleting the previous one
   * **(b-7) Continue** resumes the current game
 
-#### 1.2. Select tank Window 
+#### 1.2. Select tank color Window 
 >  **1.2. Window**
 ![1.2. Window](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/ui_document/1a2.jpeg)
 >
@@ -81,7 +81,7 @@ If you select a new game in window 1.1. the panel p-7 will open where each playe
 * **(l-61 to l-64) Player & Number** 
 * **(l-65 to l-68) Player State** indicates with "ready?" when the player is chooising, if it is ready, it will change to "ok"
 * **(i-61 to l-64) Player Tank**  shows the tank that the player currently has selected
-* **(t-2) Tank table** is a board of buttons that serve to select the tank, players can move around the board with the control. Each player must choose a different tank. When a player chooses a tank this will no longer be selectable for the rest. It will be marked with a graphic element (i-64 to 68) on which tank each player is.
+* **(t-2) Tank table** is a board of buttons that serve to select the tank color, players can move around the board with the control. Each player must choose a different tank color . When a player chooses a tank color this will no longer be selectable for the rest. It will be marked with a graphic element (i-64 to 68) on which tank each player is.
 
 #### 1.3. Options Window
 >  **1.3. Window**
