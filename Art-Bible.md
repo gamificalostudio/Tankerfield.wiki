@@ -55,16 +55,21 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 
 ## Scenarios
 Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
-< **Map 1**
+>   **Map 1**
 >
 ![imagen](https://user-images.githubusercontent.com/25900809/54026066-e093d880-419c-11e9-9b04-67eade6a192f.png)
-< **Color Palette 1**
+>   **Color Palette 1**
 >
-![imagen](https://gyazo.com/3b3ce2054f45ff8f5f81d80a63af41c6)
+![imagen](https://i.gyazo.com/d946037698f761f4c586aee37f475283.png
+)
 
 The other scenario it's a city, where a part of the city is destroyed with some sovietic structures, the city will have a lot of grey, black and green. With the city we want to convey that in this place there was a war, these were the consequences and that is why there are devastated cities.
-
+>   **Map 2**
+>
 ![imagen](https://user-images.githubusercontent.com/25900809/54026439-0e2d5180-419e-11e9-974d-e81a8bc6521a.png)
+>   **Color Palette 2**
+>
+![imagen](https://i.gyazo.com/3b3ce2054f45ff8f5f81d80a63af41c6.png)
 
 ## Technical Guidelines
 In this section, we will write the rules of use and production of our art for all of the team.
