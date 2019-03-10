@@ -1,6 +1,6 @@
 * [[Home|home]]
-  * [[Description|home#description]]
   * [[Team|home#team]]
+  * [[Members|home#members]]
   * [[Table of contents|home#table-of-contents]]
   * [[License|home#license]]
 * [[General analysis of the original game|general-analysis-of-the-original-game]]
