@@ -149,6 +149,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
 |:-:|:-:|:-:|:-:|:-:|
 | 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage. Bellow that, the vehicle only stops and does no crushing damage |
 
+When the player haven't been damaged in 30 seconds, he will slowly heal himself. The ratio will be 10 healt units per second (10hu/s).
+
 ### Enemies
 
 * **Tesla trooper**: The basic enemy of the game. Is the weakest enemy and will appear a lot of them. They attack sorrounding the tank and doing melee attacks. 
