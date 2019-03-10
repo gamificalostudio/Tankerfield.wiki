@@ -352,8 +352,30 @@ WW 2018: <b>Android and iOS</b> , December 4</td>
   </tr>
 </table>
 
+***
+
+
 ## Plot and narrative
-story style [<sup>2</sup>]
+Command & Conquer: Red Alert 2 has two unique story lines. Both the Allied campaign and the Soviet campaign start after the events of the original Red Alert, in which the USSR was defeated by the Allies.
+The Soviets invaded the Allied nations without warning and Michael Dugan, the American president, order a nuclear strike on the Soviet Union but silo operator was mind-controlled by Yuri and the nuclear missiles detonate close to silos' doors.
+
+### Allied campaing
+In the first place the player repel an invasion thanks to Tanya, then you recover the air base and alt the Soviets' advance to the midwest and it is discovered a psychic device has been deployed in Washington D.C. The psychic beacon manages to take control of President Dugan, general Ben Carville, and several other key Allied leaders in the city, who promptly surrender the United States to the Soviets. But a quick counter-strike destroys the beacon and allow to rescure the city.
+
+Washington D.C. still reamins in Soviet hands so they move to Canada and discover another psychic device in Chicago, the Allies launch an offensive and free the city in a surprise attack, but the Soviet General Vladimir detonates a nuclear device destroying the city. Alarmed by the nuclear attack on Chicago, the European Allied leaders of France, Germany and Great Britain are willing to lend help to the USA, in a daring covert operation, Allied spies infiltrate the Soviet Battle Lab and destroy the two Nuclear Missile silos in Soviet-occupied Poland. 
+
+With additional men and equipment from the European Allies, the US launches an new assault on Soviet-occupied Washington, D.C., with the assistance of German professor Albert Einstein's Weaponized Prism technology, succeed in liberating the capital from the Soviets. With Washington back under American control, Allied leaders are now able to launch a new battle plan to drive the Soviets out of America. The Soviets, using their psychic technology once again, have deployed another Psychic Beacon and taken control of St. Louis, Missouri. 
+
+Albert Einstein has his Chronosphere built and a strike team made ready for teleportation to Moscow. The plan works, and Premier Romanov is captured. Thanks to the Chronosphere and Albert Einstein the Allies end the war.
+
+### Soviet campaing
+This campaing begins with the Comrade General being briefed by Premier Romanov himself and telling him to take over key locations like Washington D.C.n Florida and NYC. When captured the Alleid make an alliance with France and Germany and send soldiers into Russia. Because of that France and Germany are defenseless so Russia attack Paris and win this and many others all over Europe, causing America being left without allies. 
+
+Yuri meanwhile is taking control of Premier Romanov with his mind powers, General Vladimir sees this and go to Washington D.C. to help the Allies but he got caught with President Dugan. They uncover that a Weather Control Device is being developed by the Allies in the Virgin Island and Yuri wich now has all the power order an attack on the island and destroys the device before the Allies can activate it.
+
+The Soviets found that Yuri is actually a traitor and want to take him down, so a civil war begins for the control of Russia. The war take place in Yuri's actual base, in Moscow. The Soviets manage to take down Yuri by destroying his base and Yuri is believed to die. For the last place the Soviets capture the last base of the Allies in Alaska taking the victory in the war.
+
+***
 
 ## Similar Games
 By the time Red Alert 2 launched the real-time strategy genre has been relatively stable. Since there most of RTS emphasize on the basic elements and improve the aspects that were successful in predecessors.
@@ -411,3 +433,4 @@ The game requires players to collect resources to construct buildings, produce c
 [<sup>5</sup>]: https://as.com/meristation/2001/06/11/noticias/992239200_047393.html
 [<sup>6</sup>]: https://es.wikipedia.org/wiki/Command_%26_Conquer:_Yuri%27s_Revenge
 [<sup>7</sup>]: https://en.wikipedia.org/wiki/Command_%26_Conquer:_Yuri%27s_Revenge
+***
