@@ -55,7 +55,7 @@ Every Reward Zone can oly be completed once per round.
 <p align="center">
   <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Reward%20Zones%20Exemple.png?raw=true">
 </p>
-Example of how Reward Zone.
+
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
