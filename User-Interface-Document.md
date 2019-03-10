@@ -1,3 +1,12 @@
+# Index
+* [Introduction](#Introduction)
+* [The RTS genre](#The-RTS-genre)
+* [Market Positioning](#Market-Positioning)
+* [Technical profile](#Technical-profile)
+* [History of the game](#History-of-the-game)
+* [Plot and narrative](#Plot-and-narrative)
+* [Similar Games](#Similar-Games)
+
 # Introduction
 This UI Document contains all Tankerfield project user interface. All the information necessary for its creation is written and ordered from the technical, design and artistic point of view. All information will be accompanied by flowcharts and wireframes for better understanding and visualization.. This document  is open to minor modifications during development, these modifications will be filtered by the UI manager who will approve and include them.
 
