@@ -4,11 +4,11 @@
 * [Implementation](#Implementation)
 * [Audio Assets](#Audio-Assets)
 
-## Introduction
+# Introduction
 
 This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
 
-### Sound 
+# Sound 
 
 **Ambience:** The game is frenetic and consequently there are sounds reproducing every time. There are very few moments of silence, and in this moments the ambiance sound can be heard, for example, in the forest birds can be heard in the background. Each map has its own characteristic ambient sound. As for the music, it constantly joins the gameplay, and its volume varies depending on the situation of the game.
 
@@ -24,17 +24,17 @@ This is a game project made by students, based on the original game Command and 
 
 **Implementation:** Music will be always playing in the layer 3.We will also use the same music as the original game in all screens including menus and levels.
 
-### Voice over and Dialogue
+# Voice over and Dialogue
 
 Voice over is vital in this game, since all the missions are explained by the same voice. This voice provides the player with all the necessary information in order to start the mission. What is more, this voice also informs of all aspects of the game, dangers approaching, the creation and destruction of structures and the loss of troops.
 
 There are also video scenes with actors, that explain the story of the game, and keep on explaining until the end of the game, this cinematics can mainly be seen between each map. 
 
-## Tech Aspects
+# Tech Aspects
 
 We are going to use the .wav format for SFX and .ogg for music.
 
-## Implementation
+# Implementation
 
 We are going to implement the audio in the same way that it has been done in the original game. We will use the original theme music and the FX. The sound will be organized in layers.
 
@@ -44,15 +44,33 @@ Layer3: State of the soldiers' dialogues.
 Layer4: In-game sound effects, explosions, shoots, sounds of vehicles.
 
 
-## Audio assets
+# Audio assets
 
 All audio assets have been extracted from the original file games. Audio assets can be found in the following links:
 
 Link to [Music](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music)
 
+[Music InGame](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music/Music%20InGame)
+[Music InMenus](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music/Music%20InMenus)
+
 Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
 
-Link to Dialogue ----------------------------------------------
+[Animals](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/animals)
+[City-vehicles](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/city-vehicles)
+[Electrical](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/electrical)	
+[Estructures](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/estructures)
+[Mechanic-metalic](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/mechanic-metalic)
+[Nature-elemental explotion](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature-elemental%20explotion)
+[Nature](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature)	
+[Radio](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/radio)
+[Troops](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/troops)
+[Ui](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/ui)	
+[War](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/war)
+
+Link to [Dialogue](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues)
+
+[Tutorial audios](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues/tutorial%20audios)	
+[Voice lines](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues/voice%20lines)
 
 
 
