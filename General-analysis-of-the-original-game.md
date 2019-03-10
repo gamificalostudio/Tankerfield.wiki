@@ -417,7 +417,9 @@ The game requires players to collect resources to construct buildings, produce c
 
 # Additional information
 Here we link the manuals of Command and Conquer: Red Alert 2 and its expansion, Yuri's Revenge, which contain a vast array of information of all aspects of the game.
+
 [Command and Conquer: Red Alert 2 Manual](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/General_Analysis/Manual%20RA2.pdf)
+
 [Command and Conquer: Red Alert 2, Yuri's Revenge Manual](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/General_Analysis/Manual%20YR.pdf)
 
 ---
