@@ -6,6 +6,7 @@
 * [Gameplay](#Gameplay)
 * [Map Basic Scheme](#Map-Basic-Scheme)
 * [Target](#Target)
+* [Main Competitors](#Main-Competitors)
 
 ## Introduction
 
@@ -215,6 +216,35 @@ That main target for our game will be players with Killer and Sociallizer person
 * Killers: This type of players enjoy to dominate mechanics and systems and become the best player possible. To atract this type of players, we'll make and skill-based experiencie, where the players will have to take good decisions and execute them well in order to survive. In addition, we'll add a leaderboard that will show the max rounds reached by another players to stablish an objective for this type of player.
 
 The age of our target will be between 18-30 years old, because many of them have grown with this type of survival round based games.
+
+## Main competitors:
+
+### Panzer Corps
+
+_"Panzer Corps is old school turn-based strategy gaming at its absolute finest. Putting you in the boots of a Wehrmacht general, it is your job to oversee and manage operations across 26 grueling Axis campaigns."_
+![Panzer corps](https://cdn.mos.cms.futurecdn.net/6b8dff0f2f625e6357fbaadcd54d941b.jpg)
+* More than 100.000 downloads in Steam
+* Price: 19.99€
+
+
+### World of Tanks
+
+_"World of tanks offers fast and frantic gameplay with only a handful of realistic elements thrown in for good measure. This is one of the best tank games for casual gamers looking for an in-road to more tanking action, and yet one with enough depth and progression to keep gamers invested well into the later tiers of unlockable tanks."_
+![WoT](https://cdn.gamer-network.net/2018/articles/2018-04-19-18-13/worldoftanksnow.png)
+* 21 Millon people in EU servers	
+* Free to play
+
+### War Thunder
+
+_"War Thunder favours hardcore tacticians, genius statisticians, and obsessive attention to detail. Unlike rival World of Tanks, War Thunder cannot make any claims to being accessible. There are a ridiculous number of tanks and branches of research; you can easily pour hours of your time into the wrong tank. Additionally, War Thunder boasts a complex and sophisticated armour penetration mechanic, which forces careful consideration before firing a single shot."_
+
+![WT](http://www11.onrpg.com/wp-content/uploads/2014/01/WarThunder.jpg)
+
+* More than 10.000.000 downloads in Steam
+* Free to play
+
+_All game descriptions were taken from this [link](https://www.pcgamesn.com/best-tank-games)_
+
 ***
 
 <p >
