@@ -8,7 +8,7 @@
 
 This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
 
-
+![Logo](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/Audio%20Images/title.jpg?raw=true)
 
 # Sound 
 
