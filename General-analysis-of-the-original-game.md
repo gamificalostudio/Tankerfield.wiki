@@ -359,18 +359,46 @@ The Soviets invaded the Allied nations without warning and Michael Dugan, the Am
 ### Allied campaing
 In the first place the player repel an invasion thanks to Tanya, then you recover the air base and alt the Soviets' advance to the midwest and it is discovered a psychic device has been deployed in Washington D.C. The psychic beacon manages to take control of President Dugan, general Ben Carville, and several other key Allied leaders in the city, who promptly surrender the United States to the Soviets. But a quick counter-strike destroys the beacon and allow to rescure the city.
 
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089621-21414c80-436b-11e9-95ff-474d04c17ca3.PNG"
+</p>
+
 Washington D.C. still reamins in Soviet hands so they move to Canada and discover another psychic device in Chicago, the Allies launch an offensive and free the city in a surprise attack, but the Soviet General Vladimir detonates a nuclear device destroying the city. Alarmed by the nuclear attack on Chicago, the European Allied leaders of France, Germany and Great Britain are willing to lend help to the USA, in a daring covert operation, Allied spies infiltrate the Soviet Battle Lab and destroy the two Nuclear Missile silos in Soviet-occupied Poland. 
+
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089622-21414c80-436b-11e9-89e8-e9b0faa4c819.PNG"
+</p>
 
 With additional men and equipment from the European Allies, the US launches an new assault on Soviet-occupied Washington, D.C., with the assistance of German professor Albert Einstein's Weaponized Prism technology, succeed in liberating the capital from the Soviets. With Washington back under American control, Allied leaders are now able to launch a new battle plan to drive the Soviets out of America. The Soviets, using their psychic technology once again, have deployed another Psychic Beacon and taken control of St. Louis, Missouri. 
 
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089623-21d9e300-436b-11e9-9a09-5573169ffa88.PNG"
+</p>
+
 Albert Einstein has his Chronosphere built and a strike team made ready for teleportation to Moscow. The plan works, and Premier Romanov is captured. Thanks to the Chronosphere and Albert Einstein the Allies end the war.
+
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089624-21d9e300-436b-11e9-9b40-a36ffa54b37b.PNG"
+</p>
 
 ### Soviet campaing
 This campaing begins with the Comrade General being briefed by Premier Romanov himself and telling him to take over key locations like Washington D.C.n Florida and NYC. When captured the Alleid make an alliance with France and Germany and send soldiers into Russia. Because of that France and Germany are defenseless so Russia attack Paris and win this and many others all over Europe, causing America being left without allies. 
 
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089626-243c3d00-436b-11e9-9759-7f422f7b75a0.PNG"
+</p>
+
 Yuri meanwhile is taking control of Premier Romanov with his mind powers, General Vladimir sees this and go to Washington D.C. to help the Allies but he got caught with President Dugan. They uncover that a Weather Control Device is being developed by the Allies in the Virgin Island and Yuri wich now has all the power order an attack on the island and destroys the device before the Allies can activate it.
 
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089627-243c3d00-436b-11e9-9ff4-e0b819b1df62.PNG"
+</p>
+
 The Soviets found that Yuri is actually a traitor and want to take him down, so a civil war begins for the control of Russia. The war take place in Yuri's actual base, in Moscow. The Soviets manage to take down Yuri by destroying his base and Yuri is believed to die. For the last place the Soviets capture the last base of the Allies in Alaska taking the victory in the war.
+
+<p align="center">
+  <img width="400" height="300" src="https://user-images.githubusercontent.com/25900809/54089628-243c3d00-436b-11e9-821e-7df8d4f9845b.PNG"
+</p>
 
 ***
 
