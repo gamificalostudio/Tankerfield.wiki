@@ -91,19 +91,19 @@ This game is the follow-up to Command & Conquer: Red Alert. Red Alert 2 picks up
   </tr>
 
  <tr>
-    <th class="tg-yw4l"><b>Designers</b></th>
+    <th class="tg-yw4l"><b>Design leads</b></th>
     <td class="tg-yw4l"><i>Dustin Browder,
 John Hight,
 Brett W. Sperry</i></td>
   </tr>
 
  <tr>
-    <th class="tg-yw4l"><b>Programmer</b></th>
+    <th class="tg-yw4l"><b>Technical Director</b></th>
     <td class="tg-yw4l"><i>Henry Yu</i></td>
   </tr>
 
  <tr>
-    <th class="tg-yw4l"><b>Artist</b></th>
+    <th class="tg-yw4l"><b>Lead Artist</b></th>
     <td class="tg-yw4l"><i>Chris Ashton</i></td>
   </tr>
 
@@ -118,11 +118,6 @@ Brett W. Sperry</i></td>
   </tr>
 
  <tr>
-    <th class="tg-yw4l"><b>Artist</b></th>
-    <td class="tg-yw4l"><i>Chris Ashton</i></td>
-  </tr>
-
- <tr>
     <th class="tg-yw4l"><b>Realese</b></th>
     <td class="tg-yw4l"><i>NA: October 23, 2000 |
 EU: October 27, 2000</i></td>
@@ -134,6 +129,8 @@ EU: October 27, 2000</i></td>
   </tr>
 
 </table>
+
+You can find the credits [here](https://www.mobygames.com/game/windows/command-conquer-red-alert-2/credits)
 
 ### Command and Conquer: Red Alert 2
 - It puts us in the same situation as Red Alert, a war between the Allies and Russia but both sides have better technology[<sup>3</sup>].
