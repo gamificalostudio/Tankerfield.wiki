@@ -415,6 +415,11 @@ The game requires players to collect resources to construct buildings, produce c
 <img align="right" src="https://media.moddb.com/images/games/1/1/198/00115968-photo-empire-earth-2.jpg" width="363" height="272"></img>
 </p>
 
+# Additional information
+Here we link the manuals of Command and Conquer: Red Alert 2 and its expansion, Yuri's Revenge, which contain a vast array of information of all aspects of the game.
+[Command and Conquer: Red Alert 2 Manual](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/General_Analysis/Manual%20RA2.pdf)
+[Command and Conquer: Red Alert 2, Yuri's Revenge Manual](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/General_Analysis/Manual%20YR.pdf)
+
 ---
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki">
