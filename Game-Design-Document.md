@@ -9,9 +9,7 @@
 
 ## Introduction
 
-Tankerfield is a cooperative survival action tank game where the players will have to face rounds of enemies and stay alive all they can. Tankerfield is inspired by Command and Conquer: Red Alert 2, an RTS released in 2000, and the sprites and art are taken from it.
-
-The players will have to create a strategy and cooperate in order to survive every round and achieve the highest scores.
+Tankerfield is a cooperative survival action tank game where the players will have to face rounds of enemies and stay alive all they can.  The players will have to create a strategy and cooperate in order to survive every round and achieve the highest scores.
 
 ## Game Pillars 
 
