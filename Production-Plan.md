@@ -24,7 +24,7 @@ In addition, we will do **one weekly sprints** to keep a more concrete track of 
 On the other hand, it will allow us to keep a total record of the **estimated and dedicated time** of all the tasks performed before the current sprint and the same sprint separately, where once the current sprint is finished, these tasks go to the total registry and will be filled the sprint with the next tasks. In this way we can calculate the **log of average estimation deviation** automatically and we will have a reference of the time that each member spends, which will allow us to redistribute the tasks to improve the efficiency of the team.
 
 <p align="center">
-  <img src="https://gyazo.com/29dc9fbc9ddef02b331e8d2e873b3677">
+  <img src="https://i.gyazo.com/29dc9fbc9ddef02b331e8d2e873b3677.png">
 </p>
 
 <p align="center">
