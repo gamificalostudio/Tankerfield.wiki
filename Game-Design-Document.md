@@ -29,7 +29,11 @@ The players will have to create a strategy and cooperate in order to survive eve
 </p>
 
 ## Narrative Structure
-This story begins after the Soviet Union emerged victorious from the Second World War thanks to its military power and Yuri, a Russian who has his own army and a very advanced technology for his time. Yuri after a few years realized that the Soviet Union was not fulfilling what was promised by the alliance they formed, so to get revenge Yuri decided to build a time machine (which does not quite go very well at all) to recover all his army and attack the Soviet Union. For this reason, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
+### Plot
+This story begins after the Soviet Union emerged victorious from the Third World War thanks to its military power. Yuri, who was believed to be dead, returns with Einstein's Chronosphere under his power and declares war on the Soviet Union. Then Yuri shows the power he has and begins to bring Tesla Troopers from the past, to win the war. What Yuri did not know was that the machine was damaged and it becomes unstable and uncontrollable, causing it to bring things from other timelines or making big jumps in time. To counterattack Yuri, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
+
+### In Game explanation
+The time machine Yuri have in control, spawns a lot of Tesla Trooper to fight for him and then, it overloads and and does not work again for a while. This will count as a round, and the more rounds, more enemies and stronger the enemies are. After a several overloads, the machine fails and go to another timelines or travels a lot to the past and spawns Brutes, that more stronger than the Tesla Troopers, or T-rex which is the strongest enemy that can be found.
 
 ## Gameplay
 ### Mechanics 
