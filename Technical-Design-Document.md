@@ -327,7 +327,7 @@ Internet conection isn't required, cause the multiplayer mode is local.
 ## Performance budget
 
 The video game runs at 60 frames per second. Furthermore, it allows the user to use v-sync.
-
+Each frame's time will be divided in the next percentages, although these values might change
 ![PerformanceBudgetGrafic](https://github.com/gamificalostudio/Tankerfield/blob/wiki/docs/TDD/grafico.png)
 ## Branching policy
 
