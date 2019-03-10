@@ -1,11 +1,9 @@
 # Index
 * [Introduction](#Introduction)
 * [References](#References)
-* [Market Positioning](#Market-Positioning)
-* [Technical profile](#Technical-profile)
-* [History of the game](#History-of-the-game)
-* [Plot and narrative](#Plot-and-narrative)
-* [Similar Games](#Similar-Games)
+* [Art Style](#Art-Style)
+* [Scenarios](#Scenarios)
+* [Technical Guidelines](#Technical-Guidelines)
 
 ## Introduction
 
@@ -13,7 +11,7 @@ In this document we are going to explain how the art will be in our game, during
 
 ## References
 
-The game that we get most of the references is Command & Conquer: Red alert 2, the game we are based on mostly. The game style will be totally diferent but the art will still the same, with a little twicks of colors but mostly all the sprites and visual art will remain the same.
+The game that we get most of the references is Command & Conquer: Red alert 2, the game we are based on mostly. The game style will be totally different but the art will still the same, with a little tweaks of colors but mostly all the sprites and visual art will remain the same.
 
 <img src="https://user-images.githubusercontent.com/25900809/54059850-e7513880-41fa-11e9-8a50-791b93db3d2f.png" width="600" height="400" />
 
@@ -28,7 +26,7 @@ Our players will control a tank. The tanks will have mainly gray and black color
 <img src="https://user-images.githubusercontent.com/25900809/54059038-fd112e80-41f7-11e9-85d6-322caaa5f016.gif" width="250" height="250" />
 
 ### Tesla trooper
-The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will se them aproaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
+The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will see them approaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
 
 Here in game:
 
@@ -51,7 +49,7 @@ Here a concept art:
 
 
 ### T-rex
-The T-rex is a mini boss that will appear from a certain amount of rounds. We chose the T-rex because we wanted a big unit type to be able to make a tough enemy, it is very big compared to the other units which makes you already have an idea of ​​the power it has.
+The T-rex is a mini boss that will appear from a certain amount of rounds. We chose the T-rex because we wanted a big unit type to be able to make a tough enemy, it is very big compared to the other units which makes you already have an idea of the power it has.
 
 <img src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG" witdh="200" height="200" />
 
@@ -66,7 +64,7 @@ The other scenario it's a city, where a part of the city is destroyed with some 
 ![imagen](https://user-images.githubusercontent.com/25900809/54026439-0e2d5180-419e-11e9-974d-e81a8bc6521a.png)
 
 ## Technical Guidelines
-In this section we will write the rules of use and production of our art for all of the team.
+In this section, we will write the rules of use and production of our art for all of the team.
 
 ### Exporting
 The format we are using for all the images is .png, is the best format and the only one that meets our requirements for the implementation of the sprites inside our videogame.
