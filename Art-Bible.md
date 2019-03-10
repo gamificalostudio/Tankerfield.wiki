@@ -7,7 +7,7 @@
 
 ## Introduction
 
-In this document we are going to explain how the art will be in our game, during the production of the game, this document may be subject to changes.
+In this document we are going to explain how the art will be in our game, during the production of the game, this document may be subject to changes. You can find all the sprites that we will use from Command & Conquer: Red Alert 2 and some more art we will use [here](https://drive.google.com/drive/u/1/folders/15hnPzeFTEir2HzfQpjv4RTDU2F1GuJpw).
 
 ## References
 
