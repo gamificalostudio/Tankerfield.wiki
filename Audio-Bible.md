@@ -1,8 +1,12 @@
 # Index
-* [Introduction](#Introduction)
+* [Sound](#Sound)
+* [Music](#Music)
+* [Voice over and Dialogues](#Voice-over-and-Dialogues)
 * [Tech Aspects](#Tech-Aspects)
 * [Implementation](#Implementation)
 * [Audio Assets](#Audio-Assets)
+
+
 
 # Introduction
 
@@ -58,13 +62,13 @@ Layer4: In-game sound effects, explosions, shoots, sounds of vehicles.
 
 All audio assets have been extracted from the original file games. Audio assets can be found in the following links:
 
-# Link to [Music](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music)
+## Link to [Music](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music)
 
 * [Music InGame](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music/Music%20InGame)
 
 * [Music InMenus](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Music/Music%20InMenus)
 
-# Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
+## Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
 
 * [Animals](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/animals)
 
@@ -88,7 +92,7 @@ All audio assets have been extracted from the original file games. Audio assets 
 
 * [War](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/war)
 
-# Link to [Dialogue](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues)
+## Link to [Dialogue](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues)
 
 * [Tutorial audios](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues/tutorial%20audios)	
 
