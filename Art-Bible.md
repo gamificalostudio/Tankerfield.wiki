@@ -53,6 +53,12 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 
 <img src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG" witdh="200" height="200" />
 
+## Fonts
+We have chosen this fonts because they fit in the stetic of our game and there are russian themed, if u want to see them click below in the font name:
+* [Kremlin](https://www.dafont.com/es/kremlin.font)
+* [Buran USSR](https://www.dafont.com/es/buran-ussr.font)
+
+
 ## Scenarios
 Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
 >   **Map 1**
