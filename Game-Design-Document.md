@@ -124,15 +124,15 @@ The different abilities will be:
 ### Objects
 
 Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the object, if it's not especified the other way. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another object. Types of objects:
-  * 10 seconds of infinite ammunition.
-  * 20 seconds double speed.
-  * 10 seconds double damage.
-  * All enemies inside 5 meters of radius from the player die.
-  * Heal the player to full live.
-  * Heal all 75% of the total live to the players in a 5x5 area around the player that active the object.
-  * Teleports the player to the ally aimed.
-  * Automatically shoots the secondary shot of the player for 10 seconds with no reloding and with time between shots of 0.2 seconds.
-  * Creates a barries that blocks 5 meters in the direction perpendicular the player is looking to.
+  * **Happy Hour**: 10 seconds of infinite ammunition.
+  * **Blue Speed**: 20 seconds double speed.
+  * **Refined Shot**: 10 seconds double damage.
+  * **Implosion**: All enemies inside 5 meters of radius from the player die.
+  * **Health Bag**: Heal the player to full live.
+  * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the object. *Only Cooperative*.
+  * **Instant Help**Teleports the player to the ally aimed. *Only Cooperative*.
+  * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
+  * **Should not Pass**: Creates a barries that blocks 5 meters in the direction perpendicular the player is looking to.
 
 |   | Ammo  | Objects| Weapons| 
 |:-:|:-:|:-:|:-:|
