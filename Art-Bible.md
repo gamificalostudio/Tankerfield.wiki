@@ -21,12 +21,18 @@ The other game is Dead Ops Arcade, a secret game mode of Call of Duty: Black Ops
 <img src="https://user-images.githubusercontent.com/25900809/54060162-00a6b480-41fc-11e9-8b7b-fed44f1bd09f.png" width="640" height="360" />
 
 ## Art Style
-### Tank
+The art of our game _Tankerfield_ will be an art mainly in 2d with an isometric view where our objective is to transmit a very military and apocalyptic atmosphere with a certain degree of futuristic.
+
+On the selection of colors, we will have different rules on which to base between the characters and the scenarios. For the characters we will look for the use of saturated and striking colors to facilitate the player's quick identification, and for the scenarios we will look for less saturated and muted colors to make contrasts with the characters and highlight them more, emphasizing the idea of an apocalyptic and military environment.
+
+### Characters
+
+> 1. ### Tank
 Our players will control a tank. The tanks will have mainly gray and black colors, and to differentiate each player, shades of colors chosen by them. With this we want to make each player quickly distinguish the others simply by looking at the color. We have decided that they can choose a color from predefined ones so that they feel more comfortable and have that customizable point.
 
 <img src="https://user-images.githubusercontent.com/25900809/54059038-fd112e80-41f7-11e9-85d6-322caaa5f016.gif" width="250" height="250" />
 
-### Tesla trooper
+> 2.  ### Tesla trooper
 The main enemy in the game, they have a silver suit with tones of red for the chest and right arm, for the pants they have a brown-green color, they are melee so you will see them approaching you by the light red color. We have chosen this enemy because it is very easy to differentiate thanks to its striking colors.
 
 Here in game:
@@ -37,7 +43,7 @@ Here a concept art with color for the game:
 
 <img src="https://user-images.githubusercontent.com/25900809/54025809-f5bc3780-419b-11e9-8961-3fe4d634caba.png" width="250" height="300" />
 
-### Brute
+> 3.  ### Brute
 This enemy it's bigger than the tesla trooper and all his body is grey, the blue color on the face and pants will change according to the perk it drops. Like the tesla trooper, the brute is very easy to differentiate thanks to the fact that its body is very large and has different colors both in the head and in the pants, making it also very quick to identify one when you see it.
 
 Here in game:
@@ -49,23 +55,10 @@ Here a concept art:
 ![imagen](https://user-images.githubusercontent.com/25900809/54025909-4e8bd000-419c-11e9-8bec-6d53efebcac6.png)
 
 
-### T-rex
+> 4.  ### T-rex
 The T-rex is a mini boss that will appear from a certain amount of rounds. We chose the T-rex because we wanted a big unit type to be able to make a tough enemy, it is very big compared to the other units which makes you already have an idea of the power it has.
 
 <img src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG" witdh="200" height="200" />
-
-## Fonts
-We have chosen this fonts because they fit in the stetic of our game and there are russian themed, if u want to see them click below in the font name:
-* [Black Ops One](https://www.1001fonts.com/black-ops-one-font.html) is the font we will be using for the botons of the UI.
-
-     <img src="https://user-images.githubusercontent.com/25900809/54089158-4e3f3080-4366-11e9-9d6b-3aa093ae5b98.PNG" witdh="200" height="150" />
-
-* [Bulletproof Deco BB](https://fonts2u.com/bulletproof-deco-bb.font) will be used for the numbers of the UI.
-
-  ![Bullet](https://user-images.githubusercontent.com/25900809/54089157-4c756d00-4366-11e9-8897-b69535b0ab33.PNG)
-
-* [Buran USSR](https://www.dafont.com/es/buran-ussr.font) we think is the best font for the text in game.
-     ![Buran](https://user-images.githubusercontent.com/25900809/54089159-4f705d80-4366-11e9-882c-2ddfeeedfd57.PNG)
 
 ## Scenarios
 Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
@@ -84,6 +77,19 @@ The other scenario it's a city, where a part of the city is destroyed with some 
 >   **Color Palette 2**
 >
 ![imagen](https://i.gyazo.com/3b3ce2054f45ff8f5f81d80a63af41c6.png)
+
+## Fonts
+We have chosen this fonts because they fit in the stetic of our game and there are russian themed, if u want to see them click below in the font name:
+* [Black Ops One](https://www.1001fonts.com/black-ops-one-font.html) is the font we will be using for the botons of the UI.
+
+     <img src="https://user-images.githubusercontent.com/25900809/54089158-4e3f3080-4366-11e9-9d6b-3aa093ae5b98.PNG" witdh="200" height="150" />
+
+* [Bulletproof Deco BB](https://fonts2u.com/bulletproof-deco-bb.font) will be used for the numbers of the UI.
+
+  ![Bullet](https://user-images.githubusercontent.com/25900809/54089157-4c756d00-4366-11e9-8897-b69535b0ab33.PNG)
+
+* [Buran USSR](https://www.dafont.com/es/buran-ussr.font) we think is the best font for the text in game.
+     ![Buran](https://user-images.githubusercontent.com/25900809/54089159-4f705d80-4366-11e9-882c-2ddfeeedfd57.PNG)
 
 ## Technical Guidelines
 In this section, we will write the rules of use and production of our art for all of the team.
