@@ -326,7 +326,7 @@ Internet conection isn't required, cause the multiplayer mode is local.
 
 ## Performance budget
 
-The video game runs at 60 frames per second. It allows the user to use v-sync and limit the maximum frames per second.
+The video game runs at 60 frames per second. Furthermore, it allows the user to use v-sync.
 
 
 ## Branching policy
