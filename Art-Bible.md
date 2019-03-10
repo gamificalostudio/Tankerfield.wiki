@@ -3,7 +3,6 @@
 * [References](#References)
 * [Art Style](#Art-Style)
 * [Fonts](#Fonts)
-* [Scenarios](#Scenarios)
 * [Technical Guidelines](#Technical-Guidelines)
 
 ## Introduction
@@ -24,6 +23,10 @@ The other game is Dead Ops Arcade, a secret game mode of Call of Duty: Black Ops
 The art of our game _Tankerfield_ will be an art mainly in 2d with an isometric view where our objective is to transmit a very military and apocalyptic atmosphere with a certain degree of futuristic.
 
 On the selection of colors, we will have different rules on which to base between the characters and the scenarios. For the characters we will look for the use of saturated and striking colors to facilitate the player's quick identification, and for the scenarios we will look for less saturated and muted colors to make contrasts with the characters and highlight them more, emphasizing the idea of an apocalyptic and military environment.
+
+<img src="https://i.gyazo.com/1b4d711856cb6578b953d4b693426d6b.jpg" width="640" height="480" />
+
+<img src="https://i.gyazo.com/51d2e6544894e848d159fdddfa125af6.png" width="640" height="480" />
 
 ### Characters
 
@@ -60,7 +63,7 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 
 <img src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG" witdh="200" height="200" />
 
-## Scenarios
+### Scenarios
 Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
 >   **Map 1**
 >
