@@ -56,27 +56,27 @@ All audio assets have been extracted from the original file games. Audio assets 
 
 # Link to [FX](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX)
 
--[Animals](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/animals)
+* [Animals](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/animals)
 
--[City-vehicles](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/city-vehicles)
+* [City-vehicles](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/city-vehicles)
 
--[Electrical](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/electrical)	
+* [Electrical](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/electrical)	
 
--[Estructures](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/estructures)
+* [Estructures](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/estructures)
 
--[Mechanic-metalic](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/mechanic-metalic)
+* [Mechanic-metalic](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/mechanic-metalic)
 
--[Nature-elemental explotion](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature-elemental%20explotion)
+* [Nature-elemental explotion](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature-elemental%20explotion)
 
--[Nature](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature)	
+* [Nature](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/nature)	
 
--[Radio](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/radio)
+* [Radio](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/radio)
 
--[Troops](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/troops)
+* [Troops](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/troops)
 
--[Ui](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/ui)	
+* [Ui](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/ui)	
 
--[War](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/war)
+* [War](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/SFX/war)
 
 # Link to [Dialogue](https://github.com/gamificalostudio/Tankerfield/tree/master/docs/Audio%20Assets/Dialogues)
 
