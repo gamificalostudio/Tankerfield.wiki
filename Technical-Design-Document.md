@@ -405,6 +405,30 @@ A build will be released every week via Appveyor on the [GitHub release section]
 
 The release consists of a .ZIP file with the necessary files to run the program and an executable .EXE to play the videogame.
 
+## Needed Software & Hardware
+|Parts          |Hardware               |                     
+|---------------|-------------------------------------|
+|CPU            |Intel(R) Core i7-27200QM @3.60GHZ, 3601 Mhz, 4 main processors |Intel Core Pentium  |
+|GPU            |nVidia 4200M                         |
+|RAM            |8 GB                              |
+|SO             | Windows 10 Rama RS5, Versión 1809                          |
+|Accessories    |Mouse & Keyboard                    |
+
+|Software        |          
+|---------------|
+| Adobe Illustrator CC 2018          |
+|Github Desktop          |
+|Google Drive      |
+| Photoshop CC 2018       | 
+| 3ds Max 2018 |
+ |   TexturePackerGUI          |
+| Visual Studio  2017 15.9.3    |
+| XCC Mixer  |
+|   VoxelShop   | 
+|  MagicaVoxel|     
+       
+
+
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/Art-Bible">
 <img align="left" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Left_Arrow.png" width="246" height="88">
@@ -414,4 +438,6 @@ The release consists of a .ZIP file with the necessary files to run the program 
 <img align="right" border="0" alt="Next" src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GeneralWiki_Images/Right_Arrow.png" width="246" height="88">
 </a>
 </p>
+
+
 
