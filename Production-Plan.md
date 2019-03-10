@@ -16,7 +16,7 @@ During the course of the project, we will use the union of the following two agi
 As a result, we plan to use **ClickUp** as the main tool, which allows us to **keep track of the tasks** to be performed, establishing deadlines in order of importance, and provides us with a **shared calendar** linked to a Kanban style board. The set of these characteristics, among others, provides us with the ability to maintain an updated view of the current status of the project for all team members.
 
 <p align="center">
-  <img src="https://i.gyazo.com/eadb14b46ef0c16e09a6f5a2f1313910.png">
+  <img src="https://i.gyazo.com/8f2b9fc3d557ac2aadd96465eb2dd2ec.png">
 </p>
 
 In addition, we will do **one weekly sprints** to keep a more concrete track of all the tasks that are being done in parallel to solve possible problems that may arise during the development of each one before each build, maintaining a rate of **1 build per week**. For this, we will use the **Excel** tool of the **Google drive** to distribute the tasks to be realized in each sprint based on the available time of each member. 
@@ -24,7 +24,11 @@ In addition, we will do **one weekly sprints** to keep a more concrete track of 
 On the other hand, it will allow us to keep a total record of the **estimated and dedicated time** of all the tasks performed before the current sprint and the same sprint separately, where once the current sprint is finished, these tasks go to the total registry and will be filled the sprint with the next tasks. In this way we can calculate the **log of average estimation deviation** automatically and we will have a reference of the time that each member spends, which will allow us to redistribute the tasks to improve the efficiency of the team.
 
 <p align="center">
-  <img src="https://i.gyazo.com/d98a5c06d8018e01e80caa5e4625c56c.png">
+  <img src="https://gyazo.com/29dc9fbc9ddef02b331e8d2e873b3677">
+</p>
+
+<p align="center">
+  <img src="https://i.gyazo.com/6a1f410ee71ebf19bc69b03f044e8bea.png">
 </p>
 
 Click [here](https://docs.google.com/spreadsheets/d/113tm7NAg_KK83d1rDMhxiy8_wCKlocxPwiix-iR6Y-M/edit#gid=0) to go to excel.
@@ -36,7 +40,7 @@ For the whole process to work, it requires a **great effort of communication** b
 For the Postmortems and to maintain a good communication between members, we will constantly use the **Discord** application and to share all the necessary documents we will use **Google drive**. The reasons for which we have decided to use Discord are based on the **creation of a server** dedicated especially to work in a group and connected among all. In addition, within this server we can **create different specific channels** to talk or write things in a specific and orderly way. Another feature in favor of the use of this tool is based on the possibility of **sharing different screens of each member simultaneously**, so that the communication problems that may arise when not doing them in person are drastically reduced. As a result, we provide personal comfort by conducting meetings at home each time reducing problems of schedules or trips to reach a meeting in person.
 
 <p align="center">
-  <img src="https://i.gyazo.com/93c2ca8caa937ab05662e50090ba140c.png">
+  <img src="https://i.gyazo.com/21f25c73dada48778d31590096665842.png">
 </p>
 
 # Milestones and sprints:
