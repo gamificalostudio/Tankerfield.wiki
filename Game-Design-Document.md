@@ -121,16 +121,13 @@ The different abilities will be:
 | Flamethrower | 200 | 300 | 1+2*Upgrade | - | - |
 | Secondary Shoot | 25 | 20/∞ | Until hits something | When Primary Magazine empty | 0.75 |
 
-### Game Rewards
-This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
+### Objects
 
-* [[Weapons|Game-Design-Document#weapons]]
-* **Objects**: Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the object, if it's not especified the other way. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another object. Types of objects:
-  * 20 seconds of infinite ammunition.
+Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the object, if it's not especified the other way. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another object. Types of objects:
+  * 10 seconds of infinite ammunition.
   * 20 seconds double speed.
   * 10 seconds double damage.
-  * **Implosion**: All enemies inside 5 meters of radius from the player die.
+  * All enemies inside 5 meters of radius from the player die.
   * Heal the player to full live.
   * Heal all 75% of the total live to the players in a 5x5 area around the player that active the object.
   * Teleports the player to the ally aimed.
@@ -143,6 +140,12 @@ This are the types of rewards that the player receives by killing enemies, bosse
 | Reward Zones  | 10% x1 max ammo; individual ammo: 3% x1, 3% x2, 4% x3 | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
 | Completing rounds  | 0% | 25% |  0% |
 | Bosses | 0% | 10% x1; 25% x2 | 25%  | 
+
+### Game Rewards
+This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
+* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
+* [[Weapons|Game-Design-Document#weapons]]
+* [[Objects|Game-Design-Document#objects]]
 
 ### Player Stats
 | Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
