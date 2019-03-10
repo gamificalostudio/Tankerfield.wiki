@@ -3,8 +3,8 @@
 * [Game Pillars](#Game-Pillars)
 * [Game Flow](#Game-Flow)
 * [Narrative Structure](#Narrative-Structure)
-* [History of the game](#History-of-the-game)
-* [Plot and narrative](#Plot-and-narrative)
+* [Gameplay](#Gameplay)
+* [Map Basic Scheme](#Map-Basic-Scheme)
 * [Similar Games](#Similar-Games)
 
 ## Introduction
