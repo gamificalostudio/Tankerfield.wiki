@@ -39,7 +39,6 @@
   * [[References | art-bible#References]]
   * [[Art Style | art-bible#Art-Style]]
   * [[Fonts | art-bible#fonts]]
-  * [[Scenarios | art-bible#Scenarios]]
   * [[Technical Guidelines | art-bible#Technical-Guidelines]]
 * [[Technical Design Document ]]
   * [[Introduction|Technical-Design-Document#Introduction]]
