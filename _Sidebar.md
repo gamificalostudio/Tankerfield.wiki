@@ -28,6 +28,7 @@
   * [[In-Game Performance | User-Interface-Document#In-Game-Performance]]
   * [[Sprites | User-Interface-Document#Sprites]]
 * [[Audio Bible | audio-bible]]
+  * [[Introduction | audio-bible#Introduction]]
   * [[Sound | audio-bible#Sound]]
   * [[Music | audio-bible#Music]]
   * [[Voice over and Dialogue | audio-bible#Voice-over-and-Dialogue]]
