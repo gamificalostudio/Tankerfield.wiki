@@ -54,7 +54,6 @@
   * [[Milestone delivery protocol|quality-assurance-plan#Milestone-Delivery-Protocol]]
   * [[Bug properties|quality-assurance-plan#Bug-Properties]]
   * [[Process for Quality Control|quality-assurance-plan#Process-for-quality]]
-  * [[QA workflow|quality-assurance-plan#QA-Workflow]]
 * [[Production plan | production-plan]]
   * [[Introduction|production-plan#Introduction]]
   * [[How are we going to organize|production-plan#How-are-we-going-to-organize]]
