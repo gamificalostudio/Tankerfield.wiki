@@ -42,7 +42,7 @@ This enemy it's bigger than the tesla trooper and all his body is grey, the blue
 
 Here in game:
 
-<img src="https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg" width="350" height="250" />
+<img src="https://user-images.githubusercontent.com/25900809/54089010-73cb3a80-4364-11e9-91d7-fbe8244fb7ff.PNG" width="400" height="250" />
 
 Here a concept art:
 
@@ -56,9 +56,16 @@ The T-rex is a mini boss that will appear from a certain amount of rounds. We ch
 
 ## Fonts
 We have chosen this fonts because they fit in the stetic of our game and there are russian themed, if u want to see them click below in the font name:
-* [Kremlin](https://www.dafont.com/es/kremlin.font)
-* [Buran USSR](https://www.dafont.com/es/buran-ussr.font)
+* [Black Ops One](https://www.1001fonts.com/black-ops-one-font.html) is the font we will be using for the botons of the UI.
 
+     <img src="https://user-images.githubusercontent.com/25900809/54089158-4e3f3080-4366-11e9-9d6b-3aa093ae5b98.PNG" witdh="200" height="150" />
+
+* [Bulletproof Deco BB](https://fonts2u.com/bulletproof-deco-bb.font) will be used for the numbers of the UI.
+
+  ![Bullet](https://user-images.githubusercontent.com/25900809/54089157-4c756d00-4366-11e9-8897-b69535b0ab33.PNG)
+
+* [Buran USSR](https://www.dafont.com/es/buran-ussr.font) we think is the best font for the text in game.
+     ![Buran](https://user-images.githubusercontent.com/25900809/54089159-4f705d80-4366-11e9-882c-2ddfeeedfd57.PNG)
 
 ## Scenarios
 Our scenarios is situated in a victory of the Soviet Union, and Yuri the villain with the help of a time machine will try to kill us with his army. One of the scenarios will be a snowy forest, with a lot of whites, greys and cold colors. We have chosen a snowy forest because in russia there are a very cold zones.
