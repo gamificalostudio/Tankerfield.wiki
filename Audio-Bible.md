@@ -33,11 +33,11 @@ There are also video scenes with actors, that explain the story of the game, and
 
 
 
-# Tech Aspects: 
+# Tech Aspects
 
 We are going to use the .wav format for SFX and .ogg for music.
 
-# Implementation: 
+# Implementation
 
 We are going to implement the audio in a same way that it has been done in the original game. We will use the theme music and the FX.
 
