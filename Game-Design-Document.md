@@ -33,7 +33,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 This story begins after the Soviet Union emerged victorious from the Third World War thanks to its military power. Yuri, who was believed to be dead, returns with Einstein's Chronosphere under his power and declares war on the Soviet Union. Then Yuri shows the power he has and begins to bring Tesla Troopers from the past, to win the war. What Yuri did not know was that the machine was damaged and it becomes unstable and uncontrollable, causing it to bring things from other timelines or making big jumps in time. To counterattack Yuri, the Soviet Union recruited the best tanker drivers to defend themselves from this devastating attack that Yuri is carrying out.
 
 ### In Game explanation
-The time machine Yuri have in control, spawns a lot of Tesla Trooper to fight for him and then, it overloads and and does not work again for a while. This will count as a round, and the more rounds, more enemies and stronger the enemies are. After a several overloads, the machine fails and go to another timelines or travels a lot to the past and spawns Brutes, that more stronger than the Tesla Troopers, or T-rex which is the strongest enemy that can be found.
+The time machine that Yuri have in control will spawn lots of Tesla Troopers to fight for him and then, it overloads and and does not work again for a while. In game, this represent a round. Every round, Yuri will refine his machine a little more, so he'll be able to transport more enemies every time, like the Brutes. After a several overloads, the machine fails and go to another timelines or travels a lot to the past, resulting in bringing T-Rexs, the strongest enemies in the game.
 
 ## Gameplay
 ### Mechanics 
