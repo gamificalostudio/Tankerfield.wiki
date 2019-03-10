@@ -1,9 +1,5 @@
 # Index 
 
-# Audio Pillars
-
-
-
 # Introduction
 
 This is a game project made by students, based on the original game Command and Conquer: Red Alert 2, so we will be using the original audio content from the game. All FX, musics and voice over belong to Electroinc Arts and its composer Frank Klepacki.
@@ -22,7 +18,7 @@ This is a game project made by students, based on the original game Command and 
 
 **Style:** The music in this game is very energic, which gives the player a sense of powerness that makes users more involved in the gameplay. There are rock and electronic music in the game that perfectly suits the gameplay to create a more frenetic atmosphere.
 
-**Implementation:**
+**Implementation:** Music will be always playing in the layer 3.We will also use the same music as the original game in all screens including menus and levels.
 
 ### Voice over and Dialogue
 
@@ -36,7 +32,12 @@ We are going to use the .wav format for SFX and .ogg for music.
 
 # Implementation
 
-We are going to implement the audio in a same way that it has been done in the original game. We will use the theme music and the FX.
+We are going to implement the audio in a same way that it has been done in the original game. We will use the original theme music and the FX. The sound will be organised in layers.
+
+Layer1: Voice-Over that constantly informs of your advances
+Layer2: Background music.
+Layer3: State of the soldiers dialogues.
+Layer4: In-game sound effects,explosions, shoots,sound of vehicles.
 
 
 # Audio assets
