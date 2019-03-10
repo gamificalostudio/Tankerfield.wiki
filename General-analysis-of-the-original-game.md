@@ -8,7 +8,7 @@
 * [History of the game](#History-of-the-game)
 * [Plot and narrative](#Plot-and-narrative)
 * [Similar Games](#Similar-Games)
-
+* [Additional information](#Additional-information)
 
 ## Introduction
 In this section, we will analyze Command & Conquer: Red Alert 2, the game we will be taking the sprites and inspiration from. 
