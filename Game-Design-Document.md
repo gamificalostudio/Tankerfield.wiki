@@ -1,8 +1,8 @@
 # Index
 * [Introduction](#Introduction)
 * [Game Pillars](#Game-Pillars)
-* [Market Positioning](#Market-Positioning)
-* [Technical profile](#Technical-profile)
+* [Game Flow](#Game-Flow)
+* [Narrative Structure](#Narrative-Structure)
 * [History of the game](#History-of-the-game)
 * [Plot and narrative](#Plot-and-narrative)
 * [Similar Games](#Similar-Games)
