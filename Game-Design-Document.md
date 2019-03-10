@@ -1,3 +1,12 @@
+# Index
+* [Introduction](#Introduction)
+* [The RTS genre](#The-RTS-genre)
+* [Market Positioning](#Market-Positioning)
+* [Technical profile](#Technical-profile)
+* [History of the game](#History-of-the-game)
+* [Plot and narrative](#Plot-and-narrative)
+* [Similar Games](#Similar-Games)
+
 ## Introduction
 
 Tankerfield is a cooperative survival action tank game where the players will have to face rounds of enemies and stay alive all they can. Tankerfield is inspired by Command and Conquer: Red Alert 2, an RTS released in 2000, and the sprites and art are taken from it.
