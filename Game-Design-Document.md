@@ -25,7 +25,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 ## Game Flow
 <p align="center">
-  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow.png?raw=true">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Game%20Flow.png?raw=true">
 </p>
 
 ## Narrative Structure
@@ -52,6 +52,11 @@ The rewards are random ranging from simple ammo for the weapons to new wepons or
 If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
 Every Reward Zone can oly be completed once per round.
 
+<p align="center">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Reward%20Zones%20Exemple.png?raw=true">
+</p>
+Example of how Reward Zone.
+
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
 | Rounds | Gamemode | Tesla Troopers per Round| Brutes per Round | T-Rex |
@@ -68,7 +73,7 @@ The movement of the tank will be responsive. It will start to move as soon as th
 
 ### Controls
 <p align="center">
-  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Controls.png?raw=true">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Controls.png?raw=true">
 </p>
 
 ### Camera
@@ -199,7 +204,7 @@ These clues can be toggled off in the setting menu.
 
 ## Map Basic Scheme
 This is the Scheme we are gonna use for our maps. The Spawn Point is where the players start the game, the red squares possible enemy spawn points and the yellow ones the Reward Zones.
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Map%20Scheme.jpg?raw=true)
+![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Map%20Scheme.jpg?raw=true)
 
 ## Target
 That main target for our game will be players with Killer and Sociallizer personality, with the Bartle Type theory as a reference. We'll aim for this target adding features to attract this type of players:
