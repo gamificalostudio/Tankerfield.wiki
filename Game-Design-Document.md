@@ -25,7 +25,7 @@ The players will have to create a strategy and cooperate in order to survive eve
 
 ## Game Flow
 <p align="center">
-  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow%20(2).png?raw=true">
+  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/misc/Game%20Flow.png?raw=true">
 </p>
 
 ## Narrative Structure
