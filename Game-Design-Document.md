@@ -1,6 +1,6 @@
 # Index
 * [Introduction](#Introduction)
-* [The RTS genre](#The-RTS-genre)
+* [Game Pillars](#Game-Pillars)
 * [Market Positioning](#Market-Positioning)
 * [Technical profile](#Technical-profile)
 * [History of the game](#History-of-the-game)
