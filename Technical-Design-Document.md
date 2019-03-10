@@ -328,7 +328,6 @@ Internet conection isn't required, cause the multiplayer mode is local.
 
 The video game runs at 60 frames per second. Furthermore, it allows the user to use v-sync.
 
-
 ## Branching policy
 
 Our project has three main branches, which are called master, development and bug fixes. 
