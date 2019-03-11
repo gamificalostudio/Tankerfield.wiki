@@ -155,7 +155,7 @@ The elements of which this milestone consists are based on all those **elements 
 
 This milestone aims to develop all the **remaining elements of the game** and create a very **advanced version** with everything that will include it, after having made an **intense phase of testing**.
 
-### Sprint 9: (15/4/2019) 
+### Sprint 9: (22/4/2019) 
 **Duration:** 1 week.
 
 **Content** (Build 0.6): 
@@ -163,7 +163,7 @@ This milestone aims to develop all the **remaining elements of the game** and cr
 * All bonuses.
 * Adjust the mechanics with the feedback we’ve received from our first playable demo.
 
-### Sprint 10: (15/4/2019) 
+### Sprint 10: (29/4/2019) 
 **Duration:** 1 week.
 
 **Content** (Build 0.7): 
@@ -171,20 +171,20 @@ This milestone aims to develop all the **remaining elements of the game** and cr
 * 2nd map.
 * All enemies .
 
-### Sprint 11: (15/4/2019) 
+### Sprint 11: (6/5/2019) 
 **Duration:** 5 days.
 
 **Content** (Build 0.8): 
 * Last vehicle.
 * Skippable cinematic.
 
-### Sprint 12: (15/4/2019) 
+### Sprint 12: (10/5/2019) 
 **Duration:** 2 days.
 
 **Content** (Build 0.9): 
 * Test cooperative with all tanks.
 
-### Sprint 13: (15/4/2019) 
+### Sprint 13: (13/5/2019) 
 **Duration:** 1 week.
 
 **Content** (Build 1.0 Alpha): 
@@ -202,13 +202,13 @@ This milestone aims to develop all the **remaining elements of the game** and cr
 
 Once the Alpha of the game is done, **nothing new will be implemented** that could influence the gameplay of the game. It will focus especially for this milestone in **correcting those bugs** that may arise or that have been dragged. The last phase of testing will also be carried out, from which the final version will be released.
 
-### Sprint 14: (15/4/2019) 
+### Sprint 14: (20/5/2019) 
 **Duration:** 1 week.
 
 **Content:** 
 * Adjust with the feedback we’ve received from our Alpha.
 
-### Sprint 15: (15
+### Sprint 15: (27/5/2019)
 **Duration:** 1 week.
 
 **Content** (Build 1.0 Gold): 
