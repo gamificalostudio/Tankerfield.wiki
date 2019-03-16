@@ -65,7 +65,7 @@ if(expression == 1
 
 We use braces in separate lines in these cases: 
 
-- Loops: for, while, do while.
+- Loops: for, while do while.
 - Classes, enumerations, functions, structs.
 
 In terms of initializing variables, we can put the first brace on the same line where we initialize or declare the variable, with a single space between the variable or operator. If the variable needs more than 4 parameters to be initialized, place every parameter in one line. Otherwise, put the parameters all in the same line of code. Notice the spacing with the braces.
@@ -131,12 +131,12 @@ for(auto& var : vars)
 
 }
 ```
-- Whenever declaring, defining or calling a function, place a space to the right of the coma.
+- Whenever declaring, defining or calling a function, place one space to the right of the coma.
 ```c++
 void MyFunction(int a, int b);
 ```
 - In terms of pointers and references, the spacing is also very relevant.
-When declaring or using in general a pointer or a reference, the reprentation icon (* or &) goes just at the right of its type, without a space. Then, add a space between the representation icon and the name of the pointer or reference.
+When declaring or using, in general, a pointer or a reference, the representation icon (* or &) goes just at the right of its type, without a space. Then, add a space between the representation icon and the name of the pointer or reference.
 ```c++
 int* pointer = nullptr;
 int& reference = NULL;
@@ -423,7 +423,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 | Photoshop CC 2018       | 
 | 3ds Max 2018 |
  |   TexturePackerGUI          |
-| Visual Studio  2017 15.9.3    |
+| Visual Studio  2017 15.9    |
 | XCC Mixer  |
 |   VoxelShop   | 
 |  MagicaVoxel|     
