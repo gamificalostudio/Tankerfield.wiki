@@ -65,7 +65,7 @@ Every Reward Zone can oly be completed once per round.
 | 6-∞ | Singleplayer| Round * 5+Round * 2| Round | Every 5 rounds |
 | 6-∞ | Coopertative| (Round * 4 + Round * 2) * 4  | Round*2 | Every 5 rounds: 4 |
 
-* **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and objects in his possession and they fall to the ground and they'll last there for 30 seconds, but will keep the level of upgrades in his future weapons. 
+* **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and items in his possession and they fall to the ground and they'll last there for 30 seconds, but will keep the level of upgrades in his future weapons. 
 
 ### Movement
 The movement of the tank will be responsive. It will start to move as soon as the joystick is dragged to a direction. It will feature a small degree of acceleration to make it feel more real. However, it won't be enought to push the tank when the player wants to stop or turn around.
@@ -120,20 +120,20 @@ The different abilities will be:
 | Flamethrower | 200 | 300 | 1+2*Upgrade | - | - |
 | Secondary Shoot | 25 | 20/∞ | Until hits something | When Primary Magazine empty | 0.75 |
 
-### Objects
+### Items
 
-Objects are specific effects that only last some seconds. It's an active object and the player will have to decide when to use it. It only effects the player casting the object, if it's not especified the other way. If the player picks an object and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an object, they have to wait one second to pick another object. Types of objects:
+Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
   * **Happy Hour**: 10 seconds of infinite ammunition.
   * **Blue Speed**: 20 seconds double speed.
   * **Refined Shot**: 10 seconds double damage.
   * **Implosion**: All enemies inside 5 meters of radius from the player die.
   * **Health Bag**: Heal the player to full live.
-  * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the object. *Only Cooperative*.
+  * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. *Only Cooperative*.
   * **Instant Help**: Teleports the player to the ally aimed. *Only Cooperative*.
   * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
   * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
 
-|   | Ammo  | Objects| Weapons| 
+|   | Ammo  | Items | Weapons| 
 |:-:|:-:|:-:|:-:|
 | Basic Enemies  | 2% |  1%  | 0%  |
 | Reward Zones  | 10% x1 max ammo; individual ammo: 3% x1, 3% x2, 4% x3 | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
@@ -144,7 +144,7 @@ Objects are specific effects that only last some seconds. It's an active object 
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 * [[Weapons|Game-Design-Document#weapons]]
-* [[Objects|Game-Design-Document#objects]]
+* [[Items|Game-Design-Document#items]]
 
 ### Player Stats
 | Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
@@ -200,7 +200,7 @@ The images and text that will be shown in each situation are the following:
 | Primary shot | Player just picked a new weapon | Left joystick being turned around, left trigger being pressed and animation of what the weapom does | "Shoot " + name of the weapon | After clue has been 5 seconds on the screen |
 | Reload | Player runs out of bullets | Y button being pressed | "Reload" | Player reloads |
 | Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
-| Use item | Player gets a new object | A button being pressed (and right joystick being turned around for those that are aimed) and animation of what the item does | "Use " + name of the item | After clue has been 5 seconds on the screen. |
+| Use item | Player gets a new Item | A button being pressed (and right joystick being turned around for those that are aimed) and animation of what the item does | "Use " + name of the item | After clue has been 5 seconds on the screen. |
 | Revive ally | Player is near a fallen ally | X button being held | "Revive" | Player gets away from the ally or ally is revived |
 
 These clues can be toggled off in the setting menu.
