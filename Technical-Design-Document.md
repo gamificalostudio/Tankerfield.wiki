@@ -417,6 +417,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 
 |Software        |          
 |---------------|
+|Tiled 1.2.3|
 | Adobe Illustrator CC 2018          |
 |Github Desktop          |
 |Google Drive      |
