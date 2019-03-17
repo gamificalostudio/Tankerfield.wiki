@@ -415,19 +415,19 @@ The release consists of a .ZIP file with the necessary files to run the program 
 |SO             | Windows 10 Rama RS5, Versión 1809                          |
 |Accessories    |Mouse & Keyboard                    |
 
-|Software        |          
-|---------------|
-|Tiled 1.2.3|
-| Adobe Illustrator CC 2018          |
-|Github Desktop          |
-|Google Drive      |
-| Photoshop CC 2018       | 
-| 3ds Max 2018 |
- |   TexturePackerGUI          |
-| Visual Studio  2017 15.9    |
-| XCC Mixer  |
-|   VoxelShop   | 
-|  MagicaVoxel|     
+|Software        |Information    |         
+|---------------|----------------|
+|Tiled 1.2.3    |To create levels|
+|Github Desktop |To develope and store our project,we are going to use the free plan.|
+| Visual Studio Community 2017 15.9 | It's going to be our integrated development environment|
+| Adobe Illustrator CC 2018||
+|Google Drive ||
+|Photoshop CC 2018 || 
+|3ds Max 2018 ||
+|TexturePackerGUI  ||
+|XCC Mixer  ||
+|VoxelShop  || 
+|MagicaVoxel| |    
        
 
 
