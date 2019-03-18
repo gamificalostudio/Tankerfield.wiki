@@ -419,8 +419,7 @@ The release consists of a .ZIP file with the necessary files to run the program 
 |---------------|----------------|
 |Tiled 1.2.3    |To create levels|
 |Github Desktop |To develope and store our project,we are going to use the free plan.|
-| Visual Studio Community 2017 15.9 | It's going to be our integrated development environment|
-|Software development kit (SDK)|10.0.17763.0|
+| Visual Studio Community 2017 15.9 | It's going to be our integrated development environment. <br> Software development kit (SDK) 10.0.17763.0|
 | Adobe Illustrator CC 2018||
 |Google Drive ||
 |Photoshop CC 2018 || 
