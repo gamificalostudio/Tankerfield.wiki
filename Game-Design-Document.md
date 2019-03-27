@@ -76,7 +76,8 @@ The movement of the tank will be responsive. It will start to move as soon as th
 </p>
 
 ### Camera
-The camera of our game will be isometric and will keep some distance to the player, similar to the image. 
+The camera of our game will be isometric and will keep some distance to the player, similar to the image. When the player moves, the camera will follow keeping itself behind to simulate a velocity sensation. In addition, when the player aims in any direction, the camera will make a little offset in that direction, in the same way as the movement. So if the player moves and aims in the same direction, the player will keep itself in the center of the screen.
+
 <p align="center">
   <img src="https://media.moddb.com/images/downloads/1/15/14025/roachs_mammoth_tanks_144.png">
 </p>
