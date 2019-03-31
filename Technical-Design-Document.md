@@ -418,16 +418,16 @@ The release consists of a .ZIP file with the necessary files to run the program 
 |Software        |Information    |         
 |---------------|----------------|
 |Tiled 1.2.3    |To create levels|
-|Github Desktop |To develope and store our project,we are going to use the free plan.|
+|Github Desktop |To develop and store our project, we are going to use the free plan.|
 | Visual Studio Community 2017 15.9 | It's going to be our integrated development environment. <br> Software development kit (SDK) 10.0.17763.0|
-| Adobe Illustrator CC 2018||
-|Google Drive ||
-|Photoshop CC 2018 || 
-|3ds Max 2018 ||
-|TexturePackerGUI  ||
-|XCC Mixer  ||
-|VoxelShop  || 
-|MagicaVoxel| |    
+| Adobe Illustrator CC 2018| Was used to develop the logo|
+|Google Drive |To share documents and assets|
+|Photoshop CC 2018 |To modify assets| 
+|3ds Max 2018 |To do the renders of the 3d models|
+|TexturePackerGUI  |To create the sprite sheet|
+|XCC Mixer  |To extract sprites|
+|VoxelShop  |Free version| 
+|MagicaVoxel|Free version|    
        
 
 
