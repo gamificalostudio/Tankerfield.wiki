@@ -134,18 +134,19 @@ Items are objects that have specific effects that only last some seconds. It's a
   * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
   * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
 
+### Game Rewards
+This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
+* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
+* [[Weapons|Game-Design-Document#weapons]]
+* [[Items|Game-Design-Document#items]]
+
+
 |   | Ammo  | Items | Weapons| 
 |:-:|:-:|:-:|:-:|
 | Basic Enemies  | 2% |  1%  | 0%  |
 | Reward Zones  | 10% x1 max ammo; individual ammo: 3% x1, 3% x2, 4% x3 | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
 | Completing rounds  | 0% | 25% |  0% |
 | Bosses | 0% | 10% x1; 25% x2 | 25%  | 
-
-### Game Rewards
-This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
-* [[Weapons|Game-Design-Document#weapons]]
-* [[Items|Game-Design-Document#items]]
 
 ### Player Stats
 | Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
