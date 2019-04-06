@@ -124,15 +124,26 @@ The different abilities will be:
 ### Items
 
 Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
-  * **Happy Hour**: 10 seconds of infinite ammunition.
-  * **Blue Speed**: 20 seconds double speed.
-  * **Refined Shot**: 10 seconds double damage.
-  * **Implosion**: All enemies inside 5 meters of radius from the player die.
-  * **Health Bag**: Heal the player to full live.
-  * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. *Only Cooperative*.
-  * **Instant Help**: Teleports the player to the ally aimed. *Only Cooperative*.
-  * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
-  * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
+  * In Singleplayer:
+    * **Happy Hour**: 10 seconds of infinite ammunition.
+    * **Blue Speed**: 20 seconds double speed.
+    * **Refined Shot**: 10 seconds double damage.
+    * **Implosion**: All basic enemies inside 5 meters of radius from the player die.
+    * **Health Bag**: Heal the player to full live.
+    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
+    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
+
+  * In Cooperative: 
+They will work in areas to encourage players cooperation.
+    * **Happy Hour**: 10 seconds of infinite ammunition, any ally in a 5 meters radius will have the same effect.
+    * **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
+    * **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
+    * **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
+    * **Health Bag**: Heal the player to full live.
+    * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
+    * **Instant Help**: Teleports the player to the ally aimed. 
+    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
+    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
