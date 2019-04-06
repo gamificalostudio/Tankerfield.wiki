@@ -131,7 +131,7 @@ Items are objects that have specific effects that only last some seconds. It's a
     * **Implosion**: All basic enemies inside 5 meters of radius from the player die.
     * **Health Bag**: Heal the player to full live.
     * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
-    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
+    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier.
 
   * In Cooperative: 
 They will work in areas to encourage players cooperation.
@@ -141,9 +141,9 @@ They will work in areas to encourage players cooperation.
     * **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
     * **Health Bag**: Heal the player to full live.
     * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
-    * **Instant Help**: Teleports the player to the ally aimed. 
-    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
-    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to.
+    * **Instant Help**: Teleports the player to an aimed ally. 
+    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds. If the player shoots an ally with this boost, the ally will heal 5 units.
+    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
