@@ -18,7 +18,9 @@ Tankerfield is a cooperative survival action tank game where the players will ha
 
 * **Responsive controls**: The controls of the game must be smooth and very responsive. The player will feel in control all the time and the system must provide an skill-based experiencie.
 
-* **Tension**: The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. The main emotion to enforce will be this same game pillar: tension. Although when the player completes a big enough challenge, the player will feel powerfull. The Game Flow must be a main focus for the game, so the tension accumulated compensates by feeling powerfull in specific moments.
+* **Party Ambient**: The atmosphere of the game must give the sensation of a funny space to the players through the music, mechanics and looking of the game. Although the game should provide a challenge, the fun aspect of the game will come from the cooperative aspect and the sense of humor of the game. The players will feel powerfull as the main sensation in our game, but in specific moments the challenge have to make a great jump to make the players cooperate in order to survive, giving some tension moment that retrofeed the party ambient.
+
+The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. The main emotion to enforce will be this same game pillar: tension. Although when the player completes a big enough challenge, the player will feel powerfull. The Game Flow must be a main focus for the game, so the tension accumulated compensates by feeling powerfull in specific moments.
 
 * **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
