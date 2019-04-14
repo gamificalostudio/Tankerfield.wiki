@@ -44,7 +44,7 @@ The secondary shot is weaker and have infinite ammo. The player starts with it.
 
 * **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies and hit Brutes hard. Every time the tank hit an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. When hit a Tesla Trooper, the tank will take a reduction of 20% in his speed. If it hits a Brute, the reduction will be of 60%, and if it hits the T-Rex, will be reduced to 0. With the exception of a speed boost, the damage will boost within the same ratio.
 
-* **Reward Zones**: They are limited areas that appear on the map and give the player a reward when they complete a certain challenge.
+* **Reward Zones**: They are limited areas that appear on the map and give the player a reward when they complete a certain challenge. This rewards will be the better way to get upgrades because their will be the more powerfull.
 The different challenges that this zones can offer are:
   * Kill 15 enemies inside the area.
   * Keep yourself inside the area for 1 minute straight.
@@ -54,9 +54,10 @@ The different challenges that this zones can offer are:
   <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Reward%20Zones%20Exemple.png?raw=true">
 </p>
 
-The rewards are random ranging from simple ammo for the weapons to new wepons or upgrades.
-If one of the players that complete the Reward Zone don't have an ability, the reward will always be one.
-Every Reward Zone can oly be completed once per round.
+The rewards are random ranging from one item and one normal weapon to 3 items and a great weapon.
+Every Reward Zone can only be completed once per round.
+
+* **Reward Boxes**: There will be some boxes distributes through the map in the map what player can loot in order to receive some minor rewards like weak weapons or items. The boxes will have a life that the player will have to destroy to access the loot inside the box.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
@@ -92,12 +93,12 @@ In cooperative, the camera will split on 4 and each one will take a corner, as i
 ### Game Modes
 The game will have two different gamemodes:
 * **Singleplayer**
-* **4 players local cooperrative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
+* **4 players local cooperative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
 ### Weapons
-Weapons are abilities which change the player's main shot.
-They can be obtained from reward zones or bosses. If the player gets a weapon they already have, their weapon gets an upgraded.
-The different abilities will be:
+Weapons are abilities which change the player's shot.
+They can be obtained from _reward zones, bosses_ or _reward boxes_. They will have infinite ammo and will be based in a round-level system. In this system, every round the weapons will have more level and will do more damage, and the players will have to countinuosly change their weapons to not keep themselves with inferior round levels weapons.
+The different weapons will be:
   * **Doble Missile Shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. When a face if achieved, it consumes one bullet more, so if the player shoots when fully charged, it will consume 3 bullets. The 3 phases are:
@@ -110,18 +111,15 @@ The different abilities will be:
   * **Flamethrower**: Throws a flame with short range but great damage. Basically a fire shotgun. It leaves the enemies burning for 5 seconds. Every upgrade makes the ranger larger by 2 meters. It consumes 1 unit of ammo every 100 miliseconds.
 
 
-| Shot Type  | Damage| Ammunition| Range(meters) | Recharge Type | Time Between Shots(seconds)
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| Doble Missile | 200 each |  2/12 | Until hits something| Each time you shoot  | - |
-| Laser  | 75 |  25 | Until hits something | - | 0.5 |
-| Charged Shot 1| 50 | 3/30| Until hits something | When Primary Magazine empty | 1 |
-| Charged Shot 2| 100| 3/30| Until hits something | When Primary Magazine empty | 1 |
-| Charged Shot Max| 250 | 3/30| Until hits something | When Primary Magazine empty  | 1 |
-| Spectral | 0 | 1/19 | 10 | Each time you shoot | - |
-| Healing Shot | 10*upgrade | 20/100 | Until hits something | When Primary Magazine empty | 0.5 |
-| Rear Shot | 100 | 30/100 | Until hits something |When Primary Magazine empty | 0.75 |
-| Flamethrower | 200 | 300 | 1+2*Upgrade | - | - |
-| Secondary Shoot | 25 | 20/∞ | Until hits something | When Primary Magazine empty | 0.75 |
+| Shot Type  | Damage| Range(meters)| Time Between Shots(seconds)
+|:-:|:-:|:-:|:-:|
+| Doble Missile | 200 each |  Until hits something| - |
+| Laser  | 75 | Until hits something |0.5 |
+| Spectral | 0 | 10 | - |
+| Healing Shot | 10|Until hits something | 0.5 |
+| Rear Shot | 100 | Until hits something |0.75 |
+| Flamethrower | 200 |1+2*Upgrade | - |
+| Basic Shoot | 25 |Until hits something | 0.75 |
 
 ### Items
 
