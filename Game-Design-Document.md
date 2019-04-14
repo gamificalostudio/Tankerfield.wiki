@@ -20,8 +20,6 @@ Tankerfield is a cooperative survival action tank game where the players will ha
 
 * **Party Ambient**: The atmosphere of the game must give the sensation of a funny space to the players through the music, mechanics and looking of the game. Although the game should provide a challenge, the fun aspect of the game will come from the cooperative aspect and the sense of humor of the game. The players will feel powerfull as the main sensation in our game, but in specific moments the challenge have to make a great jump to make the players cooperate in order to survive, giving some tension moment that retrofeed the party ambient.
 
-The atmosphere of the game must be engaging with the players. All the music, graphics and gameplay will enforce the same emotions to the player to produce a memorable experiencie. The main emotion to enforce will be this same game pillar: tension. Although when the player completes a big enough challenge, the player will feel powerfull. The Game Flow must be a main focus for the game, so the tension accumulated compensates by feeling powerfull in specific moments.
-
 * **Accessible**: Game is easy to learn, but still mantains a lot of depth so that the players can progressively get better at the game and master all its different aspects.
 
 ## Game Flow
@@ -125,46 +123,41 @@ The different weapons will be:
 
 Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
   * In Singleplayer:
-    * **Happy Hour**: 10 seconds of infinite ammunition.
+    * **Happy Hour**: 10 seconds where the shot cadency is greatly reduced.
     * **Blue Speed**: 20 seconds double speed.
     * **Refined Shot**: 10 seconds double damage.
     * **Implosion**: All basic enemies inside 5 meters of radius from the player die.
     * **Health Bag**: Heal the player to full live.
-    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds.
     * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier.
 
   * In Cooperative: 
 They will work in areas to encourage players cooperation.
-    * **Happy Hour**: 10 seconds of infinite ammunition, any ally in a 5 meters radius will have the same effect.
+    * **Happy Hour**: 1* **Happy Hour**: 10 seconds where the shot cadency is greatly reduced, any ally in a 5 meters radius will have the same effect.
     * **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
     * **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
     * **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
     * **Health Bag**: Heal the player to full live.
     * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
     * **Instant Help**: Teleports the player to an aimed ally. 
-    * **Second Madness**: Automatically shoots the secondary shot of the player for 15 seconds with no reloding and with time between shots of 0.2 seconds. If the player shoots an ally with this boost, the ally will heal 5 units.
     * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
-* **Ammunition (ammo)**: Player's main shot ammunition restores to max. In cooperative, they can be drop of completing Reward Zones, ranging between 1-3 drops of basic units or 1 drop of max ammo for all players.
 * [[Weapons|Game-Design-Document#weapons]]
 * [[Items|Game-Design-Document#items]]
 
 
-|   | Ammo  | Items | Weapons| 
-|:-:|:-:|:-:|:-:|
-| Basic Enemies  | 2% |  1%  | 0%  |
-| Reward Zones  | 10% x1 max ammo; individual ammo: 3% x1, 3% x2, 4% x3 | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
-| Completing rounds  | 0% | 25% |  0% |
-| Bosses | 0% | 10% x1; 25% x2 | 25%  | 
+|  | Items | Weapons| 
+|:-:|:-:|:-:|
+| Basic Enemies |  1%  | 0%  |
+| Reward Zones  | x2 10%; x3 15%; x4 5% | 50% (5% x2)  |
+| Completing rounds  | 25% |  0% |
+| Bosses | 10% x1; 25% x2 | 25%  | 
 
 ### Player Stats
-| Life | Speed (units/s)| Main Damage | Secondary Damage | Crushing Damage|
+| Life | Speed (units/s)| Damage |Crushing Damage|
 |:-:|:-:|:-:|:-:|:-:|
-| 1000| 1'5 | Weapon Damage*Active Modifications | Secondary Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage. Bellow that, the vehicle only stops and does no crushing damage |
-
-When the player haven't been damaged in 30 seconds, he will slowly heal himself. The ratio will be 10 healt units per second (10hu/s).
+| 1000| 1'5 | Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage. Bellow that, the vehicle only stops and does no crushing damage |
 
 ### Enemies
 
@@ -193,8 +186,9 @@ When the player haven't been damaged in 30 seconds, he will slowly heal himself.
 
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
-* **Mid Term Objective**: Complete the Reward Zones to get ammo, get new abilities or upgrade them.
-* **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard.
+* **Mid Term Objective**: Complete the Reward Zones and search for Reward Boxes in the map.
+ **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard.
+
 ### Win/Lose Condition:
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
 * **Lose**: The players lose when they all die.
