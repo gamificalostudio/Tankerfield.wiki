@@ -202,12 +202,11 @@ The images and text that will be shown in each situation are the following:
 | Clue | Shown when | Animated image | Text | Disappears when |
 |:-:|:-:|:-:|:-:|:-:|
 | Move | Play scene loads | Left joystick being turned around | "Move" | Player starts moving |
-| Secondary shot | Player first encounters an enemy | Left joystick being turned around and right joystick being pressed | "Secondary shoot" | Player shoots |
+| Shot | Player first encounters an enemy | Left joystick being turned around and right joystick being pressed | "Shoot" | Player shoots |
 | Pick weapon | Player is near a weapon | X button being pressed | "Pick weapon" | Player gets away from the weapon or picks it |
-| Primary shot | Player just picked a new weapon | Left joystick being turned around, left trigger being pressed and animation of what the weapom does | "Shoot " + name of the weapon | After clue has been 5 seconds on the screen |
-| Reload | Player runs out of bullets | Y button being pressed | "Reload" | Player reloads |
+| New weapon | Player just picked a new weapon | - | Name of the weapon | After clue has been 5 seconds on the screen |
 | Pick item | Player is near an item | X button being pressed | "Pick item" | Player gets away from the item or picks it |
-| Use item | Player gets a new Item | A button being pressed (and right joystick being turned around for those that are aimed) and animation of what the item does | "Use " + name of the item | After clue has been 5 seconds on the screen. |
+| New item | Player gets a new Item | Left shoulder button being pressed (and left joystick being turned around for those that are aimed) and animation of what the item does | Name of the item | After clue has been 5 seconds on the screen. |
 | Revive ally | Player is near a fallen ally | X button being held | "Revive" | Player gets away from the ally or ally is revived |
 
 These clues can be toggled off in the setting menu.
