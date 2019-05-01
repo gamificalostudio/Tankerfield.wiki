@@ -163,6 +163,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG">
 </p>
 
+* **Incapacitator**: This enemy will make a loud noise when ready to attack. Then, after 3 seconds, it will go very fast towards a player and block him from moving or attacking, and will make the player a little damage per second. The other players will have to shoot this enemy to free the incapacitate player from this enemy. It will have very low life in order to kill him in 1 hit if a player sees it.
+
 * **Enemy Stats**:
 
 |   | Life | Damage| Speed (units/s)| 
