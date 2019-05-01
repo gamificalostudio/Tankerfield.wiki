@@ -165,6 +165,10 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 * **Incapacitator**: This enemy will make a loud noise when ready to attack. Then, after 3 seconds, it will go very fast towards a player and block him from moving or attacking, and will make the player a little damage per second. The other players will have to shoot this enemy to free the incapacitate player from this enemy. It will have very low life in order to kill him in 1 hit if a player sees it.
 
+* **Mitosis**: This big enemy works simillar to a brute in his first fase, but doing a lot less damage and having less life. When a player kills it, the enemy divides into 10 little and fast enemies with low life and attack.
+
+* **Squidy**: Ocean enemy that can grab you if the player is to close to water and incapacitate him. In order to free this player, an ally will have to shoot the squid, that will escape if hit.
+
 * **Enemy Stats**:
 
 |   | Life | Damage| Speed (units/s)| 
