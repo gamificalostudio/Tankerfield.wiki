@@ -111,21 +111,14 @@ The different weapons will be:
 
 Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
 
-    * **Happy Hour**: 10 seconds where the shot cadency is greatly reduced, any ally in a 5 meters radius will have the same effect.
-
-    * **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
-
-    * **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
-
-    * **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
-
-    * **Health Bag**: Heal the player to full live.
-
-    * **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
-
-    * **Instant Help**: Teleports the player to an aimed ally. 
-
-    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
+* **Happy Hour**: 10 seconds where the shot cadency is greatly reduced, any ally in a 5 meters radius will have the same effect.
+* **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
+* **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
+* **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
+* **Health Bag**: Heal the player to full live.
+* **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
+* **Instant Help**: Teleports the player to an aimed ally. 
+* **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
