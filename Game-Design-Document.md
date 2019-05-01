@@ -89,22 +89,16 @@ The different weapons will be:
   * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
   * **Flamethrower**: Throws a flame with short range but great damage. Basically a fire shotgun. It leaves the enemies burning for 5 seconds. Every upgrade makes the ranger larger by 2 meters. It consumes 1 unit of ammo every 100 miliseconds.
   * **Healing Shot**: Very weak shot. If a player hits an ally, the ally heals 10% of his healt. When upgrade, it deals double damage and heals the double. If max upgraded, it dels three times more damage and heals 30% of the ally health.
-
-
-  * **Super Charged Shot**: This type of shot consist 3 phases, an the player achieves every phase by mantaining the shot button, it takes 3 seconds to complete a phase. . The 3 phases are:
-    * The first one: its a weak shot, similar to a pistol one. Don't go thought enemies. Can be shot immediately.
-    * The second one: stronger shot, don't go thought enemies but have some area damage, similar to a wave, so it affects enemies in the first line. CCan be shot after 3 seconds mantaining the shot button.
-    * The fully charged: strongest shot: Requires 6 seconds to charge. It shoots a wave that go thought enemies and do massive damage.
-  * **Spectral Shot**: This ability shoots a toxic cloud that don't damage any enemy. If the player hits a basic enemy with it, the enemy become poisoned and die inevitably in 5 seconds. If it hits a Brute, the posion will reduce Brute's life to a half. T-Rex is immune to this weapon.
-  * **Rear Shot**: The base shot shoots one bullet for the front and one for the back. When upgraded, it shoots 3 bullets to the front and three to the back. If max upgrade, shoots five to the front and five to the back. Each multiple shot only consumes one bullet.
+* **Windy Tornado**: Normal shot push all normal enemies that hits during 1 second, and makes little damage. Charged Shoot creates a tornado that attract all enemies and makes little damage per second. Bosses and minibosses take the damage but don’t get pushed. The enemies with a shield will lose it for 2 seconds when shot with this weapon. The sprite should be a slash of wind.
+* **Oil**: The normal shot only affects to an enemy and impregnate it with oil and makes little damage. The charged shot will cover a big area in oil that slows the enemies. When an enemy with oil is put it on fire, it will receive massive damage.
+* **Snow Thrower**: The normal shot is mantaining the shoot button. Shoots snow that progressively slows enemies and after 2 seconds it completely freeze the enemies for 5 seconds. If the player shoots pressing the shoot button fast in off, it will shoot a piece of ice that do medioum damage. (For reference: May shoot in Overwatch).
+* **Hellfire**: This shoot works creating a mark in the ground that the player can control with the right joystick while it's mantaining the shoot button pressed. When the player stop pressing the button, a great missile falls from the sky and do great area damage. (For reference: https://www.youtube.com/watch?v=aYPv29vawcE)
 
 | Shot Type  | Damage| Range(meters)| Time Between Shots(seconds)
 |:-:|:-:|:-:|:-:|
 | Doble Missile | 200 each |  Until hits something| - |
 | Laser  | 75 | Until hits something |0.5 |
-| Spectral | 0 | 10 | - |
 | Healing Shot | 10|Until hits something | 0.5 |
-| Rear Shot | 100 | Until hits something |0.75 |
 | Flamethrower | 200 |1+2*Upgrade | - |
 | Basic Shoot | 25 |Until hits something | 0.75 |
 
