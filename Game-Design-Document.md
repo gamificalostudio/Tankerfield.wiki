@@ -59,13 +59,6 @@ Every Reward Zone can only be completed once per round.
 
 * **Rounds**: The game is a survival, so the game is going to be based on rounds, everyone more difficult than the previous one. As the player advance, the number of enemies will increase and stronger ones will appear. A round only ends when all the enemies are killed.
 
-| Rounds | Gamemode | Tesla Troopers per Round| Brutes per Round | T-Rex |
-|:-:|:-:|:-:|:-:|:-:|
-| 1-5| Singleplayer| 10+(Round-1) * 3| (Round-2)| In Round 5: 1|
-| 1-5| Cooperative| 10+(Round-1) * 3 * 4| (Round-1)*2 | In Round 5: 2 |
-| 6-∞ | Singleplayer| Round * 5+Round * 2| Round | Every 5 rounds |
-| 6-∞ | Coopertative| (Round * 4 + Round * 2) * 4  | Round*2 | Every 5 rounds: 4 |
-
 * **Revive**: When a player dies, they will remain *fallen* until the round ends or another player revives them. To revive someone the player will have to hold a button during 5 seconds and they will not be able to move or shoot, so they will be exposed to enemy attacks. If the player stops pressing the button and the revive time isn't finished yet, it will reestart to 0. If a player is *fallen*, they won't be able to move or shoot. Once a player is *fallen*, will lose all the abilities and items in his possession and they fall to the ground and they'll last there for 30 seconds, but will keep the level of upgrades in his future weapons. 
 
 ### Movement
@@ -87,11 +80,6 @@ In cooperative, the camera will split on 4 and each one will take a corner, as i
 <p align="center">
   <img src="https://raw.githubusercontent.com/gamificalostudio/Tankerfield/master/docs/ui_document/HUD.jpg">
 </p>
-
-### Game Modes
-The game will have two different gamemodes:
-* **Singleplayer**
-* **4 players local cooperative**: The objective and the core gameplay will remain the same, but enemies and drop rates are adjusted.
 
 ### Weapons
 Weapons are abilities which change the player's shot.
@@ -122,16 +110,7 @@ The different weapons will be:
 ### Items
 
 Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
-  * In Singleplayer:
-    * **Happy Hour**: 10 seconds where the shot cadency is greatly reduced.
-    * **Blue Speed**: 20 seconds double speed.
-    * **Refined Shot**: 10 seconds double damage.
-    * **Implosion**: All basic enemies inside 5 meters of radius from the player die.
-    * **Health Bag**: Heal the player to full live.
-    * **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier.
-
-  * In Cooperative: 
-They will work in areas to encourage players cooperation.
+as to encourage players cooperation.
     * **Happy Hour**: 1* **Happy Hour**: 10 seconds where the shot cadency is greatly reduced, any ally in a 5 meters radius will have the same effect.
     * **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
     * **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
@@ -156,7 +135,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 ### Player Stats
 | Life | Speed (units/s)| Damage |Crushing Damage|
-|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | 1000| 1'5 | Weapon Damage*Active Modifications | 500 at 100% speed, keeping the relation until 50% speed, that would make 100 damage. Bellow that, the vehicle only stops and does no crushing damage |
 
 ### Enemies
