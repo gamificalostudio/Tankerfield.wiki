@@ -166,12 +166,20 @@ This are the types of rewards that the player receives by killing enemies, bosse
   <img width="250" height="200" src="https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG">
 </p>
 
-* **Brute**: This enemy is the mini boss. He will appear in some Reward Zones in the earlier rounds as a boss and will continuously appear in higher rounds to complete the waves of enemies.
+* **Brute**: This enemy will be a big heavy tank that will move very slow. It will have a lot of life and make great damage when hitting a tank.
 <p align="left">
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg">
 </p>
 
-* **T-rex**: The T-rex is the boss of the game. He will appear every 5 rounds after the round 10 and will be the boss to beat in the Reward Zones after he shows up for the first time.
+* **Shielded**: Big enemy that have a shield that faces the nearest player. This shield is invulnerable to any attack except some bullets, so players will have to communicate in order to defeat it attacking the enemy from the back. Usually will spawn with other mini bosses to protect them and make the battles more strategic and cooperative. It damages the player with the shield or body.
+
+* **Suicidal**: Little enemy that explodes when is near a player. Is very fast and the explosion makes great damage.
+
+* **Laser Shooter**: Enemy that carries a heavy weapon to indicate it's a powerfull enemy. Have mid tier velocity and when it focus a player, he will bend down and charge his weapon fpr 2 seconds. A distinctive sfx will sound to alert the player when this charge starts and, when it's completed, will shoot a big and very fast laser, that the player will only be able to avoid if is far in off and moves fast in a perpendicular direction to the laser.
+
+* **Mortar**: Static enemy. It will focus on a player when this enemy it's inside that player's screen. Once this enemy has fixed a player, it will not stop the focus until it's dead or until another player shoots it. The enemy will shoot remote-controlled missiles that will follow the player. In order to avoid the damage, the player will have to shoot to the missile, and if hits it, the bullets will create and explosion that damages enemies.
+
+* **T-rex**: This enemy will focus on a player and start charging it's attack for 1 second. When completed, the t-rex will launch itself very fast towards the player and do great damage if it hits. After 1 attack is completed, the t-rex will have to rest 3 seconds until the next attack.
 <p align="left">
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG">
 </p>
@@ -186,8 +194,8 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
-* **Mid Term Objective**: Complete the Reward Zones and search for Reward Boxes in the map.
- **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard.
+* **Mid Term Objective**: Complete the Reward Zones and search for Reward Boxes in the map. As a secondary objective, break the Electric Pillar of this round.
+ **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard. As a secondary objective, defeat Yuri to end the game after breaking in off pillars.
 
 ### Win/Lose Condition:
 * **Win**: The player wins when he achieve his goal. The goal is not the same for everyone, but the main goal is get first in the leaderboard and have a great time with your friends.
