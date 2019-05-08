@@ -94,6 +94,7 @@ The different weapons will be:
 #### - Double Missile Shot
 * **Normal shot:** Shoots 2 missiles that explode on contact creating an explosion which deals damage. 
 * **Charged shot:** Shoots 6 missiles that explode on contact creating an explosion which deals damage.
+
 #### - Laser Shot
 * **Normal shot:** Shots a quick beam of energy that goes through a maximum of 10 enemies dealing damage to them.
 * **Charged shot:** Shots a quick beam of energy that goes through enemies dealing damage to them.
@@ -112,8 +113,8 @@ The different weapons will be:
 
 #### Oil
 * **Normal shot:** Shots a mass of oil which impregnates with oil the first enemy hit and deals damage to it.
-If an impregnated normal enemy takes damage froma fire wepapon (flamethrower or double missle) it will start to run buringin in random directions, dealing damage every second. Bosses and minibosses will only take damage. 
-** Charged shot:** Shots oil in an area, impregnating with oil all the enemies that are inside it and dealing damage to them.
+If an impregnated normal enemy takes damage froma fire wepapon (flamethrower or double missle) it will start to run buringin in random directions, dealing damage every second. Bosses and minibosses will only take damage.
+* **Charged shot:** Shots oil in an area, impregnating with oil all the enemies that are inside it and dealing damage to them.
 
 #### Electro shot
 * **Normal shot:** Throws electricity from the cannon, stunning enemies in medium range for a very brief period of time and dealing damage to them.
