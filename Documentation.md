@@ -6,39 +6,8 @@ How to code for the Tankerfield project.
 
 ## Creating objects
 
-When you create an object you must create a / some static textures and animations.
-
-Example:
-
-```.cpp
-//Obj_TeslaTrooper.h
-static SDL_Texture* tex;
-static Animation* walk;
-
-//Obj_TeslaTrooper.cpp
-bool Obj_TeslaTrooper::Start()
-{
-	pugi::xml_node tesla_trooper_node = app->config.child("object").child("tesla_trooper");
-
-	if (tex == nullptr)
-	{
-		tex = app->tex->Load("textures/Objects/shk-sheet.png");
-	}
-	curr_tex = tex;
-  
-	if (walk == nullptr)
-	{
-		walk = new Animation;
-		walk->LoadAnimation(tesla_trooper_node.child("animations").child("walk"));
-	}
-	curr_anim = walk;
-
-	return true;
-}
-```
-
-And point `SDL_Texture * curr_tex` to the texture you want to draw from.
-And point `Animation * curr_anim` to the animation you want to draw.
+Point `curr_tex` to the texture you want to draw from.
+Point `curr_anim.frames` to the animation you want to draw.
 
 You won't need to override the PostUpdate, it will use the values you've provided.
 
@@ -66,20 +35,7 @@ You can also specify the `iPoint draw_offset` to change where the texture is dra
 
 To create a new weapon you must:
 
-1. Define its properties in the xml
-
-```.xml
-//config.xml
-
-<weapons>
-    <basic>
-      <bullet_damage value ="50"/>
-      <bullet_speed value ="10"/>
-      <bullet_life_ms value ="2000"/>
-      <time_between_bullets value ="500"/>
-    </basic>
-  </weapons>
-```
+1. Define its properties in Obj_Tank::SetWeapon() method
 
 2. Create a new case in `enum class WEAPON`
 
@@ -93,25 +49,7 @@ enum class WEAPON
 };
 ```
 
-3. Load the properties
-
-```.cpp
-//Obj_Tank.cpp
-
-bool Obj_Tank::Start()
-{
-	if (weapons_info == nullptr)
-	{
-		pugi::xml_node weapons_node = app->config.child("weapons");
-		weapons_info = new WeaponInfo[(uint)WEAPON::MAX];
-		weapons_info[(uint)WEAPON::BASIC].LoadProperties(weapons_node.child("basic"));
-		weapons_info[(uint)WEAPON::FLAMETHROWER].LoadProperties(weapons_node.child("flamethrower"));
-	}
-	return true;
-}
-```
-
-4. Define the shoot effect of the weapon in a new function called Shoot"NameOfTheWeapon"() inside Obj_Tank
+3. Define the shoot effect of the weapon in a new function called Shoot"NameOfTheWeapon"() inside Obj_Tank
 
 ```
 //Obj_Tank.cpp
@@ -128,7 +66,7 @@ void Obj_Tank::ShootBasic()
 }
 ```
 
-5. Fill the corresponding position in the functions pointer array
+4. Fill the corresponding position in the functions pointer array
 
 ```.cpp
 //Obj_Tank.cpp
