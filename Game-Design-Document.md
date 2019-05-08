@@ -40,7 +40,7 @@ The time machine that Yuri have in control will spawn lots of Tesla Troopers to 
 * **Shooting**: The most basic mechanic of our game, the player controls a tank so they have to move and shoot with it in order to survive. There are two types of shots, the main one, that is stronger and have a limited quantity of ammunition. The player doesn't start with any main shot and must get it in the *Reward Zones*. The player can only have one ability at the same time. The recharge is automatic when the player have no ammo left on the primary magazine, but he can also recharge by clicking Y on the controller. If the player clicks Y, the tank can't shoot during the same time as the automatic recharge. Recharging will take always 2 seconds.
 The secondary shot is weaker and have infinite ammo. The player starts with it.
 
-* **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies and hit Brutes hard. Every time the tank hit an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. When hit a Tesla Trooper, the tank will take a reduction of 20% in his speed. If it hits a Brute, the reduction will be of 60%, and if it hits the T-Rex, will be reduced to 0. With the exception of a speed boost, the damage will boost within the same ratio.
+* **Crushing**: As a tank, when in full speed the player will be able to crush basic enemies, dealing damage to them. Every time the tank hits an enemy, it slows down, so if the player is not carefull is going to find himself stopped and with enemies all around. When hit a Tesla Trooper, the tank will take a reduction of 20% in his speed. If it hits a Brute, the reduction will be of 60%, and if it hits the T-Rex, will be reduced to 0. With the exception of a speed boost, the damage will boost within the same ratio.
 
 * **Reward Zones**: They are limited areas that appear on the map and give the player a reward when they complete a certain challenge. This rewards will be the better way to get upgrades because their will be the more powerfull.
 The different challenges that this zones can offer are:
@@ -65,9 +65,14 @@ Every Reward Zone can only be completed once per round.
 The movement of the tank will be responsive. It will start to move as soon as the joystick is dragged to a direction. It will feature a small degree of acceleration to make it feel more real. However, it won't be enought to push the tank when the player wants to stop or turn around.
 
 ### Controls
-<p align="center">
-  <img src="https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Controls.png?raw=true">
-</p>
+| Button        | Action         | 
+| ------------- |:-------------:| 
+| Left joystick | Move tank | 
+| Right joystick | Aim cannon | 
+| X button | Interact (revive and pick weapons or items) |
+| Right trigger | Shoot |
+| Left shoulder button | Use item |
+| Start button | Pause game |
 
 ### Camera
 The camera of our game will be isometric and will keep some distance to the player, similar to the image. When the player moves, the camera will follow keeping itself behind to simulate a velocity sensation. In addition, when the player aims in any direction, the camera will make a little offset in that direction, in the same way as the movement. So if the player moves and aims in the same direction, the player will keep itself in the center of the screen.
@@ -85,14 +90,38 @@ In cooperative, the camera will split on 4 and each one will take a corner, as i
 Weapons are abilities which change the player's shot.
 They can be obtained from _reward zones, bosses_ or _reward boxes_. They will have infinite ammo and will be based in a round-level system. In this system, every round the weapons will have more level and will do more damage, and the players will have to countinuosly change their weapons to not keep themselves with inferior round levels weapons. All weapons will have an special shot if the player mantains the shoot button pressed for some seconds that will do a massive effect in exchange for the time without shooting.
 The different weapons will be:
-  * **Doble Missile Shot**: Shoots 2 missiles that explote in contact with something. Recharge works like a 2 barrel shotgun, having to recharge each time the player shoots. When upgraded, the explosion covers more ground.  
-  * **Laser Shot**: This shot is fast and go throught 10 enemies. It does not have to recharge. Every time the player upgrades this shot, the laser can go thought 10 enemies more.
-  * **Flamethrower**: Throws a flame with short range but great damage. Basically a fire shotgun. It leaves the enemies burning for 5 seconds. Every upgrade makes the ranger larger by 2 meters. It consumes 1 unit of ammo every 100 miliseconds.
-  * **Healing Shot**: Very weak shot. If a player hits an ally, the ally heals 10% of his healt. When upgrade, it deals double damage and heals the double. If max upgraded, it dels three times more damage and heals 30% of the ally health.
-* **Windy Tornado**: Normal shot push all normal enemies that hits during 1 second, and makes little damage. Charged Shoot creates a tornado that attract all enemies and makes little damage per second. Bosses and minibosses take the damage but don’t get pushed. The enemies with a shield will lose it for 2 seconds when shot with this weapon. The sprite should be a slash of wind.
-* **Oil**: The normal shot only affects to an enemy and impregnate it with oil and makes little damage. The charged shot will cover a big area in oil that slows the enemies. When an enemy with oil is put it on fire, it will receive massive damage.
-* **Snow Thrower**: The normal shot is mantaining the shoot button. Shoots snow that progressively slows enemies and after 2 seconds it completely freeze the enemies for 5 seconds. If the player shoots pressing the shoot button fast in off, it will shoot a piece of ice that do medioum damage. (For reference: May shoot in Overwatch).
-* **Hellfire**: This shoot works creating a mark in the ground that the player can control with the right joystick while it's mantaining the shoot button pressed. When the player stop pressing the button, a great missile falls from the sky and do great area damage. (For reference: https://www.youtube.com/watch?v=aYPv29vawcE)
+
+#### - Double Missile Shot
+* **Normal shot:** Shoots 2 missiles that explode on contact creating an explosion which deals damage. 
+* **Charged shot:** Shoots 6 missiles that explode on contact creating an explosion which deals damage.
+#### - Laser Shot
+* **Normal shot:** Shots a quick beam of energy that goes through a maximum of 10 enemies dealing damage to them.
+* **Charged shot:** Shots a quick beam of energy that goes through enemies dealing damage to them.
+
+#### - Flamethrower
+* **Sustained shot:** Creates short cone of fire in front of the player while he/she is holding the button that deals damage every certain time.
+* **Quick shot:** Shots a small medium range flame in front of the player.
+
+#### Healing Shot
+* **Normal shot:** Shots a bullet. If it impacts with another player it heals it, if it impacts with an enemy it deals damage.
+* **Charged shot:** The shot goes through players and enemies.
+
+#### Windy Tornado
+* **Normal shot:** Creates a slash of wind that travels forward and pushes enemies on its path and deals damage. Enemies with a shield put their shield up for a moment.
+* **Charged shot:** Creates a tornado which attracts all enemies and makes little damage per second. Bosses and minibosses take the damage but don’t get pushed. Enemies with a shield will lose it for 2 seconds when shot with this weapon.
+
+#### Oil
+* **Normal shot:** Shots a mass of oil which impregnates with oil the first enemy hit and deals damage to it.
+If an impregnated normal enemy takes damage froma fire wepapon (flamethrower or double missle) it will start to run buringin in random directions, dealing damage every second. Bosses and minibosses will only take damage. 
+** Charged shot:** Shots oil in an area, impregnating with oil all the enemies that are inside it and dealing damage to them.
+
+#### Electro shot
+* **Normal shot:** Throws electricity from the cannon, stunning enemies in medium range for a very brief period of time and dealing damage to them.
+* **Charged shot:** Stuns all enemies in an area for a bigger period of time and deals damage to them.
+While stunned they will get an electrocuted animation.
+
+#### Hellfire
+* **Normal shot:** This shoot works creating a mark in the ground that the player can control with the right joystick while it's mantaining the shoot button pressed. When the player stop pressing the button, a great missile falls from the sky and do great area damage. (For reference: https://www.youtube.com/watch?v=aYPv29vawcE)
 
 | Shot Type  | Damage| Range(meters)| Time Between Shots(seconds)
 |:-:|:-:|:-:|:-:|
@@ -104,22 +133,30 @@ The different weapons will be:
 
 ### Items
 
-Items are objects that have specific effects that only last some seconds. It's an active hability and the player will have to decide when to use it. It only effects the player casting the item, if it's not especified the other way. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
+Items are objects that have specific effects that only last some seconds. It's an active ability and the player will have to decide when to use it. If the player picks an item and already have one, they exchange, so the player keeps the new one and throw the other to the ground. Once a player picks up an item, they have to wait one second to pick another item. Types of items:
 
-* **Happy Hour**: 10 seconds where the shot cadency is greatly reduced, any ally in a 5 meters radius will have the same effect.
-* **Blue Speed**: 20 seconds double speed. The player with the boost will leave behind a trail. If any ally goes through they will have the same double speed while the maintain themselves in the trail.
-* **Refined Shot**: 10 seconds double damage. The player with this boost will automatically create a screen of 3 meters in each side of the tank, if any ally shot goes through that screen, it will make 150% of the damage.
-* **Implosion**: All basic enemies inside 5 meters of radius from the player die. If an ally is in the same radius, they will receive a _burning_ state. In this state, the will apply the same burning effect to the enemies as the [[Flamethrower Weapon|Game-Design-Document#weapons]].
-* **Health Bag**: Heal the player to full live.
-* **Have Mercy**: Heal all 50% of the total live to the players in a 5x5 area around the player that active the item. 
-* **Instant Help**: Teleports the player to an aimed ally. 
-* **Should not Pass**: Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
+#### - Happy Hour
+The player will start shooting the normal shot (for charged weapons) and the quick shot (for sustained weapons) automatically over a period of time.
+
+#### - Health Bag
+Heal the player to full live.
+
+#### - Healing area
+Creates an area on the floor which heals all tanks on it over a period of time and then disappears.
+
+#### - Bomb
+Creates a big explosion that deals massive damage.
+
+#### - Portal
+Creates a one -way portal in front of the player. If players go through the portal they will be teleported to a random location on the map without enemies (if there isn't, the one with less enemies).
+
+#### - Should not Pass
+Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
 * [[Weapons|Game-Design-Document#weapons]]
 * [[Items|Game-Design-Document#items]]
-
 
 |  | Items | Weapons| 
 |:-:|:-:|:-:|
@@ -135,42 +172,44 @@ This are the types of rewards that the player receives by killing enemies, bosse
 
 ### Enemies
 
-* **Tesla trooper**: The basic enemy of the game. Is the weakest enemy and will appear a lot of them. They attack sorrounding the tank and doing melee attacks. 
+#### - Tesla trooper
+The basic enemy of the game. Is the weakest enemy and will appear a lot of them. They attack sorrounding the tank and doing melee attacks. 
 <p align="left">
   <img width="250" height="200" src="https://user-images.githubusercontent.com/25900809/53685173-88ca1d00-3d17-11e9-9c21-0f2636f7f3cb.PNG">
 </p>
 
-* **Brute**: This enemy will be a big heavy tank that will move very slow. It will have a lot of life and make great damage when hitting a tank.
+#### - Brute
+This enemy will be a big heavy tank that will move very slow. It will have a lot of life and make great damage when hitting a tank.
 <p align="left">
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685226-202f7000-3d18-11e9-87dc-23fce0ac5ecf.jpg">
 </p>
 
-* **Shielded**: Big enemy that have a shield that faces the nearest player. This shield is invulnerable to any attack except some bullets, so players will have to communicate in order to defeat it attacking the enemy from the back. Usually will spawn with other mini bosses to protect them and make the battles more strategic and cooperative. It damages the player with the shield or body.
+#### - Shielded
+Big enemy that have a shield that faces the nearest player. This shield is invulnerable to any attack except some bullets, so players will have to communicate in order to defeat it attacking the enemy from the back. Usually will spawn with other mini bosses to protect them and make the battles more strategic and cooperative. It damages the player with the shield or body.
 
-* **Suicidal**: Little enemy that explodes when is near a player. Is very fast and the explosion makes great damage.
+#### - Suicidal
+Little enemy that explodes when is near a player. Is very fast and the explosion makes great damage.
 
-* **Laser Shooter**: Enemy that carries a heavy weapon to indicate it's a powerfull enemy. Have mid tier velocity and when it focus a player, he will bend down and charge his weapon fpr 2 seconds. A distinctive sfx will sound to alert the player when this charge starts and, when it's completed, will shoot a big and very fast laser, that the player will only be able to avoid if is far in off and moves fast in a perpendicular direction to the laser.
+#### - Laser Shooter
+Enemy that carries a heavy weapon to indicate it's a powerfull enemy. Have mid tier velocity and when it focus a player, he will bend down and charge his weapon fpr 2 seconds. A distinctive sfx will sound to alert the player when this charge starts and, when it's completed, will shoot a big and very fast laser, that the player will only be able to avoid if is far in off and moves fast in a perpendicular direction to the laser.
 
-* **Mortar**: Static enemy. It will focus on a player when this enemy it's inside that player's screen. Once this enemy has fixed a player, it will not stop the focus until it's dead or until another player shoots it. The enemy will shoot remote-controlled missiles that will follow the player. In order to avoid the damage, the player will have to shoot to the missile, and if hits it, the bullets will create and explosion that damages enemies.
+#### - Mortar
+Static enemy. It will focus on a player when this enemy it's inside that player's screen. Once this enemy has fixed a player, it will not stop the focus until it's dead or until another player shoots it. The enemy will shoot remote-controlled missiles that will follow the player. In order to avoid the damage, the player will have to shoot to the missile, and if hits it, the bullets will create and explosion that damages enemies.
 
-* **T-rex**: This enemy will focus on a player and start charging it's attack for 1 second. When completed, the t-rex will launch itself very fast towards the player and do great damage if it hits. After 1 attack is completed, the t-rex will have to rest 3 seconds until the next attack.
+#### - T-rex
+This enemy will focus on a player and start charging it's attack for 1 second. When completed, the t-rex will launch itself very fast towards the player and do great damage if it hits. After 1 attack is completed, the t-rex will have to rest 3 seconds until the next attack.
 <p align="left">
   <img width="300" height="200" src="https://user-images.githubusercontent.com/25900809/53685246-6a185600-3d18-11e9-9396-08256deeef8a.PNG">
 </p>
 
 * **Incapacitator**: This enemy will make a loud noise when ready to attack. Then, after 3 seconds, it will go very fast towards a player and block him from moving or attacking, and will make the player a little damage per second. The other players will have to shoot this enemy to free the incapacitate player from this enemy. It will have very low life in order to kill him in 1 hit if a player sees it.
 
-* **Mitosis**: This big enemy works simillar to a brute in his first fase, but doing a lot less damage and having less life. When a player kills it, the enemy divides into 10 little and fast enemies with low life and attack.
-
 * **Squidy**: Ocean enemy that can grab you if the player is to close to water and incapacitate him. In order to free this player, an ally will have to shoot the squid, that will escape if hit.
 
-* **Enemy Stats**:
+* **Mitosis**: This big enemy works simillar to a brute in his first fase, but doing a lot less damage and having less life. When a player kills it, the enemy divides into 10 little and fast enemies with low life and attack.
 
-|   | Life | Damage| Speed (units/s)| 
-|:-:|:-:|:-:|:-:|
-| Tesla Troopers  | 100 |  100  | 1  |
-| T-Rex  | 5000 |  500  | 2 |
-|Brute  | 1000 | 300 | 3  |
+Check enemy stats here (open with spreadsheet):
+[https://github.com/gamificalostudio/Tankerfield/blob/development/Tankerfield/Game/stats.xml](https://github.com/gamificalostudio/Tankerfield/blob/development/Tankerfield/Game/stats.xml)
 
 ### Objectives
 * **Short Term Objetive**: Survive the actual round.
@@ -178,7 +217,7 @@ This are the types of rewards that the player receives by killing enemies, bosse
 * **Long Term Objecte**: Survive all the rounds posible and be at the top of the leaderboard. As a secondary objective, defeat Yuri to end the game after breaking in off pillars.
 
 ### Win/Lose Condition:
-* **Win**: The player wins when he achieve his goal. This goal can be upgrade their last score, or defeat Yuri, ending that game.
+* **Win**: Winnning is achieved by staying alive more rounds. This means you can always play again to try to reach a bigger score.
 * **Lose**: The players lose when they all die.
 
 ### Teaching the game to the player
@@ -201,8 +240,8 @@ These clues can be toggled off in the setting menu.
 
 
 ## Map Basic Scheme
-This is the Scheme we are gonna use for our maps. The Spawn Point is where the players start the game, the red squares possible enemy spawn points and the yellow ones the Reward Zones.
-![](https://github.com/gamificalostudio/Tankerfield/blob/master/docs/GDD%20Images/Map%20Scheme.jpg?raw=true)
+See the map in:
+[https://github.com/gamificalostudio/Tankerfield/blob/development/Tankerfield/Game/Maps/Map1.tmx](https://github.com/gamificalostudio/Tankerfield/blob/development/Tankerfield/Game/Maps/Map1.tmx)
 
 ## Target
 That main target for our game will be players with Killer and Sociallizer personality, with the Bartle Type theory as a reference. We'll aim for this target adding features to attract this type of players:
@@ -210,36 +249,6 @@ That main target for our game will be players with Killer and Sociallizer person
 * Killers: This type of players enjoy to dominate mechanics and systems and become the best player possible. To atract this type of players, we'll make and skill-based experiencie, where the players will have to take good decisions and execute them well in order to survive. In addition, we'll add a leaderboard that will show the max rounds reached by another players to stablish an objective for this type of player.
 
 The age of our target will be between 18-30 years old, because many of them have grown with this type of survival round based games.
-
-## Main competitors:
-
-### Panzer Corps
-
-_"Panzer Corps is old school turn-based strategy gaming at its absolute finest. Putting you in the boots of a Wehrmacht general, it is your job to oversee and manage operations across 26 grueling Axis campaigns."_
-![Panzer corps](https://cdn.mos.cms.futurecdn.net/6b8dff0f2f625e6357fbaadcd54d941b.jpg)
-* More than 100.000 downloads in Steam
-* Price: 19.99€
-
-
-### World of Tanks
-
-_"World of tanks offers fast and frantic gameplay with only a handful of realistic elements thrown in for good measure. This is one of the best tank games for casual gamers looking for an in-road to more tanking action, and yet one with enough depth and progression to keep gamers invested well into the later tiers of unlockable tanks."_
-![WoT](https://cdn.gamer-network.net/2018/articles/2018-04-19-18-13/worldoftanksnow.png)
-* 21 Millon people in EU servers	
-* Free to play
-
-### War Thunder
-
-_"War Thunder favours hardcore tacticians, genius statisticians, and obsessive attention to detail. Unlike rival World of Tanks, War Thunder cannot make any claims to being accessible. There are a ridiculous number of tanks and branches of research; you can easily pour hours of your time into the wrong tank. Additionally, War Thunder boasts a complex and sophisticated armour penetration mechanic, which forces careful consideration before firing a single shot."_
-
-![WT](http://www11.onrpg.com/wp-content/uploads/2014/01/WarThunder.jpg)
-
-* More than 10.000.000 downloads in Steam
-* Free to play
-
-_All game descriptions were taken from this [link](https://www.pcgamesn.com/best-tank-games)_
-
-***
 
 <p >
 <a  href="https://github.com/gamificalostudio/Tankerfield/wiki/General-analysis-of-the-original-game">
