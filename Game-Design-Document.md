@@ -152,7 +152,7 @@ Creates a big explosion that deals massive damage.
 Creates a one -way portal in front of the player. If players go through the portal they will be teleported to a random location on the map without enemies (if there isn't, the one with less enemies).
 
 #### - Should not Pass
-Creates a barrier that blocks 5 meters in the direction perpendicular the player is looking to. This barrier has 2000 health and damage can be dealt only by enemies. Bullets don't go through the barrier. 
+Creates a barrier that blocks 5 tiles in the direction perpendicular the player is looking to. The barrier will block any projectile, either from the tanks or from the enemies. After 7 seconds it will break. 
 
 ### Game Rewards
 This are the types of rewards that the player receives by killing enemies, bosses and completing Reward Zones, or even completing rounds. The majority of them are just random drops that spawn in little occasions.
