@@ -58,7 +58,7 @@ Each one of you will control a tank and defend against endless rounds of invader
 [<img width="32" height="32" src="https://cdn.iconscout.com/icon/free/png-256/github-84-436555.png">](https://github.com/alejandro61299) [<img width="32" height="32" src="https://cdn.icon-icons.com/icons2/122/PNG/128/twitter_socialnetwork_20007.png">]()
 ---
 
->  **Design:** Victor Segura Blanco
+>  **Design:** Víctor Segura Blanco
 <img width="200" height="200" src="https://i.gyazo.com/6b411d15e5a13383cc83b346907e1d93.png">
 
 
